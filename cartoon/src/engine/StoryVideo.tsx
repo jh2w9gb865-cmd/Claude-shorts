@@ -631,7 +631,7 @@ const truncate = (spec: StorySpec): StorySpec => {
   return spec;
 };
 
-export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways?: boolean; short?: boolean }> = ({ spec: full, env, titleAlways, short }) => {
+export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways?: boolean; short?: boolean; still?: boolean }> = ({ spec: full, env, titleAlways, short, still }) => {
   const spec = short ? truncate(full) : full;
   const frame = useCurrentFrame();
   const { width, height, durationInFrames, fps } = useVideoConfig();
@@ -743,7 +743,7 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
         .map((l, i) => (
           <CountPop key={`p${i}`} at={(l.popAt ?? []).map((ms) => l.from + f(ms))} wide={wide} labels={l.pops} />
         ))}
-      <Caption lines={lines} spec={spec} wide={wide} />
+      {still ? null : <Caption lines={lines} spec={spec} wide={wide} />}
 
       {/* title: big at the start, then small at the top (portrait keeps it) */}
       {titleOut > 0 || !wide ? (
