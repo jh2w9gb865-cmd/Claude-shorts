@@ -1,0 +1,389 @@
+#!/usr/bin/env python3
+"""Narrated story videos (Sunny Sprouts Stories).
+
+  python3 -I tools/story.py tts <slug>      # voice every line that has no audio yet (ElevenLabs TTS)
+  python3 -I tools/story.py env <slug>      # mouth envelopes + count timings (free)
+  python3 -I tools/story.py music <slug>    # one soft instrumental bed for the whole story (ElevenLabs Music)
+  python3 -I tools/story.py sfx <slug>      # synthesize wind / sparkle / dig / magic effects with ffmpeg (free)
+  python3 -I tools/story.py package <slug>  # .srt + .md
+
+Specs live in cartoon/src/stories/<slug>.json, audio in cartoon/public/stories/<slug>/.
+Line timing comes from the real length of each voiced line, so subtitles are exact.
+"""
+import json
+import os
+import subprocess
+import sys
+import urllib.error
+import urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SPECS = os.path.join(ROOT, "cartoon", "src", "stories")
+PUB = os.path.join(ROOT, "cartoon", "public")
+FPS = 30
+MODEL = "eleven_multilingual_v2"
+
+# keep these in sync with cartoon/src/engine/StoryVideo.tsx
+INTRO_MS = 4800
+SHOT_LEAD_MS = 1100
+GAP_MS = 500
+OUTRO_MS = 5000
+
+
+def load(slug):
+    with open(os.path.join(SPECS, f"{slug}.json")) as fh:
+        return json.load(fh)
+
+
+def save(slug, spec):
+    with open(os.path.join(SPECS, f"{slug}.json"), "w") as fh:
+        json.dump(spec, fh, indent=2, ensure_ascii=False)
+        fh.write("\n")
+
+
+def dur_ms(path):
+    out = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path])
+    return int(round(float(out.decode().strip()) * 1000))
+
+
+def mean_db(path):
+    out = subprocess.run(["ffmpeg", "-i", path, "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
+    return float(out.split("mean_volume:")[1].split("dB")[0])
+
+
+def post(url, body):
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(body).encode(),
+        headers={"Content-Type": "application/json", "xi-api-key": "proxy-injected"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=600) as r:
+            data = r.read()
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"HTTP {e.code}: {e.read()[:600]!r}")
+    if len(data) < 2000:
+        raise SystemExit(f"unexpected response: {data[:300]!r}")
+    return data
+
+
+def settings(who):
+    if who == "narrator":
+        return {"stability": 0.5, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True, "speed": 0.95}
+    return {"stability": 0.35, "similarity_boost": 0.8, "style": 0.6, "use_speaker_boost": True, "speed": 1.0}
+
+
+def say(voice, text, who, prev=None, nxt=None):
+    body = {"text": text, "model_id": MODEL, "voice_settings": settings(who)}
+    if prev:
+        body["previous_text"] = prev
+    if nxt:
+        body["next_text"] = nxt
+    return post(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_192", body)
+
+
+def lines(spec):
+    return [l for sh in spec["shots"] for l in sh["lines"]]
+
+
+def tts(slug):
+    spec = load(slug)
+    d = os.path.join(PUB, "stories", slug)
+    os.makedirs(d, exist_ok=True)
+    allv = lines(spec)
+    narr = [l for l in allv if l["who"] == "narrator"]
+    for i, l in enumerate(allv):
+        name = f"{i:02d}-{l['who']}.mp3"
+        path = os.path.join(d, name)
+        if not os.path.exists(path):
+            if l["who"] == "all":
+                # every character says it, slightly staggered, mixed into one cheer
+                parts = []
+                for k, c in spec["cast"].items():
+                    if k == "narrator":
+                        continue
+                    p = os.path.join(d, f"{i:02d}-all-{k}.mp3")
+                    if not os.path.exists(p):
+                        open(p, "wb").write(say(c["voice"], l["text"], k))
+                    parts.append(p)
+                args = ["ffmpeg", "-v", "error", "-y"]
+                for p in parts:
+                    args += ["-i", p]
+                delays = "".join(f"[{j}]adelay={j * 60}|{j * 60}[a{j}];" for j in range(len(parts)))
+                mixin = "".join(f"[a{j}]" for j in range(len(parts)))
+                args += ["-filter_complex", f"{delays}{mixin}amix=inputs={len(parts)}:normalize=0,volume=0.55", "-b:a", "192k", path]
+                subprocess.check_call(args)
+            else:
+                prev = nxt = None
+                if l["who"] == "narrator":
+                    j = narr.index(l)
+                    prev = narr[j - 1]["text"] if j > 0 else None
+                    nxt = narr[j + 1]["text"] if j + 1 < len(narr) else None
+                open(path, "wb").write(say(spec["cast"][l["who"]]["voice"], l["text"], l["who"], prev, nxt))
+            print(f"voiced {name}")
+        l["file"] = f"stories/{slug}/{name}"
+        l["ms"] = dur_ms(path)
+        # balance loudness between voices (target mean -22.5 dB)
+        l["gain"] = round(min(1.6, 10 ** ((-22.5 - mean_db(path)) / 20)), 3)
+    t = timeline(spec)
+    spec["durationFrames"] = t["end"]
+    save(slug, spec)
+    print(f"{slug}: {len(allv)} lines, {t['end'] / FPS:.1f}s")
+
+
+def f(ms):
+    return round(ms / 1000 * FPS)
+
+
+def timeline(spec):
+    """Frame ranges per shot and per line. Mirrors timeline() in StoryVideo.tsx."""
+    at = f(INTRO_MS) - f(SHOT_LEAD_MS)
+    shots = []
+    for sh in spec["shots"]:
+        start = at
+        at += f(SHOT_LEAD_MS)
+        ls = []
+        for l in sh["lines"]:
+            ls.append((at, at + f(l.get("ms", 2000)), l))
+            at += f(l.get("ms", 2000)) + f(GAP_MS + l.get("pauseAfter", 0))
+        shots.append((start, at, ls))
+    return {"shots": shots, "end": at + f(OUTRO_MS)}
+
+
+def envelope(path):
+    """Speech loudness per video frame, 0..1 (drives the talking mouths)."""
+    import numpy as np
+
+    raw = subprocess.check_output(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "12000", "-f", "s16le", "-"])
+    a = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
+    hop = 12000 // FPS
+    n = len(a) // hop
+    rms = np.sqrt((a[: n * hop].reshape(n, hop) ** 2).mean(axis=1))
+    top = np.percentile(rms, 95) or 1
+    return [round(float(x), 2) for x in np.clip(rms / top, 0, 1)]
+
+
+def onsets(path):
+    out = subprocess.run(["ffmpeg", "-i", path, "-af", "silencedetect=n=-38dB:d=0.18", "-f", "null", "-"], capture_output=True, text=True).stderr
+    ends = [int(float(x.split("silence_end:")[1].split("|")[0]) * 1000) for x in out.splitlines() if "silence_end:" in x]
+    return [e for e in ends if e < dur_ms(path) - 250]
+
+
+def env(slug):
+    spec = load(slug)
+    data = {}
+    for l in lines(spec):
+        path = os.path.join(PUB, l["file"])
+        data[l["file"]] = envelope(path)
+        if l.get("count"):
+            l["countAt"] = onsets(path)[-3:]
+    with open(os.path.join(SPECS, f"{slug}.env.json"), "w") as fh:
+        json.dump(data, fh, separators=(",", ":"))
+    save(slug, spec)
+    print(f"envelopes for {len(data)} lines")
+
+
+def music(slug):
+    spec = load(slug)
+    total = timeline(spec)["end"] * 1000 // FPS + 1500
+    style = spec.get(
+        "musicStyle",
+        ["gentle magical Christmas music box and celesta", "soft pizzicato strings", "warm and cozy", "children's bedtime story background music", "quiet, sits under narration"],
+    )
+    half = int(total) // 2
+    neg = ["vocals", "singing", "choir", "drums", "loud", "dark", "sad"]
+    body = {
+        "model_id": "music_v2_5",
+        "composition_plan": {
+            "chunks": [
+                {"text": "[Instrumental]", "duration_ms": half, "positive_styles": style + ["instrumental only", "curious, gently playful"], "negative_styles": neg, "context_adherence": "high"},
+                {"text": "[Instrumental]", "duration_ms": int(total) - half, "positive_styles": ["same instruments and melody", "a little more joyful and sparkly", "soft gentle ending"], "negative_styles": neg, "context_adherence": "high"},
+            ]
+        },
+    }
+    data = post("https://api.elevenlabs.io/v1/music?output_format=mp3_44100_192", body)
+    out = os.path.join(PUB, "stories", slug, "music.mp3")
+    open(out, "wb").write(data)
+    print(f"music: {dur_ms(out) / 1000:.1f}s -> {out}")
+
+
+SFX = {
+    # soft wind gust: filtered noise swelling in and out
+    "wind": "anoisesrc=d=3.2:c=pink:a=0.5,bandpass=f=500:width_type=o:w=1.6,afade=t=in:d=1.2,afade=t=out:st=1.6:d=1.6,volume=0.9",
+    # little rising chime arpeggio
+    "sparkle": "aevalsrc='0.25*sin(2*PI*(1568+800*floor(t*12))*t)*exp(-6*mod(t,1/12)*4)':d=0.9,afade=t=out:st=0.5:d=0.4,aecho=0.8:0.6:120:0.4",
+    # three soft thumps
+    "dig": "aevalsrc='0.6*sin(2*PI*90*t)*exp(-18*mod(t,0.42))':d=1.3,lowpass=f=600",
+    # long shimmer
+    "magic": "aevalsrc='0.18*(sin(2*PI*1046*t)+sin(2*PI*1318*t)+sin(2*PI*1568*t)+sin(2*PI*2093*t*(1+0.003*sin(9*t))))*exp(-1.1*t)':d=3,aecho=0.8:0.7:90|180:0.5|0.3",
+}
+
+
+def sfx(slug):
+    d = os.path.join(PUB, "stories", slug)
+    os.makedirs(d, exist_ok=True)
+    for name, graph in SFX.items():
+        out = os.path.join(d, f"sfx-{name}.mp3")
+        subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", graph, "-ac", "2", "-ar", "44100", "-b:a", "192k", out])
+        print(f"sfx {name}: {dur_ms(out)} ms")
+
+
+def ts(frames):
+    ms = int(round(frames * 1000 / FPS))
+    h, ms = divmod(ms, 3600000)
+    m, ms = divmod(ms, 60000)
+    s, ms = divmod(ms, 1000)
+    return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+
+
+def mmss(frames):
+    s = int(frames // FPS)
+    return f"{s // 60}:{s % 60:02d}"
+
+
+def srt(spec):
+    out = []
+    n = 0
+    for _, _, ls in timeline(spec)["shots"]:
+        for a, b, l in ls:
+            n += 1
+            who = spec["cast"].get(l["who"], {}).get("name", "Everyone")
+            text = l["text"] if l["who"] == "narrator" else f"{who}: {l['text']}"
+            out.append(f"{n}\n{ts(a)} --> {ts(b)}\n{text}\n")
+    return "\n".join(out)
+
+
+def story_text(spec):
+    paras = []
+    for sh in spec["shots"]:
+        ps = []
+        for l in sh["lines"]:
+            if l["who"] == "narrator":
+                ps.append(l["text"])
+            else:
+                who = spec["cast"].get(l["who"], {}).get("name", "Everyone")
+                ps.append(f'{who}: "{l["text"]}"')
+        paras.append("\n".join(ps))
+    return "\n\n".join(paras)
+
+
+def package(slug):
+    spec = load(slug)
+    t = timeline(spec)
+    pdir = os.path.join(ROOT, "publishing", slug)
+    os.makedirs(pdir, exist_ok=True)
+    s = srt(spec)
+    for name in (f"{slug}.en.srt", f"{slug}-short.en.srt"):
+        open(os.path.join(pdir, name), "w").write(s)
+    m = spec["meta"]
+    cast = [(k, c) for k, c in spec["cast"].items() if k != "narrator"]
+    emoji_cast = ", ".join(f"{c.get('emoji', '')} {c['name']}".strip() for _, c in cast)
+    chapters = "\n".join(f"{mmss(a)} {title}" for (a, _, _), title in zip(t["shots"], m["chapters"]))
+    chapters = chapters.replace(mmss(t["shots"][0][0]), "0:00", 1)
+    dur = mmss(t["end"])
+    learn = "\n".join(f"✔ {x}" for x in m["learn"])
+    desc_long = f"""{m['hook']}
+
+{m['summary']}
+
+Meet the friends: {emoji_cast}
+
+Kids will learn:
+{learn}
+
+⏱ CHAPTERS
+{chapters}
+
+📖 THE STORY
+{story_text(spec)}
+
+👶 Best for ages 2–6
+👍 Subscribe to Sunny Sprouts for new songs and stories every week!
+
+{' '.join(m['hashtags'][:3])}"""
+    desc_short = f"""{m['hook']}
+
+{emoji_cast}
+
+{m['summary']}
+
+Perfect for toddlers and preschoolers (ages 2–6).
+👍 Subscribe to Sunny Sprouts for new songs and stories every week!
+
+{' '.join(m['hashtags'][:4])} #shorts"""
+    tags = ", ".join(m["tags"])
+    assert len(tags) <= 500, len(tags)
+    md = f"""# {m['title']}
+
+| File | What it is |
+|---|---|
+| `{slug}-short.mp4` | **Short**: 9:16, 1080×1920, {dur} (the whole story) |
+| `{slug}-cover.jpg` | Short cover (9:16) |
+| `{slug}-short.en.srt` | English subtitles for the Short |
+| `{slug}-16x9.mp4` | **Regular video**: 16:9, 1920×1080, **{dur}** |
+| `{slug}-thumbnail-1280x720.jpg` | Regular video thumbnail |
+| `{slug}.en.srt` | English subtitles for the regular video |
+
+Voices: ElevenLabs text-to-speech. Background music: ElevenLabs Music (instrumental).
+
+---
+
+## Story
+
+**Characters**
+""" + "\n".join(f"- {c.get('emoji', '')} **{c['name']}**: {c['about']}" for _, c in cast) + f"""
+
+```
+{story_text(spec)}
+```
+
+---
+
+## YouTube Shorts
+
+**Title:**
+```
+{m['shortTitle']}
+```
+
+**Description:**
+```
+{desc_short}
+```
+
+**Tags:**
+```
+{tags}
+```
+
+**Settings:** Made for kids = **Yes** · Category: **Education** · Language: **English** · Subtitles: upload `{slug}-short.en.srt` · Cover: `{slug}-cover.jpg` · Once the regular video is live, set it as this Short's **Related video**.
+
+---
+
+## YouTube — regular video (16:9)
+
+**Title:**
+```
+{m['longTitle']}
+```
+
+**Description:**
+```
+{desc_long}
+```
+
+**Tags:**
+```
+{tags}
+```
+
+**Settings:** Made for kids = **Yes** · Category: **Education** · Language: **English** · Thumbnail: `{slug}-thumbnail-1280x720.jpg` · Subtitles: upload `{slug}.en.srt` · Playlist: **{m['playlist']}** · The **0:00 …** chapter list in the description becomes YouTube chapters automatically, so keep it exactly as written.
+"""
+    open(os.path.join(pdir, f"{slug}.md"), "w").write(md)
+    print(f"packaged {slug}: {dur}")
+
+
+if __name__ == "__main__":
+    cmd, slug = sys.argv[1], sys.argv[2]
+    {"tts": tts, "env": env, "music": music, "sfx": sfx, "package": package}[cmd](slug)

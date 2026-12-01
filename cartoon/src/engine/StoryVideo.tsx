@@ -1,0 +1,691 @@
+import React from "react";
+import { Audio } from "@remotion/media";
+import { AbsoluteFill, Sequence, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { fontFamily } from "../cartoon/font";
+import { Confetti } from "../cartoon/Scenery";
+import { OUTLINE, clamp, mix, starPath } from "../cartoon/shared";
+import { BouncyTitle } from "../cartoon/Text";
+import { Burst, Shadow } from "../cartoon/Veggie";
+import { ChristmasTree } from "./chars-winter";
+import { CHARACTERS } from "./registry";
+import { SceneBack, SceneKind } from "./scenes";
+
+/* ---------- spec ---------- */
+
+export type Act = "idle" | "jump" | "wave" | "shiver" | "sad" | "hop" | "look" | "dig" | "fly" | "flylook";
+type StarAt = "tree" | "away" | "sammy" | string;
+
+export type StoryLine = {
+  who: string;
+  text: string;
+  file?: string;
+  ms?: number;
+  gain?: number;
+  acts?: Record<string, Act>;
+  star?: StarAt;
+  sfx?: "wind" | "sparkle" | "dig" | "magic";
+  lightup?: boolean;
+  count?: boolean;
+  countAt?: number[];
+  pauseAfter?: number;
+};
+
+export type StoryShot = { stage: Record<string, number>; stageP?: Record<string, [number, "f" | "b"]>; wind?: boolean; pile?: number; pond?: boolean; lines: StoryLine[] };
+
+export type CastMember = { kind?: string; name: string; voice: string; color: string; h?: number; about?: string; emoji?: string };
+
+export type StorySpec = {
+  slug: string;
+  id: string;
+  title: { landscape: string[]; portrait: string[] };
+  scene: SceneKind;
+  music: string;
+  cast: Record<string, CastMember>;
+  shots: StoryShot[];
+  durationFrames?: number;
+};
+
+export type Envelopes = Record<string, number[]>;
+
+/* ---------- timeline (mirrors tools/story.py) ---------- */
+
+export const FPS = 30;
+const f = (ms: number) => Math.round((ms / 1000) * FPS);
+const INTRO_MS = 4800;
+const SHOT_LEAD_MS = 1100;
+const GAP_MS = 500;
+const OUTRO_MS = 5000;
+const WALK = 34;
+
+type TLine = StoryLine & { from: number; to: number; shot: number };
+type TShot = StoryShot & { from: number; to: number; tl: TLine[] };
+
+export const storyTimeline = (spec: StorySpec) => {
+  let at = f(INTRO_MS) - f(SHOT_LEAD_MS);
+  const shots: TShot[] = spec.shots.map((sh, si) => {
+    const from = at;
+    at += f(SHOT_LEAD_MS);
+    const tl: TLine[] = sh.lines.map((l) => {
+      const a = at;
+      at += f(l.ms ?? 2000) + f(GAP_MS + (l.pauseAfter ?? 0));
+      return { ...l, from: a, to: a + f(l.ms ?? 2000), shot: si };
+    });
+    return { ...sh, from, to: at, tl };
+  });
+  return { shots, lines: shots.flatMap((s) => s.tl), end: at + f(OUTRO_MS), outroAt: at };
+};
+
+/* ---------- layout ---------- */
+
+type Pos = { x: number; y: number; size: number; on: boolean };
+
+const layoutShot = (spec: StorySpec, shot: StoryShot, wide: boolean): Record<string, Pos> => {
+  const keys = Object.keys(shot.stage).sort((a, b) => shot.stage[a] - shot.stage[b]);
+  const out: Record<string, Pos> = {};
+  const sizeOf = (k: string) => {
+    const c = spec.cast[k];
+    const kind = c.kind ?? "penguin";
+    return (c.h ?? 360) / (CHARACTERS[kind]?.height ?? 360);
+  };
+  if (wide) {
+    for (const k of keys) out[k] = { x: 80 + shot.stage[k] * 1760, y: 880, size: sizeOf(k), on: true };
+    return out;
+  }
+  const n = keys.length;
+  if (shot.stageP) {
+    for (const k of keys) {
+      const [x, row] = shot.stageP[k] ?? [shot.stage[k], "f"];
+      out[k] = row === "f" ? { x: x * 1080, y: 1610, size: sizeOf(k) * 0.86, on: true } : { x: x * 1080, y: 1300, size: sizeOf(k) * 0.74, on: true };
+    }
+    return out;
+  }
+  if (n <= 3) {
+    keys.forEach((k, i) => (out[k] = { x: ((i + 0.5) * 1080) / n, y: 1600, size: sizeOf(k) * 1.2, on: true }));
+    return out;
+  }
+  // two rows, alternating so left/right order is kept
+  const front = keys.filter((_, i) => i % 2 === 0);
+  const back = keys.filter((_, i) => i % 2 === 1);
+  front.forEach((k, i) => (out[k] = { x: ((i + 0.5) * 1080) / front.length, y: 1610, size: sizeOf(k) * 0.86, on: true }));
+  back.forEach((k, i) => (out[k] = { x: ((i + 0.5) * 1080) / back.length, y: 1300, size: sizeOf(k) * 0.74, on: true }));
+  return out;
+};
+
+/** Where a character is at a frame: walks between shot positions, enters/exits from the nearest side. */
+const usePositions = (spec: StorySpec, shots: TShot[], wide: boolean) => {
+  const W = wide ? 1920 : 1080;
+  const layouts = shots.map((s) => layoutShot(spec, s, wide));
+  return (key: string, frame: number): (Pos & { walking: number }) | null => {
+    let si = shots.findIndex((s) => frame >= s.from && frame < s.to);
+    if (si < 0) si = frame < shots[0].from ? 0 : shots.length - 1;
+    const cur = layouts[si][key];
+    const prevL = si > 0 ? layouts[si - 1][key] : undefined;
+    const off = (p: Pos | undefined, toward?: Pos): Pos => {
+      const ref = p ?? toward;
+      const side = ref && ref.x > W / 2 ? W + 260 : -260;
+      return { x: side, y: ref?.y ?? (wide ? 880 : 1600), size: ref?.size ?? 1, on: false };
+    };
+    const target = cur ?? off(prevL);
+    const start = prevL ?? off(undefined, cur);
+    if (!cur && !prevL) return null;
+    const local = frame - shots[si].from;
+    const t = si === 0 && !prevL ? interpolate(frame, [f(INTRO_MS) - 40, f(INTRO_MS) - 40 + WALK], [0, 1], clamp) : interpolate(local, [0, WALK], [0, 1], clamp);
+    const e = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+    const moving = Math.abs(target.x - start.x) > 2 && t > 0 && t < 1;
+    if (!cur && t >= 1) return null;
+    return {
+      x: mix(start.x, target.x, e),
+      y: mix(start.y, target.y, e),
+      size: mix(start.size, target.size, e),
+      on: !!cur,
+      walking: moving ? 1 : 0,
+    };
+  };
+};
+
+/* ---------- character acting ---------- */
+
+const actsAt = (shots: TShot[], key: string, frame: number): { act: Act; since: number } => {
+  const si = shots.findIndex((s) => frame >= s.from && frame < s.to);
+  const shot = shots[si < 0 ? shots.length - 1 : si];
+  let act: Act = "idle";
+  let since = shot.from;
+  for (const l of shot.tl) {
+    if (l.from > frame) break;
+    const a = l.acts?.[key];
+    if (a && a !== act) {
+      act = a;
+      since = l.from;
+    }
+  }
+  return { act, since };
+};
+
+const FLY = (wide: boolean) => (wide ? 330 : 380);
+
+const Actor: React.FC<{
+  k: string;
+  spec: StorySpec;
+  shots: TShot[];
+  lines: TLine[];
+  pos: (k: string, fr: number) => (Pos & { walking: number }) | null;
+  env: Envelopes;
+  phase: number;
+  wide: boolean;
+  lit: number;
+}> = ({ k, spec, shots, lines, pos, env, phase, wide, lit }) => {
+  const frame = useCurrentFrame();
+  const p = pos(k, frame);
+  if (!p) return null;
+  const c = spec.cast[k];
+  const kind = c.kind ?? "penguin";
+  const entry = CHARACTERS[kind];
+  if (!entry) return null;
+  const { C } = entry;
+  const t = frame + phase * 17;
+
+  // talking: real loudness of the line this character is saying
+  const line = lines.find((l) => frame >= l.from && frame < l.to && (l.who === k || l.who === "all"));
+  const lvl = line && line.file ? (env[line.file]?.[frame - line.from] ?? 0) : 0;
+  const talking = line ? 1 : 0;
+
+  const { act, since } = actsAt(shots, k, frame);
+  const w = interpolate(frame - since, [0, 8], [0, 1], clamp);
+  const s = p.size;
+
+  let dy = 0;
+  let dx = 0;
+  let rot = Math.sin(t * 0.07) * 2.5;
+  let armL = 22 - Math.sin(t * 0.1 + 1) * 8;
+  let armR = -22 + Math.sin(t * 0.1) * 8;
+  let squash = 0;
+
+  // walking: little hops
+  if (p.walking) {
+    const ph = (frame * Math.PI) / 7;
+    dy -= Math.abs(Math.sin(ph)) * 34;
+    rot += Math.sin(ph) * 6;
+    armL = 40 + Math.sin(ph) * 20;
+    armR = -40 + Math.sin(ph) * 20;
+  }
+
+  const fly = FLY(wide);
+  switch (act) {
+    case "jump": {
+      const ph = ((frame - since) % 22) / 22;
+      dy -= Math.sin(ph * Math.PI) * 90 * w;
+      squash = ph < 0.12 ? 1 - ph / 0.12 : 0;
+      armL = mix(armL, 150, w);
+      armR = mix(armR, -150, w);
+      break;
+    }
+    case "hop": {
+      const ph = ((frame - since) % 18) / 18;
+      dy -= Math.sin(ph * Math.PI) * 120 * w;
+      squash = ph < 0.15 ? 1 - ph / 0.15 : 0;
+      armL = mix(armL, 70, w);
+      armR = mix(armR, -70, w);
+      break;
+    }
+    case "wave":
+      armR = mix(armR, -150 + Math.sin(frame * 0.5) * 28, w);
+      armL = mix(armL, 30, w);
+      rot += Math.sin(frame * 0.12) * 3 * w;
+      break;
+    case "shiver":
+      dx += Math.sin(frame * 2.1) * 5 * w;
+      armL = mix(armL, 60, w);
+      armR = mix(armR, -60, w);
+      rot += 7 * w; // lean against the wind
+      break;
+    case "sad":
+      rot += -4 * w;
+      armL = mix(armL, 8, w);
+      armR = mix(armR, -8, w);
+      dy += 6 * w;
+      break;
+    case "look":
+      rot += Math.sin((frame - since) * 0.09) * 10 * w;
+      armR = mix(armR, -155, w);
+      break;
+    case "dig": {
+      const ph = Math.sin((frame - since) * 0.55);
+      armL = mix(armL, 40 + ph * 50, w);
+      armR = mix(armR, -40 + ph * 50, w);
+      rot += (10 + ph * 5) * w;
+      dy += Math.abs(ph) * 8 * w;
+      break;
+    }
+    case "fly":
+    case "flylook":
+      break;
+  }
+
+  // flying: rise up, bob, come back down when the act changes
+  const flyState = (fr: number) => {
+    const a = actsAt(shots, k, fr);
+    return a.act === "fly" || a.act === "flylook";
+  };
+  const flyingNow = flyState(frame);
+  // find how long we've been (not) flying for a smooth rise/fall
+  let up = 0;
+  if (flyingNow) up = interpolate(frame - since, [0, 26], [0, 1], clamp);
+  else {
+    // landing: was flying until `since`?
+    const wasFlying = since > 0 && flyState(since - 1);
+    up = wasFlying ? interpolate(frame - since, [0, 26], [1, 0], clamp) : 0;
+  }
+  const upE = up * up * (3 - 2 * up);
+  dy -= upE * fly + upE * Math.sin(frame * 0.12) * 14;
+  if (up > 0) {
+    armL = mix(armL, 110 + Math.sin(frame * 0.3) * 20, upE);
+    armR = mix(armR, -110 - Math.sin(frame * 0.3) * 20, upE);
+    rot += upE * Math.sin(frame * 0.08) * 6;
+    if (act === "flylook") rot += Math.sin((frame - since) * 0.08) * 12;
+  }
+
+  // gestures while talking
+  if (talking && act === "idle" && !p.walking) {
+    armR = mix(armR, -60 + Math.sin(frame * 0.18) * 35, 0.8);
+    rot += Math.sin(frame * 0.2) * 2;
+  }
+
+  const breathe = Math.sin(t * 0.15);
+  const sy = (1 + breathe * 0.025) * (1 - 0.14 * squash) * (1 + lvl * 0.04);
+  const sx = (1 - breathe * 0.02) * (1 + 0.12 * squash);
+  const mouth = talking ? 0.12 + 0.88 * lvl : act === "jump" || act === "hop" ? 0.55 : act === "sad" ? 0.05 : 0.15;
+  const cyc = (frame + phase * 29) % 95;
+  const blink = cyc < 6 ? interpolate(cyc, [0, 3, 6], [1, 0.08, 1]) : 1;
+  const pose = { blink, mouth, armL, armR, t };
+
+  const x = p.x + dx;
+  const y = p.y + dy * s;
+  return (
+    <>
+      <Shadow x={p.x} y={p.y} enterAt={-100} danceAt={0} phase={0} size={s * 0.9 * (1 - upE * 0.5)} />
+      {kind === "tree" && lit > 0 ? <TreeGlow x={x} y={y} s={s} lit={lit} /> : null}
+      <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${sx * s} ${sy * s})`}>
+        {kind === "tree" ? <ChristmasTree {...pose} noStar /> : <C {...pose} />}
+      </g>
+      {talking ? <TalkMarker x={x} y={y - (entry.height + 40) * s} color={c.color} /> : null}
+    </>
+  );
+};
+
+const TalkMarker: React.FC<{ x: number; y: number; color: string }> = ({ x, y, color }) => {
+  const frame = useCurrentFrame();
+  const b = Math.sin(frame * 0.25) * 6;
+  return (
+    <g transform={`translate(${x} ${y + b})`}>
+      <path d="M -16 -20 L 16 -20 L 0 0 Z" fill={color} stroke={OUTLINE} strokeWidth={5} strokeLinejoin="round" />
+    </g>
+  );
+};
+
+const TreeGlow: React.FC<{ x: number; y: number; s: number; lit: number }> = ({ x, y, s, lit }) => {
+  const frame = useCurrentFrame();
+  return (
+    <g opacity={lit}>
+      <defs>
+        <radialGradient id="treeglow">
+          <stop offset="0%" stopColor="#fff3a0" stopOpacity={0.9} />
+          <stop offset="100%" stopColor="#fff3a0" stopOpacity={0} />
+        </radialGradient>
+      </defs>
+      <ellipse cx={x} cy={y - 230 * s} rx={(330 + Math.sin(frame * 0.1) * 15) * s} ry={330 * s} fill="url(#treeglow)" />
+    </g>
+  );
+};
+
+/* ---------- the star ---------- */
+
+const anchors = (pos: (k: string, fr: number) => (Pos & { walking: number }) | null, spec: StorySpec, wide: boolean) => (where: StarAt, fr: number) => {
+  if (where === "away") return { x: wide ? 2150 : 1300, y: wide ? 80 : 500, hidden: true };
+  const key = where === "tree" ? Object.keys(spec.cast).find((k) => spec.cast[k].kind === "tree") ?? "" : where;
+  const p = pos(key, fr);
+  if (!p) return { x: -300, y: 0, hidden: true };
+  const kind = spec.cast[key].kind ?? "penguin";
+  const h = CHARACTERS[kind]?.height ?? 300;
+  // top of the head (tree: its own star spot; snowman: on the hat)
+  const top = kind === "tree" ? 440 : kind === "snowman" ? 505 : h + 55;
+  return { x: p.x, y: p.y - top * p.size, hidden: false };
+};
+
+const StarProp: React.FC<{ lines: TLine[]; at: (w: StarAt, fr: number) => { x: number; y: number; hidden: boolean }; lightAt: number; wide: boolean; pos: (k: string, fr: number) => (Pos & { walking: number }) | null }> = ({
+  lines,
+  at,
+  lightAt,
+  wide,
+}) => {
+  const frame = useCurrentFrame();
+  // star state changes, in order
+  const changes = lines.filter((l) => l.star).map((l) => ({ from: l.from, where: l.star as StarAt }));
+  if (!changes.length || frame < changes[0].from - 200) {
+    // before any instruction the star sits on the tree
+  }
+  let idx = -1;
+  for (let i = 0; i < changes.length; i++) if (changes[i].from <= frame) idx = i;
+  const curW: StarAt = idx >= 0 ? changes[idx].where : "tree";
+  const prevW: StarAt = idx > 0 ? changes[idx - 1].where : "tree";
+  const since = idx >= 0 ? changes[idx].from : 0;
+  const away = curW === "away";
+  const dur = away ? 70 : 30;
+  // the star blows away a moment into the line
+  const startAt = since + (away ? 24 : 0);
+  const t = prevW === "away" ? 1 : interpolate(frame, [startAt, startAt + dur], [0, 1], clamp);
+  const a = at(prevW, Math.min(frame, startAt));
+  const b = at(curW, frame);
+  const e = t * t * (3 - 2 * t);
+  let x = mix(a.x, b.x, e);
+  let y = mix(a.y, b.y, e) - Math.sin(e * Math.PI) * (away ? 160 : 120);
+  if (away) {
+    x += Math.sin(t * 14) * 20 * t;
+    y += Math.cos(t * 11) * 25 * t;
+  }
+  if (curW === "away" && t >= 1) return null;
+  if (b.hidden && !away && t >= 1) return null;
+  const spin = away ? t * 900 : Math.sin(frame * 0.1) * 12 + (t > 0 && t < 1 ? e * 360 : 0);
+  const lit = interpolate(frame, [lightAt, lightAt + 20], [0, 1], clamp);
+  const s = (wide ? 1.15 : 1.25) * (1 + lit * 0.35 + lit * Math.sin(frame * 0.2) * 0.06);
+  const rays = 12;
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <circle r={70 * s + lit * 60} fill="#fff6b0" opacity={0.35 + 0.25 * Math.sin(frame * 0.15) + lit * 0.3} />
+      {lit > 0
+        ? Array.from({ length: rays }).map((_, i) => {
+            const ang = (i / rays) * Math.PI * 2 + frame * 0.02;
+            const r1 = 70 * s;
+            const r2 = (150 + Math.sin(frame * 0.2 + i) * 30) * s;
+            return (
+              <line
+                key={i}
+                x1={Math.cos(ang) * r1}
+                y1={Math.sin(ang) * r1}
+                x2={Math.cos(ang) * r2}
+                y2={Math.sin(ang) * r2}
+                stroke="#ffe066"
+                strokeWidth={10}
+                strokeLinecap="round"
+                opacity={lit * 0.85}
+              />
+            );
+          })
+        : null}
+      <g transform={`rotate(${spin}) scale(${s})`}>
+        <path d={starPath(0, 0, 38, 17)} fill="#ffd60a" stroke={OUTLINE} strokeWidth={6} strokeLinejoin="round" />
+        <path d={starPath(-4, -4, 18, 8)} fill="#fff6b0" opacity={0.8} />
+      </g>
+    </g>
+  );
+};
+
+/* ---------- props & effects ---------- */
+
+const SnowPile: React.FC<{ x: number; y: number; s: number; digFrom: number; digTo: number }> = ({ x, y, s, digFrom, digTo }) => {
+  const frame = useCurrentFrame();
+  const digging = frame >= digFrom && frame < digTo;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <path d="M -170 0 Q -150 -150 -40 -170 Q 60 -200 120 -120 Q 175 -60 170 0 Z" fill="#ffffff" stroke={OUTLINE} strokeWidth={7} strokeLinejoin="round" />
+      <path d="M -110 -110 Q -60 -150 0 -150" stroke="#cfeaff" strokeWidth={14} fill="none" strokeLinecap="round" />
+      {digging
+        ? Array.from({ length: 10 }).map((_, i) => {
+            const ph = ((frame - digFrom + i * 5) % 24) / 24;
+            const dir = random(`d${i}`) > 0.5 ? 1 : -1;
+            return <circle key={i} cx={dir * ph * (120 + random(`r${i}`) * 90)} cy={-150 - Math.sin(ph * Math.PI) * 170} r={14 + random(`s${i}`) * 10} fill="#ffffff" stroke={OUTLINE} strokeWidth={4} opacity={1 - ph} />;
+          })
+        : null}
+    </g>
+  );
+};
+
+const Pond: React.FC<{ x: number; y: number; w: number }> = ({ x, y, w }) => {
+  const frame = useCurrentFrame();
+  return (
+    <g>
+      <ellipse cx={x} cy={y} rx={w} ry={w * 0.2} fill="#a9e2ff" stroke={OUTLINE} strokeWidth={7} />
+      <ellipse cx={x - w * 0.2} cy={y - w * 0.05} rx={w * 0.45} ry={w * 0.06} fill="#ffffff" opacity={0.6 + 0.2 * Math.sin(frame * 0.1)} />
+    </g>
+  );
+};
+
+const Wind: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { width, height } = useVideoConfig();
+  return (
+    <svg width={width} height={height} style={{ position: "absolute", inset: 0 }}>
+      {Array.from({ length: 16 }).map((_, i) => {
+        const v = 28 + random(`wv${i}`) * 22;
+        const y = random(`wy${i}`) * height * 0.8 + Math.sin(frame * 0.1 + i) * 20;
+        const x = ((random(`wx${i}`) * (width + 600) + frame * v) % (width + 600)) - 300;
+        const len = 120 + random(`wl${i}`) * 160;
+        return <path key={i} d={`M ${x} ${y} q ${len / 2} -18 ${len} 0`} stroke="#ffffff" strokeWidth={7} strokeLinecap="round" fill="none" opacity={0.75} />;
+      })}
+      {Array.from({ length: 70 }).map((_, i) => {
+        const v = 22 + random(`fv${i}`) * 18;
+        const x = ((random(`fx${i}`) * (width + 200) + frame * v) % (width + 200)) - 100;
+        const y = ((random(`fy${i}`) * height + frame * 4) % height);
+        return <circle key={`f${i}`} cx={x} cy={y} r={5 + random(`fr${i}`) * 7} fill="#ffffff" />;
+      })}
+    </svg>
+  );
+};
+
+const Sparkles: React.FC<{ x: number; y: number; spread: number }> = ({ x, y, spread }) => {
+  const frame = useCurrentFrame();
+  return (
+    <g>
+      {Array.from({ length: 22 }).map((_, i) => {
+        const ph = ((frame + i * 13) % 50) / 50;
+        const px = x + (random(`spx${i}`) - 0.5) * spread;
+        const py = y + (random(`spy${i}`) - 0.5) * spread * 0.9;
+        const r = 10 + random(`spr${i}`) * 14;
+        const sc = Math.sin(ph * Math.PI);
+        return <path key={i} d={starPath(px, py, r * sc, r * sc * 0.4, 4)} fill={["#ffd60a", "#ffffff", "#ff9bd2", "#9be7ff"][i % 4]} opacity={sc} />;
+      })}
+    </g>
+  );
+};
+
+const CountPop: React.FC<{ at: number[]; wide: boolean }> = ({ at, wide }) => {
+  const frame = useCurrentFrame();
+  const { fps, width } = useVideoConfig();
+  const i = at.reduce((acc, a, j) => (frame >= a ? j : acc), -1);
+  if (i < 0 || frame > at[at.length - 1] + 40) return null;
+  const local = frame - at[i];
+  const pop = spring({ frame: local, fps, config: { damping: 8, stiffness: 220 } });
+  const colors = ["#ff3b3b", "#2fa8ff", "#3ec43e"];
+  const size = wide ? 230 : 260;
+  return (
+    <div style={{ position: "absolute", left: 0, width, top: wide ? 40 : 560, display: "flex", justifyContent: "center", fontFamily, fontWeight: 900 }}>
+      <span style={{ position: "relative", fontSize: size, lineHeight: 1, scale: `${pop}`, display: "inline-block" }}>
+        <span style={{ position: "absolute", color: OUTLINE, WebkitTextStroke: `${size * 0.2}px ${OUTLINE}`, translate: "0 10px" }}>{i + 1}</span>
+        <span style={{ position: "absolute", color: "#fff", WebkitTextStroke: `${size * 0.14}px #fff` }}>{i + 1}</span>
+        <span style={{ position: "relative", color: colors[i % 3] }}>{i + 1}</span>
+      </span>
+    </div>
+  );
+};
+
+/* ---------- captions ---------- */
+
+const Caption: React.FC<{ lines: TLine[]; spec: StorySpec; wide: boolean }> = ({ lines, spec, wide }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const l = lines.find((x) => frame >= x.from - 4 && frame < x.to + 8);
+  if (!l) return null;
+  const who = l.who === "all" ? { name: "Everyone", color: "#ff8a1f" } : spec.cast[l.who];
+  const narrator = l.who === "narrator";
+  const pop = spring({ frame: frame - l.from + 4, fps, config: { damping: 14, stiffness: 220 } });
+  const out = interpolate(frame, [l.to + 2, l.to + 8], [1, 0], clamp);
+  const box = wide ? { left: 150, width: 1620, top: 905, minHeight: 150 } : { left: 40, width: 1000, top: 1655, minHeight: 200 };
+  const words = l.text.split(" ");
+  const prog = interpolate(frame, [l.from, l.to - 4], [0, words.length], clamp);
+  const fs = wide ? (l.text.length > 90 ? 46 : 52) : l.text.length > 90 ? 46 : 52;
+  return (
+    <div style={{ position: "absolute", ...box, opacity: out, scale: `${interpolate(pop, [0, 1], [0.9, 1])}`, fontFamily, fontWeight: 900 }}>
+      <div
+        style={{
+          background: narrator ? "#fffdf4" : "#ffffff",
+          border: `7px solid ${OUTLINE}`,
+          borderRadius: 44,
+          boxShadow: `0 10px 0 rgba(43,26,61,0.25), inset 0 -10px 0 ${who.color}22`,
+          padding: wide ? "26px 48px 22px" : "38px 36px 26px",
+          minHeight: box.minHeight - 60,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          textAlign: "center",
+          fontSize: fs,
+          lineHeight: 1.18,
+          textWrap: "balance",
+          fontStyle: narrator ? "normal" : "normal",
+        }}
+      >
+        <span>
+          {words.map((wd, i) => (
+            <span key={i} style={{ color: i < prog ? (narrator ? OUTLINE : who.color) : "rgba(43,26,61,0.35)" }}>
+              {wd}
+              {i < words.length - 1 ? " " : ""}
+            </span>
+          ))}
+        </span>
+      </div>
+      {!narrator ? (
+        <div
+          style={{
+            position: "absolute",
+            left: 46,
+            top: -34,
+            background: who.color,
+            color: "#fff",
+            border: `6px solid ${OUTLINE}`,
+            borderRadius: 30,
+            padding: "4px 26px",
+            fontSize: wide ? 34 : 36,
+          }}
+        >
+          {who.name}
+        </div>
+      ) : null}
+    </div>
+  );
+};
+
+/* ---------- composition ---------- */
+
+export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways?: boolean }> = ({ spec, env, titleAlways }) => {
+  const frame = useCurrentFrame();
+  const { width, height, durationInFrames, fps } = useVideoConfig();
+  const wide = width > height;
+  const { shots, lines, outroAt } = storyTimeline(spec);
+  const pos = usePositions(spec, shots, wide);
+  const at = anchors(pos, spec, wide);
+  const keys = Object.keys(spec.cast).filter((k) => k !== "narrator");
+  const lightLine = lines.find((l) => l.lightup);
+  const lightAt = lightLine ? lightLine.from + 10 : 1e9;
+  const lit = interpolate(frame, [lightAt, lightAt + 20], [0, 1], clamp);
+  const si = Math.max(0, shots.findIndex((s) => frame >= s.from && frame < s.to));
+  const shot = shots[si] ?? shots[shots.length - 1];
+  const last = shots[shots.length - 1];
+  const dusk = interpolate(frame, [last.from, last.from + 60], [0, 0.42], clamp) * (1 - lit * 0.35);
+
+  // music ducks under voices
+  const ranges = lines.map((l) => [l.from, l.to] as const);
+  const musicVol = (fr: number) => {
+    let d = 1e9;
+    for (const [a, b] of ranges) d = Math.min(d, fr < a ? a - fr : fr > b ? fr - b : 0);
+    const duck = interpolate(d, [0, 12], [0.12, 0.3], clamp);
+    return duck * interpolate(fr, [0, 15], [0, 1], clamp) * interpolate(fr, [durationInFrames - 45, durationInFrames], [1, 0], clamp);
+  };
+
+  const order = keys
+    .map((k, i) => ({ k, i, p: pos(k, frame) }))
+    .filter((x) => x.p)
+    .sort((a, b) => (a.p!.y - b.p!.y) || (a.k === "twinkle" ? -1 : 0));
+
+  const pileShot = shots.find((s) => s.pile !== undefined);
+  const digLine = lines.find((l) => l.acts && Object.values(l.acts).includes("dig"));
+  const pondShot = shots.find((s) => s.pond);
+
+  const titleOut = titleAlways ? 1 : interpolate(frame, [f(INTRO_MS) + 20, f(INTRO_MS) + 35], [1, 0], clamp);
+  const move = spring({ frame: frame - 70, fps, config: { damping: 14, stiffness: 90 } });
+  const endPop = spring({ frame: frame - outroAt, fps, config: { damping: 10, stiffness: 120 } });
+
+  return (
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      <Audio src={staticFile(spec.music)} volume={musicVol} />
+      {lines.map((l, i) =>
+        l.file ? (
+          <Sequence key={`v${i}`} from={l.from} durationInFrames={l.to - l.from + 10}>
+            <Audio src={staticFile(l.file)} volume={l.gain ?? 1} />
+          </Sequence>
+        ) : null,
+      )}
+      {lines.map((l, i) =>
+        l.sfx ? (
+          <Sequence key={`s${i}`} from={l.from + (l.sfx === "dig" ? 30 : 0)} durationInFrames={110}>
+            <Audio src={staticFile(`stories/${spec.slug}/sfx-${l.sfx}.mp3`)} volume={l.sfx === "wind" ? 0.7 : 0.45} />
+          </Sequence>
+        ) : null,
+      )}
+
+      <SceneBack kind={spec.scene} />
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, #1b2266 0%, #3a3590 60%, #6a55b8 100%)", opacity: dusk }} />
+      {shot.wind ? <Wind /> : null}
+
+      <svg width={width} height={height} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        {pondShot && frame >= pondShot.from && frame < pondShot.to ? <Pond x={wide ? 1560 : 880} y={wide ? 905 : 1625} w={wide ? 300 : 260} /> : null}
+        {pileShot && frame >= pileShot.from && frame < pileShot.to ? (
+          <SnowPile x={wide ? 80 + (pileShot.pile ?? 0.85) * 1760 : 1010} y={wide ? 885 : 1590} s={wide ? 1 : 0.75} digFrom={digLine?.from ?? 0} digTo={digLine?.to ?? 0} />
+        ) : null}
+        {order.map(({ k, i }) => (
+          <Actor key={k} k={k} spec={spec} shots={shots} lines={lines} pos={pos} env={env} phase={i + 1} wide={wide} lit={lit} />
+        ))}
+        <StarProp lines={lines} at={at} lightAt={lightAt} wide={wide} pos={pos} />
+        {lit > 0 ? <Sparkles x={width / 2} y={wide ? 450 : 1000} spread={wide ? 1600 : 1000} /> : null}
+        {keys.map((k) => {
+          const p = pos(k, frame);
+          if (!p) return null;
+          // little burst when a character first walks on
+          const firstShot = shots.findIndex((s) => s.stage[k] !== undefined);
+          const enter = firstShot === 0 ? f(INTRO_MS) - 40 : shots[firstShot].from;
+          return frame - enter < 30 && frame >= enter ? <Burst key={`b${k}`} x={p.x} y={p.y - 150 * p.size} local={frame - enter - 20} /> : null;
+        })}
+      </svg>
+
+      {lit > 0 ? <Confetti startAt={lightAt} count={wide ? 90 : 70} /> : null}
+      {lines
+        .filter((l) => l.count && l.countAt)
+        .map((l, i) => (
+          <CountPop key={i} at={(l.countAt ?? []).map((ms) => l.from + f(ms))} wide={wide} />
+        ))}
+      <Caption lines={lines} spec={spec} wide={wide} />
+
+      {/* title: big at the start, then small at the top (portrait keeps it) */}
+      {titleOut > 0 || !wide ? (
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            width,
+            top: interpolate(move, [0, 1], wide ? [300, 40] : [620, 150]),
+            display: "flex",
+            justifyContent: "center",
+            scale: `${interpolate(move, [0, 1], wide ? [1.15, titleAlways ? 1 : 0.8] : [1.1, 0.78]) * (wide ? titleOut : 1)}`,
+            opacity: wide ? 1 : frame >= outroAt ? 1 - endPop : 1,
+          }}
+        >
+          <BouncyTitle lines={wide ? spec.title.landscape : spec.title.portrait} start={6} size={wide ? 120 : 118} />
+        </div>
+      ) : null}
+
+      {frame >= outroAt ? (
+        <div style={{ position: "absolute", left: 0, width, top: wide ? 230 : 640, display: "flex", justifyContent: "center", scale: `${endPop}` }}>
+          <BouncyTitle lines={["The End!"]} start={outroAt} size={wide ? 200 : 150} />
+        </div>
+      ) : null}
+      {frame >= outroAt ? <Confetti startAt={outroAt} count={wide ? 80 : 60} /> : null}
+    </AbsoluteFill>
+  );
+};

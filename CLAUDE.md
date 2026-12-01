@@ -46,3 +46,14 @@ gitignored, so send them to the user directly.
 Bright, saturated colors, thick dark outlines (`#2b1a3d`), cute faces (blinking, talking
 mouths, cheeks), characters that wave and dance on the beat, sparkles, rainbow and
 confetti in the chorus. Text uses Nunito Black with a white outline and rainbow letters.
+
+## Stories (narrated cartoon stories)
+
+- Spec: `cartoon/src/stories/<slug>.json` (cast with ElevenLabs voice ids, shots with stage positions,
+  lines with `acts`, `star`, `sfx`, `lightup`, `count`). Register it in `cartoon/src/stories/index.ts`.
+- `python3 -I tools/story.py tts <slug>` voices only the lines that have no audio yet (TTS costs ~1 credit/char;
+  a 2.5-minute story is ~1,800 credits). Then run `env` (free mouth envelopes), `sfx` (free, ffmpeg), and
+  `music` (one instrumental bed, ~14 credits/sec).
+- `tools/render_story.sh <slug>` renders the Short (the whole story, 9:16, ≤3 min), the 16:9 video,
+  phone-size copies, cover, thumbnail, `.srt` and `.md` into `publishing/<slug>/`.
+- The owner downloads on a phone: always send the `-phone.mp4` copies.

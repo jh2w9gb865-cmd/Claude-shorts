@@ -5,6 +5,8 @@ import { ColorsCartoon } from "./colors/ColorsCartoon";
 import { CharacterSheet } from "./engine/Sheet";
 import { SongVideo, shortEnd } from "./engine/SongVideo";
 import { SONGS } from "./songs";
+import { STORIES } from "./stories";
+import { StoryVideo, storyTimeline } from "./engine/StoryVideo";
 import { COMPILATION_LEN, Compilation, CompilationThumb, MixTeaserShort, TEASER_LEN } from "./compilation/Compilation";
 
 export const RemotionRoot: React.FC = () => {
@@ -40,6 +42,16 @@ export const RemotionRoot: React.FC = () => {
           />
         </Folder>
       ))}
+      {STORIES.map(({ spec, env }) => {
+        const len = storyTimeline(spec).end;
+        return (
+          <Folder key={spec.id} name={`Story-${spec.id}`}>
+            <Composition id={`${spec.id}Short`} component={StoryVideo} durationInFrames={len} fps={30} width={1080} height={1920} defaultProps={{ spec, env }} />
+            <Composition id={`${spec.id}Wide`} component={StoryVideo} durationInFrames={len} fps={30} width={1920} height={1080} defaultProps={{ spec, env }} />
+            <Composition id={`${spec.id}Thumb`} component={StoryVideo} durationInFrames={len} fps={30} width={1920} height={1080} defaultProps={{ spec, env, titleAlways: true }} />
+          </Folder>
+        );
+      })}
       <Composition id="DevCharacterSheet" component={CharacterSheet} durationInFrames={30} fps={30} width={2700} height={1800} />
     </>
   );

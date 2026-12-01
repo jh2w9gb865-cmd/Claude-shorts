@@ -3,7 +3,7 @@ import { starPath } from "../cartoon/shared";
 import { Cheeks, Eye, Mouth } from "../characters/Animals";
 import { Face, FurArm, Legs, O, Pose, StickArm, fill } from "./kit";
 
-export const ChristmasTree: React.FC<Pose> = (p) => {
+export const ChristmasTree: React.FC<Pose & { noStar?: boolean }> = (p) => {
   const ornaments: [number, number, string][] = [
     [-90, -110, "#ff3b3b"], [70, -120, "#2fa8ff"], [-60, -215, "#ffd60a"], [55, -225, "#ff4f9a"],
     [-35, -320, "#8e5bff"], [40, -330, "#ff8a1f"], [110, -105, "#ffd60a"], [-115, -100, "#2fa8ff"],
@@ -20,9 +20,11 @@ export const ChristmasTree: React.FC<Pose> = (p) => {
       {ornaments.map(([x, y, c], i) => (
         <circle key={i} cx={x} cy={y} r={13} fill={c} stroke={O} strokeWidth={4} opacity={0.6 + 0.4 * Math.abs(Math.sin(p.t * 0.15 + i))} />
       ))}
-      <g transform={`rotate(${Math.sin(p.t * 0.1) * 12} 0 -440)`}>
-        <path d={starPath(0, -440, 36, 16)} {...fill("#ffd60a")} />
-      </g>
+      {p.noStar ? null : (
+        <g transform={`rotate(${Math.sin(p.t * 0.1) * 12} 0 -440)`}>
+          <path d={starPath(0, -440, 36, 16)} {...fill("#ffd60a")} />
+        </g>
+      )}
       <StickArm x={-112} y={-150} angle={p.armL} side={-1} />
       <StickArm x={112} y={-150} angle={p.armR} side={1} />
       <Face p={p} y={-172} dx={32} r={16} mouthY={-132} />

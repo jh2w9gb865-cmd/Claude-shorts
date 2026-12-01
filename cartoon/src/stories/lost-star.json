@@ -1,0 +1,561 @@
+{
+  "slug": "lost-star",
+  "id": "LostStar",
+  "title": {
+    "landscape": [
+      "Pippa and the",
+      "Lost Christmas Star"
+    ],
+    "portrait": [
+      "Pippa and the",
+      "Lost Christmas",
+      "Star"
+    ]
+  },
+  "scene": "snow",
+  "music": "stories/lost-star/music.mp3",
+  "cast": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "color": "#6b4bd8"
+    },
+    "pippa": {
+      "kind": "penguin",
+      "name": "Pippa Penguin",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "color": "#2b3a67",
+      "h": 300,
+      "about": "a brave little penguin who never gives up",
+      "emoji": "🐧"
+    },
+    "twinkle": {
+      "kind": "tree",
+      "name": "Twinkle the Tree",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "color": "#2fae4a",
+      "h": 470,
+      "about": "a sweet Christmas tree with the shiniest star",
+      "emoji": "🎄"
+    },
+    "bella": {
+      "kind": "bunny",
+      "name": "Bella Bunny",
+      "voice": "FGY2WhTYpPnrIDTdsKH5",
+      "color": "#ff4f9a",
+      "h": 360,
+      "about": "the best hopper on Snowy Hill",
+      "emoji": "🐰"
+    },
+    "polo": {
+      "kind": "polarbear",
+      "name": "Polo Polar Bear",
+      "voice": "nPczCjzI2devNBz1zQrb",
+      "color": "#2fa8ff",
+      "h": 380,
+      "about": "big, strong and gentle",
+      "emoji": "🐻‍❄️"
+    },
+    "rudy": {
+      "kind": "reindeer",
+      "name": "Rudy Reindeer",
+      "voice": "TX3LPaxmHKxFdv7VOQHJ",
+      "color": "#a8692f",
+      "h": 400,
+      "about": "a little reindeer who can fly",
+      "emoji": "🦌"
+    },
+    "sammy": {
+      "kind": "snowman",
+      "name": "Sammy Snowman",
+      "voice": "N2lVS1w4EtoT3dr4eOWO",
+      "color": "#ff3b3b",
+      "h": 430,
+      "about": "a silly snowman who loves shiny things",
+      "emoji": "⛄"
+    }
+  },
+  "shots": [
+    {
+      "stage": {
+        "pippa": 0.3,
+        "twinkle": 0.62
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "It was Christmas Eve on Snowy Hill. Pippa Penguin was helping her friend, Twinkle the Christmas Tree, get ready for the big night.",
+          "star": "tree",
+          "file": "stories/lost-star/00-narrator.mp3",
+          "ms": 7784,
+          "gain": 1.072
+        },
+        {
+          "who": "pippa",
+          "text": "Wow, Twinkle! Your star is the shiniest star I have ever seen!",
+          "acts": {
+            "pippa": "jump"
+          },
+          "file": "stories/lost-star/01-pippa.mp3",
+          "ms": 4545,
+          "gain": 1.023
+        },
+        {
+          "who": "twinkle",
+          "text": "Thank you, Pippa! Tonight, when it gets dark, my star will light up the whole hill!",
+          "acts": {
+            "pippa": "idle"
+          },
+          "file": "stories/lost-star/02-twinkle.mp3",
+          "ms": 4833,
+          "gain": 0.519
+        }
+      ]
+    },
+    {
+      "stage": {
+        "pippa": 0.3,
+        "twinkle": 0.62
+      },
+      "wind": true,
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "But then... whoooosh! A big, cold wind blew across the hill.",
+          "sfx": "wind",
+          "acts": {
+            "pippa": "shiver",
+            "twinkle": "shiver"
+          },
+          "file": "stories/lost-star/03-narrator.mp3",
+          "ms": 5016,
+          "gain": 0.977
+        },
+        {
+          "who": "narrator",
+          "text": "It blew so hard that the star fell off Twinkle's top, and flew far, far away!",
+          "star": "away",
+          "file": "stories/lost-star/04-narrator.mp3",
+          "ms": 5669,
+          "gain": 1.096
+        },
+        {
+          "who": "twinkle",
+          "text": "Oh no! My star! Where did it go?",
+          "acts": {
+            "twinkle": "sad",
+            "pippa": "idle"
+          },
+          "file": "stories/lost-star/05-twinkle.mp3",
+          "ms": 2403,
+          "gain": 0.617
+        },
+        {
+          "who": "pippa",
+          "text": "Don't worry, Twinkle. We will find it! Friends, come and help!",
+          "acts": {
+            "pippa": "wave"
+          },
+          "file": "stories/lost-star/06-pippa.mp3",
+          "ms": 4127,
+          "gain": 0.977
+        }
+      ]
+    },
+    {
+      "stage": {
+        "pippa": 0.28,
+        "bella": 0.66
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Bella Bunny came hopping through the snow. Hop, hop, hop!",
+          "acts": {
+            "bella": "hop"
+          },
+          "file": "stories/lost-star/07-narrator.mp3",
+          "ms": 4415,
+          "gain": 1.109
+        },
+        {
+          "who": "bella",
+          "text": "I can hop very high! Let me look over the snow... Hmm. No star here!",
+          "acts": {
+            "bella": "look"
+          },
+          "file": "stories/lost-star/08-bella.mp3",
+          "ms": 4493,
+          "gain": 1.012
+        }
+      ]
+    },
+    {
+      "stage": {
+        "pippa": 0.2,
+        "bella": 0.36,
+        "polo": 0.68
+      },
+      "pile": 0.86,
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Then Polo the Polar Bear came stomping along.",
+          "file": "stories/lost-star/09-narrator.mp3",
+          "ms": 2873,
+          "gain": 1.023
+        },
+        {
+          "who": "polo",
+          "text": "I am big and strong. I will look inside this big pile of snow!",
+          "file": "stories/lost-star/10-polo.mp3",
+          "ms": 3788,
+          "gain": 1.012
+        },
+        {
+          "who": "narrator",
+          "text": "Dig, dig, dig! But there was only snow, snow, and more snow.",
+          "acts": {
+            "polo": "dig"
+          },
+          "sfx": "dig",
+          "file": "stories/lost-star/11-narrator.mp3",
+          "ms": 5460,
+          "gain": 1.175
+        },
+        {
+          "who": "polo",
+          "text": "Hmm... no star in here.",
+          "acts": {
+            "polo": "sad"
+          },
+          "file": "stories/lost-star/12-polo.mp3",
+          "ms": 2038,
+          "gain": 1.288
+        }
+      ]
+    },
+    {
+      "stage": {
+        "pippa": 0.16,
+        "bella": 0.3,
+        "polo": 0.46,
+        "rudy": 0.72
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Rudy the Reindeer had an idea.",
+          "file": "stories/lost-star/13-narrator.mp3",
+          "ms": 2456,
+          "gain": 1.096
+        },
+        {
+          "who": "rudy",
+          "text": "I can fly up high and look all around! Up, up, up!",
+          "acts": {
+            "rudy": "fly"
+          },
+          "sfx": "sparkle",
+          "file": "stories/lost-star/14-rudy.mp3",
+          "ms": 3239,
+          "gain": 0.944
+        },
+        {
+          "who": "narrator",
+          "text": "Rudy flew over the trees, and looked this way... and that way...",
+          "acts": {
+            "rudy": "flylook"
+          },
+          "file": "stories/lost-star/15-narrator.mp3",
+          "ms": 4441,
+          "gain": 1.047
+        },
+        {
+          "who": "rudy",
+          "text": "I see something shiny! Over there, by the frozen pond!",
+          "acts": {
+            "rudy": "fly",
+            "pippa": "jump",
+            "bella": "jump"
+          },
+          "file": "stories/lost-star/16-rudy.mp3",
+          "ms": 3474,
+          "gain": 1.148
+        }
+      ]
+    },
+    {
+      "stage": {
+        "pippa": 0.14,
+        "bella": 0.27,
+        "polo": 0.41,
+        "rudy": 0.55,
+        "sammy": 0.8
+      },
+      "pond": true,
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "All the friends ran to the frozen pond. And who did they find there?",
+          "star": "sammy",
+          "file": "stories/lost-star/17-narrator.mp3",
+          "ms": 4728,
+          "gain": 1.135
+        },
+        {
+          "who": "narrator",
+          "text": "Sammy the Snowman! And on top of his head... was the Christmas star!",
+          "sfx": "sparkle",
+          "file": "stories/lost-star/18-narrator.mp3",
+          "ms": 5016,
+          "gain": 1.122
+        },
+        {
+          "who": "sammy",
+          "text": "Hello, friends! Look at me! I am a star! Ho, ho, ho!",
+          "acts": {
+            "sammy": "wave"
+          },
+          "file": "stories/lost-star/19-sammy.mp3",
+          "ms": 4441,
+          "gain": 0.776
+        },
+        {
+          "who": "pippa",
+          "text": "Sammy, that star belongs to Twinkle! She needs it for Christmas!",
+          "acts": {
+            "sammy": "idle"
+          },
+          "file": "stories/lost-star/20-pippa.mp3",
+          "ms": 4441,
+          "gain": 1.047
+        },
+        {
+          "who": "sammy",
+          "text": "Oh! I'm sorry! Of course you can have it back. Sharing is caring!",
+          "star": "pippa",
+          "acts": {
+            "pippa": "jump"
+          },
+          "file": "stories/lost-star/21-sammy.mp3",
+          "ms": 4728,
+          "gain": 0.891
+        }
+      ],
+      "stageP": {
+        "pippa": [
+          0.15,
+          "f"
+        ],
+        "polo": [
+          0.46,
+          "f"
+        ],
+        "sammy": [
+          0.8,
+          "f"
+        ],
+        "bella": [
+          0.22,
+          "b"
+        ],
+        "rudy": [
+          0.6,
+          "b"
+        ]
+      }
+    },
+    {
+      "stage": {
+        "pippa": 0.12,
+        "bella": 0.25,
+        "twinkle": 0.5,
+        "rudy": 0.66,
+        "polo": 0.79,
+        "sammy": 0.91
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The friends carried the star all the way back to Twinkle.",
+          "star": "pippa",
+          "file": "stories/lost-star/22-narrator.mp3",
+          "ms": 3422,
+          "gain": 1.084
+        },
+        {
+          "who": "rudy",
+          "text": "I will put it on top!",
+          "star": "rudy",
+          "acts": {
+            "rudy": "fly"
+          },
+          "file": "stories/lost-star/23-rudy.mp3",
+          "ms": 1567,
+          "gain": 0.955
+        },
+        {
+          "who": "narrator",
+          "text": "Rudy flew up, up, up, and put the star right on top of the tree.",
+          "star": "tree",
+          "sfx": "sparkle",
+          "file": "stories/lost-star/24-narrator.mp3",
+          "ms": 4415,
+          "gain": 1.072
+        },
+        {
+          "who": "narrator",
+          "text": "Then everyone counted together. One... two... three!",
+          "acts": {
+            "rudy": "idle"
+          },
+          "count": true,
+          "file": "stories/lost-star/25-narrator.mp3",
+          "ms": 4415,
+          "gain": 1.135,
+          "countAt": [
+            1872,
+            2710,
+            3357
+          ]
+        },
+        {
+          "who": "narrator",
+          "text": "And the star lit up, brighter than ever before!",
+          "lightup": true,
+          "sfx": "magic",
+          "acts": {
+            "pippa": "jump",
+            "bella": "jump",
+            "polo": "jump",
+            "rudy": "jump",
+            "sammy": "jump"
+          },
+          "file": "stories/lost-star/26-narrator.mp3",
+          "ms": 3056,
+          "gain": 1.012
+        },
+        {
+          "who": "twinkle",
+          "text": "Thank you, my friends! This is the best Christmas ever!",
+          "acts": {
+            "pippa": "idle",
+            "bella": "idle",
+            "polo": "idle",
+            "rudy": "idle",
+            "sammy": "idle",
+            "twinkle": "wave"
+          },
+          "file": "stories/lost-star/27-twinkle.mp3",
+          "ms": 3422,
+          "gain": 0.543
+        },
+        {
+          "who": "all",
+          "text": "Merry Christmas!",
+          "acts": {
+            "pippa": "jump",
+            "bella": "jump",
+            "polo": "jump",
+            "rudy": "jump",
+            "sammy": "jump",
+            "twinkle": "jump"
+          },
+          "file": "stories/lost-star/28-all.mp3",
+          "ms": 3291,
+          "gain": 0.977
+        },
+        {
+          "who": "narrator",
+          "text": "Remember, little friends: when we help each other, every problem gets smaller. The end!",
+          "acts": {
+            "pippa": "wave",
+            "bella": "wave",
+            "polo": "wave",
+            "rudy": "wave",
+            "sammy": "wave",
+            "twinkle": "wave"
+          },
+          "file": "stories/lost-star/29-narrator.mp3",
+          "ms": 5669,
+          "gain": 1.023
+        }
+      ],
+      "stageP": {
+        "pippa": [
+          0.16,
+          "f"
+        ],
+        "twinkle": [
+          0.5,
+          "f"
+        ],
+        "rudy": [
+          0.84,
+          "f"
+        ],
+        "bella": [
+          0.1,
+          "b"
+        ],
+        "sammy": [
+          0.29,
+          "b"
+        ],
+        "polo": [
+          0.86,
+          "b"
+        ]
+      }
+    }
+  ],
+  "durationFrames": 4651,
+  "meta": {
+    "title": "Pippa and the Lost Christmas Star",
+    "shortTitle": "Pippa and the Lost Christmas Star ⭐ Christmas Story for Kids #shorts",
+    "longTitle": "Pippa and the Lost Christmas Star ⭐ Christmas Bedtime Story for Kids | Sunny Sprouts Stories",
+    "hook": "⭐ Oh no! The wind blew the star off Twinkle the Christmas Tree! Can Pippa Penguin and her friends find it before Christmas night?",
+    "summary": "A cozy, funny Christmas story for little ones. Pippa Penguin asks her friends for help: Bella Bunny hops high, Polo Polar Bear digs in the snow, and Rudy Reindeer flies up to look around. But who is wearing the star? A sweet story about helping each other and sharing.",
+    "learn": [
+      "helping friends when they have a problem",
+      "sharing: \"Sharing is caring!\"",
+      "counting to three",
+      "Christmas and winter words: star, tree, snow, pond, reindeer"
+    ],
+    "chapters": [
+      "Christmas Eve on Snowy Hill",
+      "Whoosh! The star flies away",
+      "Bella Bunny looks",
+      "Polo Polar Bear digs",
+      "Rudy Reindeer flies",
+      "Who has the star?",
+      "The star lights up!"
+    ],
+    "hashtags": [
+      "#christmasstory",
+      "#kidsstories",
+      "#bedtimestories",
+      "#storytime"
+    ],
+    "tags": [
+      "christmas story for kids",
+      "bedtime stories for kids",
+      "kids stories",
+      "christmas bedtime story",
+      "story time for kids",
+      "christmas cartoon for kids",
+      "stories for toddlers",
+      "preschool stories",
+      "animated story for kids",
+      "penguin story",
+      "christmas star story",
+      "short stories for kids",
+      "stories in english",
+      "read aloud for kids",
+      "sharing is caring",
+      "sunny sprouts"
+    ],
+    "playlist": "Bedtime Stories"
+  }
+}
