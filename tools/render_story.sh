@@ -35,7 +35,7 @@ done
 # phone-size copies (easy to download on a phone)
 ffmpeg -v error -y -i "$P/$slug-short.mp4" -c:v libx264 -preset slow -crf 24 -maxrate 3M -bufsize 6M -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "$P/$slug-short-phone.mp4"
 ffmpeg -v error -y -i "$P/$slug-16x9.mp4" -c:v libx264 -preset slow -crf 26 -maxrate 3M -bufsize 6M -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "$P/$slug-16x9-phone.mp4"
-npx remotion still "${id}Short" "$P/$slug-cover.jpg" --frame="$still" --image-format=jpeg --jpeg-quality=95 "${common[@]}"
+npx remotion still "${id}Cover" "$P/$slug-cover.jpg" --frame="$still" --image-format=jpeg --jpeg-quality=95 "${common[@]}"
 npx remotion still "${id}Thumb" "$P/$slug-thumbnail-1280x720.jpg" --frame="$still" --scale=0.6667 --image-format=jpeg --jpeg-quality=95 "${common[@]}"
 cd "$ROOT" && python3 -I tools/story.py package "$slug"
 echo "DONE $slug $(du -sh "$P" | cut -f1)"

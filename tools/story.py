@@ -10,6 +10,7 @@
 Specs live in cartoon/src/stories/<slug>.json, audio in cartoon/public/stories/<slug>/.
 Line timing comes from the real length of each voiced line, so subtitles are exact.
 """
+import hashlib
 import json
 import os
 import subprocess
@@ -24,10 +25,11 @@ FPS = 30
 MODEL = "eleven_multilingual_v2"
 
 # keep these in sync with cartoon/src/engine/StoryVideo.tsx
-INTRO_MS = 4800
-SHOT_LEAD_MS = 1100
-GAP_MS = 500
-OUTRO_MS = 5000
+INTRO_MS = 1500
+SHOT_LEAD_MS = 2200
+GAP_MS = 900
+OUTRO_MS = 6000
+SHORT_OUTRO_MS = 5000
 
 
 def load(slug):
@@ -94,7 +96,8 @@ def tts(slug):
     allv = lines(spec)
     narr = [l for l in allv if l["who"] == "narrator"]
     for i, l in enumerate(allv):
-        name = f"{i:02d}-{l['who']}.mp3"
+        h = hashlib.sha1(l["text"].encode()).hexdigest()[:8]
+        name = f"{l['who']}-{h}.mp3"
         path = os.path.join(d, name)
         if not os.path.exists(path):
             if l["who"] == "all":
@@ -103,7 +106,7 @@ def tts(slug):
                 for k, c in spec["cast"].items():
                     if k == "narrator":
                         continue
-                    p = os.path.join(d, f"{i:02d}-all-{k}.mp3")
+                    p = os.path.join(d, f"all-{h}-{k}.mp3")
                     if not os.path.exists(p):
                         open(p, "wb").write(say(c["voice"], l["text"], k))
                     parts.append(p)
@@ -148,7 +151,8 @@ def timeline(spec):
             ls.append((at, at + f(l.get("ms", 2000)), l))
             at += f(l.get("ms", 2000)) + f(GAP_MS + l.get("pauseAfter", 0))
         shots.append((start, at, ls))
-    return {"shots": shots, "end": at + f(OUTRO_MS)}
+    short = next((b for sh in shots for _, b, l in sh[2] if l.get("shortEnd")), None)
+    return {"shots": shots, "end": at + f(OUTRO_MS), "shortEnd": (short + f(SHORT_OUTRO_MS)) if short else at + f(OUTRO_MS)}
 
 
 def envelope(path):
@@ -178,6 +182,11 @@ def env(slug):
         data[l["file"]] = envelope(path)
         if l.get("count"):
             l["countAt"] = onsets(path)[-3:]
+        if l.get("pops"):
+            ons = onsets(path)[-len(l["pops"]):]
+            while len(ons) < len(l["pops"]):
+                ons.insert(0, max(0, (ons[0] if ons else 1200) - 1150))
+            l["popAt"] = ons
     with open(os.path.join(SPECS, f"{slug}.env.json"), "w") as fh:
         json.dump(data, fh, separators=(",", ":"))
     save(slug, spec)
@@ -191,20 +200,23 @@ def music(slug):
         "musicStyle",
         ["gentle magical Christmas music box and celesta", "soft pizzicato strings", "warm and cozy", "children's bedtime story background music", "quiet, sits under narration"],
     )
-    half = int(total) // 2
     neg = ["vocals", "singing", "choir", "drums", "loud", "dark", "sad"]
-    body = {
-        "model_id": "music_v2_5",
-        "composition_plan": {
-            "chunks": [
-                {"text": "[Instrumental]", "duration_ms": half, "positive_styles": style + ["instrumental only", "curious, gently playful"], "negative_styles": neg, "context_adherence": "high"},
-                {"text": "[Instrumental]", "duration_ms": int(total) - half, "positive_styles": ["same instruments and melody", "a little more joyful and sparkly", "soft gentle ending"], "negative_styles": neg, "context_adherence": "high"},
-            ]
-        },
-    }
+    moods = ["curious, gently playful", "a little adventurous and bouncy", "warm, magical and sparkly", "joyful, then a soft gentle ending"]
+    n = -(-int(total) // 110000)
+    size = int(total) // n
+    chunks = []
+    for i in range(n):
+        ms = size if i < n - 1 else int(total) - size * (n - 1)
+        pos = (style if i == 0 else ["same instruments and melody"]) + ["instrumental only", moods[min(i, len(moods) - 1) if i < n - 1 else -1]]
+        chunks.append({"text": "[Instrumental]", "duration_ms": ms, "positive_styles": pos, "negative_styles": neg, "context_adherence": "high"})
+    body = {"model_id": "music_v2_5", "composition_plan": {"chunks": chunks}}
     data = post("https://api.elevenlabs.io/v1/music?output_format=mp3_44100_192", body)
     out = os.path.join(PUB, "stories", slug, "music.mp3")
-    open(out, "wb").write(data)
+    raw = out + ".raw.mp3"
+    open(raw, "wb").write(data)
+    # even loudness so the ducking levels in StoryVideo.tsx work for every story
+    subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "44100", "-b:a", "192k", out])
+    os.remove(raw)
     print(f"music: {dur_ms(out) / 1000:.1f}s -> {out}")
 
 
@@ -242,11 +254,13 @@ def mmss(frames):
     return f"{s // 60}:{s % 60:02d}"
 
 
-def srt(spec):
+def srt(spec, until=None):
     out = []
     n = 0
     for _, _, ls in timeline(spec)["shots"]:
         for a, b, l in ls:
+            if until is not None and a >= until:
+                continue
             n += 1
             who = spec["cast"].get(l["who"], {}).get("name", "Everyone")
             text = l["text"] if l["who"] == "narrator" else f"{who}: {l['text']}"
@@ -273,9 +287,8 @@ def package(slug):
     t = timeline(spec)
     pdir = os.path.join(ROOT, "publishing", slug)
     os.makedirs(pdir, exist_ok=True)
-    s = srt(spec)
-    for name in (f"{slug}.en.srt", f"{slug}-short.en.srt"):
-        open(os.path.join(pdir, name), "w").write(s)
+    open(os.path.join(pdir, f"{slug}.en.srt"), "w").write(srt(spec))
+    open(os.path.join(pdir, f"{slug}-short.en.srt"), "w").write(srt(spec, t["shortEnd"]))
     m = spec["meta"]
     cast = [(k, c) for k, c in spec["cast"].items() if k != "narrator"]
     emoji_cast = ", ".join(f"{c.get('emoji', '')} {c['name']}".strip() for _, c in cast)
@@ -308,6 +321,8 @@ Kids will learn:
 
 {m['summary']}
 
+❓ What happens next? ▶ Watch the full {dur} story on our channel!
+
 Perfect for toddlers and preschoolers (ages 2–6).
 👍 Subscribe to Sunny Sprouts for new songs and stories every week!
 
@@ -318,7 +333,7 @@ Perfect for toddlers and preschoolers (ages 2–6).
 
 | File | What it is |
 |---|---|
-| `{slug}-short.mp4` | **Short**: 9:16, 1080×1920, {dur} (the whole story) |
+| `{slug}-short.mp4` | **Short**: 9:16, 1080×1920, {mmss(t['shortEnd'])} (the beginning of the story, ends on a cliffhanger) |
 | `{slug}-cover.jpg` | Short cover (9:16) |
 | `{slug}-short.en.srt` | English subtitles for the Short |
 | `{slug}-16x9.mp4` | **Regular video**: 16:9, 1920×1080, **{dur}** |

@@ -1,119 +1,47 @@
 1
-00:00:04,800 --> 00:00:12,600
-It was Christmas Eve on Snowy Hill. Pippa Penguin was helping her friend, Twinkle the Christmas Tree, get ready for the big night.
+00:00:01,500 --> 00:00:09,433
+Hello, little friends! Are you ready for a story? Snuggle up, because today's story is called... Pippa and the Lost Christmas Star!
 
 2
-00:00:13,100 --> 00:00:17,633
-Pippa Penguin: Wow, Twinkle! Your star is the shiniest star I have ever seen!
+00:00:12,533 --> 00:00:20,333
+It was Christmas Eve on Snowy Hill. Pippa Penguin was helping her friend, Twinkle the Christmas Tree, get ready for the big night.
 
 3
-00:00:18,133 --> 00:00:22,967
-Twinkle the Tree: Thank you, Pippa! Tonight, when it gets dark, my star will light up the whole hill!
+00:00:21,233 --> 00:00:25,767
+Pippa Penguin: Wow, Twinkle! Your star is the shiniest star I have ever seen!
 
 4
-00:00:24,567 --> 00:00:29,567
-But then... whoooosh! A big, cold wind blew across the hill.
+00:00:26,667 --> 00:00:31,500
+Twinkle the Tree: Thank you, Pippa! Tonight, when it gets dark, my star will light up the whole hill!
 
 5
-00:00:30,067 --> 00:00:35,733
-It blew so hard that the star fell off Twinkle's top, and flew far, far away!
+00:00:32,400 --> 00:00:35,567
+Pippa Penguin: Let's make you even prettier! I brought some ornaments!
 
 6
-00:00:36,233 --> 00:00:38,633
-Twinkle the Tree: Oh no! My star! Where did it go?
+00:00:36,467 --> 00:00:41,667
+Pippa hung a red ball... a blue ball... and a shiny gold bell!
 
 7
-00:00:39,133 --> 00:00:43,267
-Pippa Penguin: Don't worry, Twinkle. We will find it! Friends, come and help!
+00:00:42,567 --> 00:00:45,900
+Twinkle the Tree: Hee hee! That tickles! Thank you, Pippa. I feel so beautiful!
 
 8
-00:00:44,867 --> 00:00:49,267
-Bella Bunny came hopping through the snow. Hop, hop, hop!
+00:00:49,000 --> 00:00:54,000
+But then... whoooosh! A big, cold wind blew across the hill.
 
 9
-00:00:49,767 --> 00:00:54,267
-Bella Bunny: I can hop very high! Let me look over the snow... Hmm. No star here!
+00:00:54,900 --> 00:01:00,567
+It blew so hard that the star fell off Twinkle's top, and flew far, far away!
 
 10
-00:00:55,867 --> 00:00:58,733
-Then Polo the Polar Bear came stomping along.
+00:01:01,467 --> 00:01:03,867
+Twinkle the Tree: Oh no! My star! Where did it go?
 
 11
-00:00:59,233 --> 00:01:03,033
-Polo Polar Bear: I am big and strong. I will look inside this big pile of snow!
+00:01:04,767 --> 00:01:08,900
+Pippa Penguin: Don't worry, Twinkle. We will find it! Friends, come and help!
 
 12
-00:01:03,533 --> 00:01:09,000
-Dig, dig, dig! But there was only snow, snow, and more snow.
-
-13
-00:01:09,500 --> 00:01:11,533
-Polo Polar Bear: Hmm... no star in here.
-
-14
-00:01:13,133 --> 00:01:15,600
-Rudy the Reindeer had an idea.
-
-15
-00:01:16,100 --> 00:01:19,333
-Rudy Reindeer: I can fly up high and look all around! Up, up, up!
-
-16
-00:01:19,833 --> 00:01:24,267
-Rudy flew over the trees, and looked this way... and that way...
-
-17
-00:01:24,767 --> 00:01:28,233
-Rudy Reindeer: I see something shiny! Over there, by the frozen pond!
-
-18
-00:01:29,833 --> 00:01:34,567
-All the friends ran to the frozen pond. And who did they find there?
-
-19
-00:01:35,067 --> 00:01:40,067
-Sammy the Snowman! And on top of his head... was the Christmas star!
-
-20
-00:01:40,567 --> 00:01:45,000
-Sammy Snowman: Hello, friends! Look at me! I am a star! Ho, ho, ho!
-
-21
-00:01:45,500 --> 00:01:49,933
-Pippa Penguin: Sammy, that star belongs to Twinkle! She needs it for Christmas!
-
-22
-00:01:50,433 --> 00:01:55,167
-Sammy Snowman: Oh! I'm sorry! Of course you can have it back. Sharing is caring!
-
-23
-00:01:56,767 --> 00:02:00,200
-The friends carried the star all the way back to Twinkle.
-
-24
-00:02:00,700 --> 00:02:02,267
-Rudy Reindeer: I will put it on top!
-
-25
-00:02:02,767 --> 00:02:07,167
-Rudy flew up, up, up, and put the star right on top of the tree.
-
-26
-00:02:07,667 --> 00:02:12,067
-Then everyone counted together. One... two... three!
-
-27
-00:02:12,567 --> 00:02:15,633
-And the star lit up, brighter than ever before!
-
-28
-00:02:16,133 --> 00:02:19,567
-Twinkle the Tree: Thank you, my friends! This is the best Christmas ever!
-
-29
-00:02:20,067 --> 00:02:23,367
-Everyone: Merry Christmas!
-
-30
-00:02:23,867 --> 00:02:29,533
-Remember, little friends: when we help each other, every problem gets smaller. The end!
+00:01:12,000 --> 00:01:16,400
+Bella Bunny came hopping through the snow. Hop, hop, hop!

@@ -28,9 +28,13 @@ export type StoryLine = {
   count?: boolean;
   countAt?: number[];
   pauseAfter?: number;
+  pops?: [string, string][];
+  popAt?: number[];
+  prop?: { kind: "icicle" | "wrapper" | "snowstar"; x?: number; on?: string };
+  shortEnd?: boolean;
 };
 
-export type StoryShot = { stage: Record<string, number>; stageP?: Record<string, [number, "f" | "b"]>; wind?: boolean; pile?: number; pond?: boolean; lines: StoryLine[] };
+export type StoryShot = { stage: Record<string, number>; stageP?: Record<string, [number, "f" | "b"]>; wind?: boolean; pile?: number; pond?: boolean; title?: boolean; lines: StoryLine[] };
 
 export type CastMember = { kind?: string; name: string; voice: string; color: string; h?: number; about?: string; emoji?: string };
 
@@ -51,10 +55,11 @@ export type Envelopes = Record<string, number[]>;
 
 export const FPS = 30;
 const f = (ms: number) => Math.round((ms / 1000) * FPS);
-const INTRO_MS = 4800;
-const SHOT_LEAD_MS = 1100;
-const GAP_MS = 500;
-const OUTRO_MS = 5000;
+const INTRO_MS = 1500;
+const SHOT_LEAD_MS = 2200;
+const GAP_MS = 900;
+const OUTRO_MS = 6000;
+const SHORT_OUTRO_MS = 5000;
 const WALK = 34;
 
 type TLine = StoryLine & { from: number; to: number; shot: number };
@@ -72,7 +77,9 @@ export const storyTimeline = (spec: StorySpec) => {
     });
     return { ...sh, from, to: at, tl };
   });
-  return { shots, lines: shots.flatMap((s) => s.tl), end: at + f(OUTRO_MS), outroAt: at };
+  const lines = shots.flatMap((s) => s.tl);
+  const sl = lines.find((l) => l.shortEnd);
+  return { shots, lines, end: at + f(OUTRO_MS), outroAt: at, shortLineEnd: sl ? sl.to : at, shortEnd: sl ? sl.to + f(SHORT_OUTRO_MS) : at + f(OUTRO_MS) };
 };
 
 /* ---------- layout ---------- */
@@ -88,7 +95,8 @@ const layoutShot = (spec: StorySpec, shot: StoryShot, wide: boolean): Record<str
     return (c.h ?? 360) / (CHARACTERS[kind]?.height ?? 360);
   };
   if (wide) {
-    for (const k of keys) out[k] = { x: 80 + shot.stage[k] * 1760, y: 880, size: sizeOf(k), on: true };
+    const crowd = keys.length >= 7 ? 0.84 : 1;
+    for (const k of keys) out[k] = { x: 80 + shot.stage[k] * 1760, y: 880, size: sizeOf(k) * crowd, on: true };
     return out;
   }
   const n = keys.length;
@@ -487,7 +495,7 @@ const Sparkles: React.FC<{ x: number; y: number; spread: number }> = ({ x, y, sp
   );
 };
 
-const CountPop: React.FC<{ at: number[]; wide: boolean }> = ({ at, wide }) => {
+const CountPop: React.FC<{ at: number[]; wide: boolean; labels?: [string, string][] }> = ({ at, wide, labels }) => {
   const frame = useCurrentFrame();
   const { fps, width } = useVideoConfig();
   const i = at.reduce((acc, a, j) => (frame >= a ? j : acc), -1);
@@ -495,15 +503,50 @@ const CountPop: React.FC<{ at: number[]; wide: boolean }> = ({ at, wide }) => {
   const local = frame - at[i];
   const pop = spring({ frame: local, fps, config: { damping: 8, stiffness: 220 } });
   const colors = ["#ff3b3b", "#2fa8ff", "#3ec43e"];
-  const size = wide ? 230 : 260;
+  const text = labels ? labels[i][0] : String(i + 1);
+  const color = labels ? labels[i][1] : colors[i % 3];
+  const size = (wide ? 230 : 260) * (text.length > 2 ? 0.72 : 1);
   return (
     <div style={{ position: "absolute", left: 0, width, top: wide ? 40 : 560, display: "flex", justifyContent: "center", fontFamily, fontWeight: 900 }}>
       <span style={{ position: "relative", fontSize: size, lineHeight: 1, scale: `${pop}`, display: "inline-block" }}>
-        <span style={{ position: "absolute", color: OUTLINE, WebkitTextStroke: `${size * 0.2}px ${OUTLINE}`, translate: "0 10px" }}>{i + 1}</span>
-        <span style={{ position: "absolute", color: "#fff", WebkitTextStroke: `${size * 0.14}px #fff` }}>{i + 1}</span>
-        <span style={{ position: "relative", color: colors[i % 3] }}>{i + 1}</span>
+        <span style={{ position: "absolute", color: OUTLINE, WebkitTextStroke: `${size * 0.2}px ${OUTLINE}`, translate: "0 10px" }}>{text}</span>
+        <span style={{ position: "absolute", color: "#fff", WebkitTextStroke: `${size * 0.14}px #fff` }}>{text}</span>
+        <span style={{ position: "relative", color }}>{text}</span>
       </span>
     </div>
+  );
+};
+
+const Prop: React.FC<{ kind: string; x: number; y: number; s: number; from: number }> = ({ kind, x, y, s, from }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const pop = spring({ frame: frame - from, fps, config: { damping: 9, stiffness: 160 } });
+  if (frame < from) return null;
+  const glint = Math.abs(Math.sin(frame * 0.15));
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s * pop})`}>
+      {kind === "icicle" ? (
+        <>
+          <path d="M -34 -6 L 0 -120 L 34 -6 Z" fill="#bfefff" stroke={OUTLINE} strokeWidth={6} strokeLinejoin="round" />
+          <path d="M -8 -20 L 0 -95 L 6 -20 Z" fill="#ffffff" opacity={0.8} />
+          <circle cx={4} cy={-2} r={7} fill="#7fd6ff" stroke={OUTLINE} strokeWidth={4} />
+        </>
+      ) : kind === "wrapper" ? (
+        <>
+          <path d="M -70 -60 L -30 -40 L -30 -20 L -70 0 Z" fill="#ff3b3b" stroke={OUTLINE} strokeWidth={6} strokeLinejoin="round" />
+          <path d="M 70 -60 L 30 -40 L 30 -20 L 70 0 Z" fill="#ff3b3b" stroke={OUTLINE} strokeWidth={6} strokeLinejoin="round" />
+          <ellipse cx={0} cy={-30} rx={36} ry={24} fill="#ff5d5d" stroke={OUTLINE} strokeWidth={6} />
+          <path d="M -18 -40 Q 0 -48 16 -40" stroke="#ffffff" strokeWidth={6} fill="none" strokeLinecap="round" />
+        </>
+      ) : (
+        <>
+          <circle r={55} fill="#e8f8ff" opacity={0.5 + 0.3 * glint} />
+          <path d={starPath(0, 0, 40, 18)} fill="#ffffff" stroke="#5fb8e8" strokeWidth={6} strokeLinejoin="round" />
+          <path d={starPath(0, 0, 16, 7)} fill="#cfeeff" />
+        </>
+      )}
+      {kind !== "snowstar" ? <path d={starPath(kind === "icicle" ? 26 : 40, kind === "icicle" ? -100 : -66, 18 * glint, 6 * glint, 4)} fill="#ffffff" /> : null}
+    </g>
   );
 };
 
@@ -574,11 +617,27 @@ const Caption: React.FC<{ lines: TLine[]; spec: StorySpec; wide: boolean }> = ({
 
 /* ---------- composition ---------- */
 
-export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways?: boolean }> = ({ spec, env, titleAlways }) => {
+/** The Short stops at the line marked shortEnd: later lines and shots are dropped. */
+const truncate = (spec: StorySpec): StorySpec => {
+  const out: StoryShot[] = [];
+  for (const sh of spec.shots) {
+    const i = sh.lines.findIndex((l) => l.shortEnd);
+    if (i >= 0) {
+      out.push({ ...sh, lines: sh.lines.slice(0, i + 1) });
+      return { ...spec, shots: out };
+    }
+    out.push(sh);
+  }
+  return spec;
+};
+
+export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways?: boolean; short?: boolean }> = ({ spec: full, env, titleAlways, short }) => {
+  const spec = short ? truncate(full) : full;
   const frame = useCurrentFrame();
   const { width, height, durationInFrames, fps } = useVideoConfig();
   const wide = width > height;
-  const { shots, lines, outroAt } = storyTimeline(spec);
+  const { shots, lines, outroAt, shortLineEnd } = storyTimeline(spec);
+  const titleEnd = shots[0].title ? shots[0].to : f(INTRO_MS) + 90;
   const pos = usePositions(spec, shots, wide);
   const at = anchors(pos, spec, wide);
   const keys = Object.keys(spec.cast).filter((k) => k !== "narrator");
@@ -608,8 +667,26 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
   const digLine = lines.find((l) => l.acts && Object.values(l.acts).includes("dig"));
   const pondShot = shots.find((s) => s.pond);
 
-  const titleOut = titleAlways ? 1 : interpolate(frame, [f(INTRO_MS) + 20, f(INTRO_MS) + 35], [1, 0], clamp);
-  const move = spring({ frame: frame - 70, fps, config: { damping: 14, stiffness: 90 } });
+  const titleOut = titleAlways ? 1 : interpolate(frame, [titleEnd + 20, titleEnd + 35], [1, 0], clamp);
+  const move = spring({ frame: frame - (titleAlways ? 70 : titleEnd - 15), fps, config: { damping: 14, stiffness: 90 } });
+  const shortCard = short && frame >= shortLineEnd + 12;
+  const cardPop = spring({ frame: frame - shortLineEnd - 12, fps, config: { damping: 10, stiffness: 120 } });
+  // props: shown from their line to the end of that shot (a snow star stays on its owner)
+  const propEls = lines
+    .filter((l) => l.prop)
+    .map((l, i) => {
+      const pr = l.prop!;
+      const sh = shots[l.shot];
+      if (pr.kind === "snowstar") {
+        if (frame < l.from + 20) return null;
+        const a = at(pr.on ?? "sammy", frame);
+        if (a.hidden) return null;
+        return <Prop key={`pr${i}`} kind="snowstar" x={a.x} y={a.y} s={wide ? 1.1 : 1.2} from={l.from + 20} />;
+      }
+      if (frame >= sh.to) return null;
+      const x = wide ? 80 + (pr.x ?? 0.85) * 1760 : (pr.x ?? 0.85) * 1080;
+      return <Prop key={`pr${i}`} kind={pr.kind} x={x} y={wide ? 885 : 1600} s={wide ? 1.1 : 1} from={l.from + 15} />;
+    });
   const endPop = spring({ frame: frame - outroAt, fps, config: { damping: 10, stiffness: 120 } });
 
   return (
@@ -643,13 +720,14 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
           <Actor key={k} k={k} spec={spec} shots={shots} lines={lines} pos={pos} env={env} phase={i + 1} wide={wide} lit={lit} />
         ))}
         <StarProp lines={lines} at={at} lightAt={lightAt} wide={wide} pos={pos} />
+        {propEls}
         {lit > 0 ? <Sparkles x={width / 2} y={wide ? 450 : 1000} spread={wide ? 1600 : 1000} /> : null}
         {keys.map((k) => {
           const p = pos(k, frame);
           if (!p) return null;
           // little burst when a character first walks on
           const firstShot = shots.findIndex((s) => s.stage[k] !== undefined);
-          const enter = firstShot === 0 ? f(INTRO_MS) - 40 : shots[firstShot].from;
+          const enter = shots[firstShot].from;
           return frame - enter < 30 && frame >= enter ? <Burst key={`b${k}`} x={p.x} y={p.y - 150 * p.size} local={frame - enter - 20} /> : null;
         })}
       </svg>
@@ -659,6 +737,11 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
         .filter((l) => l.count && l.countAt)
         .map((l, i) => (
           <CountPop key={i} at={(l.countAt ?? []).map((ms) => l.from + f(ms))} wide={wide} />
+        ))}
+      {lines
+        .filter((l) => l.pops && l.popAt)
+        .map((l, i) => (
+          <CountPop key={`p${i}`} at={(l.popAt ?? []).map((ms) => l.from + f(ms))} wide={wide} labels={l.pops} />
         ))}
       <Caption lines={lines} spec={spec} wide={wide} />
 
@@ -673,19 +756,42 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
             display: "flex",
             justifyContent: "center",
             scale: `${interpolate(move, [0, 1], wide ? [1.15, titleAlways ? 1 : 0.8] : [1.1, 0.78]) * (wide ? titleOut : 1)}`,
-            opacity: wide ? 1 : frame >= outroAt ? 1 - endPop : 1,
+            opacity: wide ? 1 : frame >= outroAt && !short ? 1 - endPop : 1,
           }}
         >
           <BouncyTitle lines={wide ? spec.title.landscape : spec.title.portrait} start={6} size={wide ? 120 : 118} />
         </div>
       ) : null}
 
-      {frame >= outroAt ? (
+      {frame >= outroAt && !short ? (
         <div style={{ position: "absolute", left: 0, width, top: wide ? 230 : 640, display: "flex", justifyContent: "center", scale: `${endPop}` }}>
           <BouncyTitle lines={["The End!"]} start={outroAt} size={wide ? 200 : 150} />
         </div>
       ) : null}
-      {frame >= outroAt ? <Confetti startAt={outroAt} count={wide ? 80 : 60} /> : null}
+      {frame >= outroAt && !short ? <Confetti startAt={outroAt} count={wide ? 80 : 60} /> : null}
+      {shortCard ? (
+        <AbsoluteFill style={{ background: "rgba(43,26,61,0.35)", alignItems: "center", justifyContent: "center", flexDirection: "column", gap: 40 }}>
+          <div style={{ scale: `${cardPop}` }}>
+            <BouncyTitle lines={["What happens", "next?"]} start={shortLineEnd + 12} size={wide ? 150 : 130} />
+          </div>
+          <div
+            style={{
+              scale: `${cardPop}`,
+              background: "#ff3b3b",
+              color: "#fff",
+              border: `8px solid ${OUTLINE}`,
+              borderRadius: 60,
+              padding: "18px 50px",
+              fontFamily,
+              fontWeight: 900,
+              fontSize: wide ? 64 : 60,
+              textAlign: "center",
+            }}
+          >
+            ▶ Watch the full story!
+          </div>
+        </AbsoluteFill>
+      ) : null}
     </AbsoluteFill>
   );
 };

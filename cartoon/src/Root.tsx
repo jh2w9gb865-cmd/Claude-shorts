@@ -43,10 +43,12 @@ export const RemotionRoot: React.FC = () => {
         </Folder>
       ))}
       {STORIES.map(({ spec, env }) => {
-        const len = storyTimeline(spec).end;
+        const tl = storyTimeline(spec);
+        const len = tl.end;
         return (
           <Folder key={spec.id} name={`Story-${spec.id}`}>
-            <Composition id={`${spec.id}Short`} component={StoryVideo} durationInFrames={len} fps={30} width={1080} height={1920} defaultProps={{ spec, env }} />
+            <Composition id={`${spec.id}Short`} component={StoryVideo} durationInFrames={tl.shortEnd} fps={30} width={1080} height={1920} defaultProps={{ spec, env, short: true }} />
+            <Composition id={`${spec.id}Cover`} component={StoryVideo} durationInFrames={len} fps={30} width={1080} height={1920} defaultProps={{ spec, env }} />
             <Composition id={`${spec.id}Wide`} component={StoryVideo} durationInFrames={len} fps={30} width={1920} height={1080} defaultProps={{ spec, env }} />
             <Composition id={`${spec.id}Thumb`} component={StoryVideo} durationInFrames={len} fps={30} width={1920} height={1080} defaultProps={{ spec, env, titleAlways: true }} />
           </Folder>
