@@ -292,42 +292,27 @@ def package(slug):
     m = spec["meta"]
     cast = [(k, c) for k, c in spec["cast"].items() if k != "narrator"]
     emoji_cast = ", ".join(f"{c.get('emoji', '')} {c['name']}".strip() for _, c in cast)
-    chapters = "\n".join(f"{mmss(a)} {title}" for (a, _, _), title in zip(t["shots"], m["chapters"]))
+    keep = m.get("keyChapters", list(range(len(m["chapters"]))))
+    chapters = "\n".join(f"{mmss(a)} {title}" for i, ((a, _, _), title) in enumerate(zip(t["shots"], m["chapters"])) if i in keep)
     chapters = chapters.replace(mmss(t["shots"][0][0]), "0:00", 1)
     dur = mmss(t["end"])
     learn = "\n".join(f"✔ {x}" for x in m["learn"])
-    desc_long = f"""{m['hook']}
+    # descriptions are kept short on purpose (the owner asked for compact copy)
+    desc_long = f"""{m.get('hookShort', m['hook'])}
 
-{m['summary']}
+{m.get('oneLiner', m['summary'])}
 
-Meet the friends: {emoji_cast}
-
-Kids will learn:
-{learn}
-
-⏱ CHAPTERS
+⏱ Chapters:
 {chapters}
 
-📖 THE STORY
-{story_text(spec)}
-
-👶 Best for ages 2–6
-👍 Subscribe to Sunny Sprouts for new songs and stories every week!
+👍 Subscribe to Sunny Sprouts for new stories every week!
 
 {' '.join(m['hashtags'][:3])}"""
-    desc_short = f"""{m['hook']}
+    desc_short = f"""{m.get('hookShort', m['hook'])}
+▶ Watch the full {dur} story on our channel!
 
-{emoji_cast}
-
-{m['summary']}
-
-❓ What happens next? ▶ Watch the full {dur} story on our channel!
-
-Perfect for toddlers and preschoolers (ages 2–6).
-👍 Subscribe to Sunny Sprouts for new songs and stories every week!
-
-{' '.join(m['hashtags'][:4])} #shorts"""
-    tags = ", ".join(m["tags"])
+{' '.join(m['hashtags'][:2])} #shorts"""
+    tags = ", ".join(m.get("tagsShort", m["tags"]))
     assert len(tags) <= 500, len(tags)
     md = f"""# {m['title']}
 

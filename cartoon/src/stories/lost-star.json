@@ -842,8 +842,8 @@
   "durationFrames": 9193,
   "meta": {
     "title": "Pippa and the Lost Christmas Star",
-    "shortTitle": "Pippa and the Lost Christmas Star ⭐ Christmas Story for Kids #shorts",
-    "longTitle": "Pippa and the Lost Christmas Star ⭐ Christmas Bedtime Story for Kids | Sunny Sprouts Stories",
+    "shortTitle": "Pippa and the Lost Christmas Star ⭐ #shorts",
+    "longTitle": "Pippa and the Lost Christmas Star ⭐ Christmas Story for Kids | Sunny Sprouts",
     "hook": "⭐ Oh no! The wind blew the star off Twinkle the Christmas Tree! Can Pippa Penguin and her friends find it before Christmas night?",
     "summary": "A cozy, funny Christmas story for little ones. Pippa Penguin asks her friends for help: Bella Bunny hops high, Polo Polar Bear digs in the snow, Ginger the Gingerbread runs to the forest, and Rudy Reindeer flies up to look around. But who is wearing the star? A sweet story about helping each other, sharing and kindness.",
     "learn": [
@@ -856,8 +856,8 @@
     "chapters": [
       "Story time!",
       "Christmas Eve on Snowy Hill",
-      "Whoosh! The star flies away",
-      "Bella Bunny looks",
+      "The star flies away",
+      "The search begins",
       "Polo Polar Bear digs",
       "Ginger finds something shiny",
       "Rudy Reindeer flies",
@@ -888,6 +888,26 @@
       "sharing is caring",
       "sunny sprouts"
     ],
-    "playlist": "Bedtime Stories"
+    "playlist": "Bedtime Stories",
+    "hookShort": "⭐ The wind blew the star off the Christmas tree! Can Pippa Penguin and her friends find it?",
+    "oneLiner": "A cozy 5-minute Christmas story about helping friends, sharing and kindness. For ages 2–6.",
+    "keyChapters": [
+      0,
+      2,
+      3,
+      7,
+      8
+    ],
+    "tagsShort": [
+      "christmas story for kids",
+      "bedtime stories for kids",
+      "kids stories",
+      "christmas cartoon for kids",
+      "story time for kids",
+      "animated story for kids",
+      "stories for toddlers",
+      "penguin story",
+      "sunny sprouts"
+    ]
   }
 }
