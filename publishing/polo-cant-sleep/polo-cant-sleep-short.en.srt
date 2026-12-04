@@ -1,0 +1,39 @@
+1
+00:00:01,500 --> 00:00:09,867
+Hello, little friends! It's almost bedtime. Are you all cozy and warm? Today's story is called... Polo Can't Sleep!
+
+2
+00:00:12,967 --> 00:00:19,600
+It was a quiet winter night on Snowy Hill. The moon was shining, and all the friends were fast asleep.
+
+3
+00:00:20,500 --> 00:00:26,300
+Well... almost all the friends. Polo the Polar Bear was wide awake.
+
+4
+00:00:27,200 --> 00:00:32,200
+Polo Polar Bear: I can't sleep! I tried and tried, but my eyes just won't stay closed!
+
+5
+00:00:33,100 --> 00:00:34,767
+Polo Polar Bear: Pippa? Bella? Are you awake?
+
+6
+00:00:35,667 --> 00:00:38,633
+Pippa Penguin opened one sleepy eye.
+
+7
+00:00:39,533 --> 00:00:42,167
+Pippa Penguin: Polo? What's wrong? Why aren't you sleeping?
+
+8
+00:00:43,067 --> 00:00:45,433
+Polo Polar Bear: I don't know. I'm just not sleepy at all!
+
+9
+00:00:46,333 --> 00:00:49,067
+Bella Bunny: Don't worry, Polo. We will help you fall asleep!
+
+10
+00:00:52,167 --> 00:00:56,567
+Bella Bunny: I know! When I can't sleep, I count the stars in the sky. Let's count together!
