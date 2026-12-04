@@ -28,3 +28,6 @@ Reply to the owner in **Armenian**. Files live in `publishing/<slug>/`.
    Write the chat message entirely in Armenian. Keep the YouTube copy blocks in English, and add an Armenian translation of the title and description below them.
 3. **Message**: "upload in ~15 min (<time>)", then paste ready-to-copy blocks (Title, Description, Tags, Settings) from the right section of `publishing/<slug>/<slug>.md`.
    For a Regular upload, also remind them to set it as the same song's Short's **Related video** once it's live.
+
+**Keep the copy short.** The owner asked for compact descriptions: hook line, one sentence about the
+video, the chorus (4 lines), a subscribe line and 3 hashtags; about 9 tags. Shorten the `.md` text when pasting.
