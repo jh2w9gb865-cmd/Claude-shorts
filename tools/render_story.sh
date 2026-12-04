@@ -21,7 +21,7 @@ for _, _, ls in t["shots"]:
     for a, b, l in ls:
         if l.get("lightup"):
             best = a + 45
-print(best or t["end"] // 2)
+print(s.get("stillFrame") or best or t["end"] // 2)
 PY
 )
 common=(--is-production=false --browser-executable="$B" --log=error)

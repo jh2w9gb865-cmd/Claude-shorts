@@ -201,7 +201,7 @@ def music(slug):
         ["gentle magical Christmas music box and celesta", "soft pizzicato strings", "warm and cozy", "children's bedtime story background music", "quiet, sits under narration"],
     )
     neg = ["vocals", "singing", "choir", "drums", "loud", "dark", "sad"]
-    moods = ["curious, gently playful", "a little adventurous and bouncy", "warm, magical and sparkly", "joyful, then a soft gentle ending"]
+    moods = spec.get("musicMoods") or ["curious, gently playful", "a little adventurous and bouncy", "warm, magical and sparkly", "joyful, then a soft gentle ending"]
     n = -(-int(total) // 110000)
     size = int(total) // n
     chunks = []

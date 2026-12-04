@@ -1,0 +1,802 @@
+{
+  "slug": "polo-cant-sleep",
+  "id": "PoloCantSleep",
+  "title": {
+    "landscape": [
+      "Polo Can't Sleep"
+    ],
+    "portrait": [
+      "Polo Can't",
+      "Sleep"
+    ]
+  },
+  "scene": "snownight",
+  "music": "stories/polo-cant-sleep/music.mp3",
+  "musicStyle": [
+    "gentle lullaby, soft music box and celesta",
+    "warm soft strings and harp",
+    "slow, calm and dreamy",
+    "children's bedtime story background music",
+    "quiet, sits under narration"
+  ],
+  "musicMoods": [
+    "sleepy and tender",
+    "soft and dreamy",
+    "warm and magical",
+    "very soft and slow, fading to silence"
+  ],
+  "cast": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "color": "#6b4bd8"
+    },
+    "polo": {
+      "kind": "polarbear",
+      "name": "Polo Polar Bear",
+      "voice": "nPczCjzI2devNBz1zQrb",
+      "color": "#2fa8ff",
+      "h": 390,
+      "about": "a big, gentle polar bear who can't fall asleep",
+      "emoji": "🐻‍❄️"
+    },
+    "pippa": {
+      "kind": "penguin",
+      "name": "Pippa Penguin",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "color": "#2b3a67",
+      "h": 300,
+      "about": "a caring little penguin who always helps",
+      "emoji": "🐧"
+    },
+    "bella": {
+      "kind": "bunny",
+      "name": "Bella Bunny",
+      "voice": "FGY2WhTYpPnrIDTdsKH5",
+      "color": "#ff4f9a",
+      "h": 360,
+      "about": "a bunny who loves counting stars",
+      "emoji": "🐰"
+    },
+    "rudy": {
+      "kind": "reindeer",
+      "name": "Rudy Reindeer",
+      "voice": "TX3LPaxmHKxFdv7VOQHJ",
+      "color": "#a8692f",
+      "h": 400,
+      "about": "a friendly reindeer who knows the best lullaby",
+      "emoji": "🦌"
+    },
+    "sparkle": {
+      "kind": "star",
+      "name": "Sparkle the Star",
+      "voice": "pFZP5JQG7iQjIQuC4Bku",
+      "color": "#e0a800",
+      "h": 300,
+      "about": "a little star with a special sleepy secret",
+      "emoji": "⭐"
+    }
+  },
+  "shots": [
+    {
+      "stage": {},
+      "title": true,
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Hello, little friends! It's almost bedtime. Are you all cozy and warm? Today's story is called... Polo Can't Sleep!",
+          "file": "stories/polo-cant-sleep/narrator-13bce908.mp3",
+          "ms": 8359,
+          "gain": 0.989
+        }
+      ]
+    },
+    {
+      "stage": {
+        "pippa": 0.2,
+        "polo": 0.5,
+        "bella": 0.8
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "It was a quiet winter night on Snowy Hill. The moon was shining, and all the friends were fast asleep.",
+          "acts": {
+            "pippa": "sleep",
+            "bella": "sleep",
+            "polo": "sleep"
+          },
+          "file": "stories/polo-cant-sleep/narrator-53389927.mp3",
+          "ms": 6635,
+          "gain": 1.161
+        },
+        {
+          "who": "narrator",
+          "text": "Well... almost all the friends. Polo the Polar Bear was wide awake.",
+          "acts": {
+            "polo": "look"
+          },
+          "file": "stories/polo-cant-sleep/narrator-57f59933.mp3",
+          "ms": 5799,
+          "gain": 1.023
+        },
+        {
+          "who": "polo",
+          "text": "I can't sleep! I tried and tried, but my eyes just won't stay closed!",
+          "acts": {
+            "polo": "idle"
+          },
+          "file": "stories/polo-cant-sleep/polo-7506415f.mp3",
+          "ms": 5016,
+          "gain": 1.072
+        },
+        {
+          "who": "polo",
+          "text": "Pippa? Bella? Are you awake?",
+          "file": "stories/polo-cant-sleep/polo-168858b8.mp3",
+          "ms": 1672,
+          "gain": 0.891
+        },
+        {
+          "who": "narrator",
+          "text": "Pippa Penguin opened one sleepy eye.",
+          "acts": {
+            "pippa": "yawn"
+          },
+          "file": "stories/polo-cant-sleep/narrator-3bea330d.mp3",
+          "ms": 2952,
+          "gain": 1.288
+        },
+        {
+          "who": "pippa",
+          "text": "Polo? What's wrong? Why aren't you sleeping?",
+          "acts": {
+            "pippa": "idle"
+          },
+          "file": "stories/polo-cant-sleep/pippa-17fe374c.mp3",
+          "ms": 2638,
+          "gain": 0.794
+        },
+        {
+          "who": "polo",
+          "text": "I don't know. I'm just not sleepy at all!",
+          "acts": {
+            "polo": "sad"
+          },
+          "file": "stories/polo-cant-sleep/polo-91684a83.mp3",
+          "ms": 2351,
+          "gain": 0.851
+        },
+        {
+          "who": "bella",
+          "text": "Don't worry, Polo. We will help you fall asleep!",
+          "acts": {
+            "bella": "wave",
+            "polo": "idle"
+          },
+          "shortEnd": true,
+          "file": "stories/polo-cant-sleep/bella-8344fb6b.mp3",
+          "ms": 2743,
+          "gain": 1.035
+        }
+      ]
+    },
+    {
+      "stage": {
+        "pippa": 0.2,
+        "bella": 0.42,
+        "polo": 0.72
+      },
+      "lines": [
+        {
+          "who": "bella",
+          "text": "I know! When I can't sleep, I count the stars in the sky. Let's count together!",
+          "acts": {
+            "bella": "hop"
+          },
+          "file": "stories/polo-cant-sleep/bella-7262f7b8.mp3",
+          "ms": 4415,
+          "gain": 0.923
+        },
+        {
+          "who": "narrator",
+          "text": "So they looked up at the sky and counted. One... two... three... four... five!",
+          "acts": {
+            "bella": "look",
+            "pippa": "look",
+            "polo": "look"
+          },
+          "pops": [
+            [
+              "1",
+              "#ff3b3b"
+            ],
+            [
+              "2",
+              "#ff8a1f"
+            ],
+            [
+              "3",
+              "#ffc300"
+            ],
+            [
+              "4",
+              "#3ec43e"
+            ],
+            [
+              "5",
+              "#2fa8ff"
+            ]
+          ],
+          "file": "stories/polo-cant-sleep/narrator-a84dbd15.mp3",
+          "ms": 7131,
+          "gain": 1.096,
+          "popAt": [
+            2335,
+            3116,
+            3808,
+            4737,
+            6038
+          ]
+        },
+        {
+          "who": "polo",
+          "text": "Five stars! That was fun... but I'm still not sleepy.",
+          "acts": {
+            "bella": "idle",
+            "pippa": "idle",
+            "polo": "idle"
+          },
+          "file": "stories/polo-cant-sleep/polo-3a6b0bf8.mp3",
+          "ms": 3762,
+          "gain": 1.023
+        },
+        {
+          "who": "narrator",
+          "text": "Hmm. Counting stars did not work. What else could they try?",
+          "file": "stories/polo-cant-sleep/narrator-63e826e1.mp3",
+          "ms": 4911,
+          "gain": 1.202
+        }
+      ]
+    },
+    {
+      "stage": {
+        "pippa": 0.25,
+        "bella": 0.45,
+        "polo": 0.72
+      },
+      "lines": [
+        {
+          "who": "pippa",
+          "text": "When I can't sleep, my mommy gives me a cup of warm milk. Let me make one for you!",
+          "acts": {
+            "pippa": "wave"
+          },
+          "file": "stories/polo-cant-sleep/pippa-b1f6e34d.mp3",
+          "ms": 4780,
+          "gain": 1.109
+        },
+        {
+          "who": "narrator",
+          "text": "Pippa waddled home, and came back with a big, warm cup of milk.",
+          "acts": {
+            "pippa": "idle"
+          },
+          "prop": {
+            "kind": "cup",
+            "on": "polo"
+          },
+          "sfx": "sparkle",
+          "file": "stories/polo-cant-sleep/narrator-ecb36dd2.mp3",
+          "ms": 4258,
+          "gain": 1.035
+        },
+        {
+          "who": "polo",
+          "text": "Slurp, slurp. Mmm! It's warm and yummy.",
+          "file": "stories/polo-cant-sleep/polo-25375ecc.mp3",
+          "ms": 2821,
+          "gain": 0.733
+        },
+        {
+          "who": "narrator",
+          "text": "Polo felt warm and cozy inside. He gave a little yawn...",
+          "acts": {
+            "polo": "yawn"
+          },
+          "file": "stories/polo-cant-sleep/narrator-1fc941a7.mp3",
+          "ms": 5094,
+          "gain": 1.135
+        },
+        {
+          "who": "polo",
+          "text": "Yaaawn... But I'm still a tiny bit awake.",
+          "acts": {
+            "polo": "idle"
+          },
+          "file": "stories/polo-cant-sleep/polo-0d89242e.mp3",
+          "ms": 2638,
+          "gain": 1.148
+        }
+      ]
+    },
+    {
+      "stage": {
+        "pippa": 0.15,
+        "bella": 0.3,
+        "polo": 0.55,
+        "rudy": 0.8
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Just then, Rudy the Reindeer came trotting over the hill.",
+          "file": "stories/polo-cant-sleep/narrator-5d3a3408.mp3",
+          "ms": 3762,
+          "gain": 0.966
+        },
+        {
+          "who": "rudy",
+          "text": "Hi, friends! I heard you talking. Polo can't sleep? I know what to do. A lullaby!",
+          "acts": {
+            "rudy": "wave"
+          },
+          "file": "stories/polo-cant-sleep/rudy-5063f16b.mp3",
+          "ms": 5616,
+          "gain": 1.035
+        },
+        {
+          "who": "pippa",
+          "text": "Yes! Let's sing a soft, quiet song for Polo.",
+          "acts": {
+            "rudy": "idle"
+          },
+          "file": "stories/polo-cant-sleep/pippa-69d484b8.mp3",
+          "ms": 3161,
+          "gain": 0.966
+        },
+        {
+          "who": "narrator",
+          "text": "So the friends sang, very, very softly.",
+          "acts": {
+            "pippa": "sway",
+            "bella": "sway",
+            "rudy": "sway"
+          },
+          "file": "stories/polo-cant-sleep/narrator-056bd03c.mp3",
+          "ms": 2769,
+          "gain": 1.122
+        },
+        {
+          "who": "narrator",
+          "text": "Hush, little Polo, close your eyes... The moon is watching from the skies... The stars are shining just for you... Goodnight, sleep tight, and sweet dreams too.",
+          "acts": {
+            "pippa": "sway",
+            "bella": "sway",
+            "rudy": "sway",
+            "polo": "sway"
+          },
+          "lullaby": true,
+          "file": "stories/polo-cant-sleep/narrator-79a8eef1.mp3",
+          "ms": 10449,
+          "gain": 1.109
+        },
+        {
+          "who": "polo",
+          "text": "That was beautiful... Yaaawn... I'm getting sleepy... but not sleepy enough.",
+          "acts": {
+            "polo": "yawn",
+            "pippa": "idle",
+            "bella": "idle",
+            "rudy": "idle"
+          },
+          "file": "stories/polo-cant-sleep/polo-942c14e6.mp3",
+          "ms": 5616,
+          "gain": 1.274
+        }
+      ]
+    },
+    {
+      "stage": {
+        "pippa": 0.15,
+        "bella": 0.3,
+        "polo": 0.55,
+        "rudy": 0.8
+      },
+      "lines": [
+        {
+          "who": "rudy",
+          "text": "I have one more idea, Polo. When I feel wiggly at bedtime, I take big, slow breaths. Let's do it together!",
+          "acts": {
+            "rudy": "wave"
+          },
+          "file": "stories/polo-cant-sleep/rudy-50e5ffa6.mp3",
+          "ms": 6870,
+          "gain": 1.023
+        },
+        {
+          "who": "narrator",
+          "text": "Little friends, can you breathe with Polo? Breathe in, slowly... and breathe out, slowly.",
+          "acts": {
+            "rudy": "idle",
+            "polo": "rest",
+            "pippa": "rest",
+            "bella": "rest"
+          },
+          "pops": [
+            [
+              "IN",
+              "#2fa8ff"
+            ],
+            [
+              "OUT",
+              "#ff4f9a"
+            ]
+          ],
+          "file": "stories/polo-cant-sleep/narrator-88080a73.mp3",
+          "ms": 6713,
+          "gain": 1.023,
+          "popAt": [
+            2650,
+            4639
+          ]
+        },
+        {
+          "who": "narrator",
+          "text": "One more time. Breathe in, like smelling a flower... and breathe out, like blowing a feather.",
+          "acts": {
+            "polo": "rest",
+            "pippa": "rest",
+            "bella": "rest",
+            "rudy": "rest"
+          },
+          "pops": [
+            [
+              "IN",
+              "#3ec43e"
+            ],
+            [
+              "OUT",
+              "#ffc300"
+            ]
+          ],
+          "file": "stories/polo-cant-sleep/narrator-bdd23363.mp3",
+          "ms": 7053,
+          "gain": 1.148,
+          "popAt": [
+            1194,
+            3802
+          ]
+        },
+        {
+          "who": "polo",
+          "text": "Ahhh. My tummy feels soft and calm now. Yaaawn...",
+          "acts": {
+            "polo": "yawn"
+          },
+          "file": "stories/polo-cant-sleep/polo-c971b613.mp3",
+          "ms": 4075,
+          "gain": 0.989
+        },
+        {
+          "who": "bella",
+          "text": "Look, Polo! Your eyes are getting heavy!",
+          "acts": {
+            "bella": "hop"
+          },
+          "file": "stories/polo-cant-sleep/bella-db37aa5f.mp3",
+          "ms": 2168,
+          "gain": 0.832
+        },
+        {
+          "who": "polo",
+          "text": "Just a little bit... but I still can't fall asleep.",
+          "acts": {
+            "polo": "sad"
+          },
+          "file": "stories/polo-cant-sleep/polo-28347c91.mp3",
+          "ms": 3109,
+          "gain": 1.023
+        },
+        {
+          "who": "narrator",
+          "text": "Polo looked up at the sky, and wished for a little bit of magic.",
+          "acts": {
+            "polo": "look"
+          },
+          "pauseAfter": 600,
+          "file": "stories/polo-cant-sleep/narrator-95f62633.mp3",
+          "ms": 4310,
+          "gain": 1.245
+        }
+      ]
+    },
+    {
+      "stage": {
+        "pippa": 0.12,
+        "bella": 0.26,
+        "polo": 0.48,
+        "rudy": 0.68,
+        "sparkle": 0.88
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Suddenly, something bright floated down from the sky. Twinkle, twinkle!",
+          "acts": {
+            "sparkle": "fly",
+            "polo": "idle"
+          },
+          "sfx": "magic",
+          "file": "stories/polo-cant-sleep/narrator-c6cfafb1.mp3",
+          "ms": 4728,
+          "gain": 1.047
+        },
+        {
+          "who": "narrator",
+          "text": "It was a little star named Sparkle!",
+          "acts": {
+            "sparkle": "idle"
+          },
+          "file": "stories/polo-cant-sleep/narrator-0473bd3c.mp3",
+          "ms": 2638,
+          "gain": 1.012
+        },
+        {
+          "who": "sparkle",
+          "text": "Hello, friends! I saw you from up in the sky. Is somebody having trouble sleeping?",
+          "acts": {
+            "sparkle": "wave"
+          },
+          "file": "stories/polo-cant-sleep/sparkle-4607c1d3.mp3",
+          "ms": 5094,
+          "gain": 0.804
+        },
+        {
+          "who": "polo",
+          "text": "It's me. I tried counting stars, warm milk, and a lullaby. But I'm still awake!",
+          "acts": {
+            "sparkle": "idle",
+            "polo": "sad"
+          },
+          "file": "stories/polo-cant-sleep/polo-2d9a223c.mp3",
+          "ms": 5433,
+          "gain": 1.023
+        },
+        {
+          "who": "sparkle",
+          "text": "I have a special secret. Close your eyes, and think about all the happy things you love.",
+          "acts": {
+            "polo": "idle"
+          },
+          "file": "stories/polo-cant-sleep/sparkle-62d03a45.mp3",
+          "ms": 5277,
+          "gain": 0.851
+        },
+        {
+          "who": "polo",
+          "text": "Happy things? Okay. I'll try.",
+          "file": "stories/polo-cant-sleep/polo-92974c09.mp3",
+          "ms": 1907,
+          "gain": 0.832
+        },
+        {
+          "who": "narrator",
+          "text": "Polo closed his eyes, and thought about happy things. Playing in the snow... big warm hugs... and his best friends.",
+          "acts": {
+            "polo": "rest"
+          },
+          "pops": [
+            [
+              "SNOW",
+              "#2fa8ff"
+            ],
+            [
+              "HUGS",
+              "#ff4f9a"
+            ],
+            [
+              "FRIENDS",
+              "#3ec43e"
+            ]
+          ],
+          "file": "stories/polo-cant-sleep/narrator-67729992.mp3",
+          "ms": 8803,
+          "gain": 1.245,
+          "popAt": [
+            3747,
+            5417,
+            6982
+          ]
+        },
+        {
+          "who": "polo",
+          "text": "I love snow... and hugs... and my friends... Yaaawn...",
+          "file": "stories/polo-cant-sleep/polo-6d6d5927.mp3",
+          "ms": 3997,
+          "gain": 1.161
+        },
+        {
+          "who": "narrator",
+          "text": "And then... Polo's eyes stayed closed. Shh... Polo was fast asleep.",
+          "acts": {
+            "polo": "sleep"
+          },
+          "sfx": "sparkle",
+          "file": "stories/polo-cant-sleep/narrator-ecc2f2b1.mp3",
+          "ms": 7184,
+          "gain": 1.175
+        }
+      ]
+    },
+    {
+      "stage": {
+        "pippa": 0.12,
+        "bella": 0.26,
+        "polo": 0.48,
+        "rudy": 0.68,
+        "sparkle": 0.88
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "His friends smiled, and tiptoed very quietly. Pippa whispered goodnight.",
+          "acts": {
+            "polo": "sleep"
+          },
+          "file": "stories/polo-cant-sleep/narrator-6f8bd6e0.mp3",
+          "ms": 4911,
+          "gain": 1.202
+        },
+        {
+          "who": "pippa",
+          "text": "Goodnight, Polo. Sweet dreams.",
+          "acts": {
+            "polo": "sleep"
+          },
+          "file": "stories/polo-cant-sleep/pippa-033a90c9.mp3",
+          "ms": 1855,
+          "gain": 1.012
+        },
+        {
+          "who": "sparkle",
+          "text": "Goodnight, friends. I'll shine for you all night long.",
+          "acts": {
+            "polo": "sleep",
+            "sparkle": "fly"
+          },
+          "sfx": "magic",
+          "file": "stories/polo-cant-sleep/sparkle-0c1536d4.mp3",
+          "ms": 3161,
+          "gain": 0.794
+        },
+        {
+          "who": "narrator",
+          "text": "Soon, everyone on Snowy Hill was fast asleep. Pippa, Bella, Rudy... and Polo too.",
+          "acts": {
+            "polo": "sleep",
+            "pippa": "sleep",
+            "bella": "sleep",
+            "rudy": "sleep",
+            "sparkle": "fly"
+          },
+          "file": "stories/polo-cant-sleep/narrator-17c361b3.mp3",
+          "ms": 7184,
+          "gain": 1.084
+        },
+        {
+          "who": "narrator",
+          "text": "Now, little friends, can you remember? What helped Polo fall asleep?",
+          "pauseAfter": 1800,
+          "acts": {
+            "pippa": "sleep",
+            "bella": "sleep",
+            "rudy": "sleep",
+            "polo": "sleep",
+            "sparkle": "fly"
+          },
+          "file": "stories/polo-cant-sleep/narrator-b826ea7f.mp3",
+          "ms": 4859,
+          "gain": 1.023
+        },
+        {
+          "who": "narrator",
+          "text": "Yes! He closed his eyes, and thought about happy things. You can try it too!",
+          "acts": {
+            "pippa": "sleep",
+            "bella": "sleep",
+            "rudy": "sleep",
+            "polo": "sleep",
+            "sparkle": "fly"
+          },
+          "file": "stories/polo-cant-sleep/narrator-6627f25e.mp3",
+          "ms": 5930,
+          "gain": 1.135
+        },
+        {
+          "who": "narrator",
+          "text": "Remember: when you can't sleep, close your eyes, take a big, slow breath, and think of happy things. The end.",
+          "acts": {
+            "pippa": "sleep",
+            "bella": "sleep",
+            "rudy": "sleep",
+            "polo": "sleep",
+            "sparkle": "fly"
+          },
+          "file": "stories/polo-cant-sleep/narrator-eb8052ea.mp3",
+          "ms": 7654,
+          "gain": 1.109
+        },
+        {
+          "who": "narrator",
+          "text": "Thank you for listening, little friend. Goodnight, and see you next time on Sunny Sprouts!",
+          "acts": {
+            "pippa": "sleep",
+            "bella": "sleep",
+            "rudy": "sleep",
+            "polo": "sleep",
+            "sparkle": "fly"
+          },
+          "file": "stories/polo-cant-sleep/narrator-f90a6108.mp3",
+          "ms": 5277,
+          "gain": 1.059
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Polo Can't Sleep",
+    "shortTitle": "Polo Can't Sleep 🌙 Bedtime Story #shorts",
+    "longTitle": "Polo Can't Sleep 🌙 Bedtime Story for Kids | Sunny Sprouts",
+    "hook": "🌙 Polo the Polar Bear can't fall asleep! Can his friends help him?",
+    "hookShort": "🌙 Polo the Polar Bear can't fall asleep! Can his friends help him?",
+    "summary": "A calm bedtime story with a gentle sleep tip for little ones.",
+    "oneLiner": "A calm 5-minute bedtime story with a gentle sleep tip: close your eyes and think of happy things. For ages 2–6.",
+    "learn": [
+      "a calm bedtime routine",
+      "slow breathing to relax",
+      "counting to five",
+      "helping a friend"
+    ],
+    "chapters": [
+      "Story time!",
+      "Polo is wide awake",
+      "Counting stars",
+      "Warm milk",
+      "A soft lullaby",
+      "Big slow breaths",
+      "Sparkle's secret",
+      "Goodnight, Polo"
+    ],
+    "keyChapters": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "hashtags": [
+      "#bedtimestories",
+      "#kidsstories",
+      "#storytime"
+    ],
+    "tags": [
+      "bedtime stories for kids",
+      "bedtime story",
+      "kids stories",
+      "sleep story for kids",
+      "story time for kids",
+      "animated story for kids",
+      "calm stories for toddlers",
+      "polar bear story",
+      "sunny sprouts"
+    ],
+    "playlist": "Bedtime Stories"
+  },
+  "durationFrames": 8940,
+  "stillFrame": 6300
+}

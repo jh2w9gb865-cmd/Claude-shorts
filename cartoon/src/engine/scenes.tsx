@@ -4,7 +4,7 @@ import { LANDSCAPE, PORTRAIT } from "../cartoon/layout";
 import { Butterflies, Clouds, Hills, HillColors, Rainbow, SKIES, SkyContext, Sun } from "../cartoon/Scenery";
 import { OUTLINE as O, SW, starPath } from "../cartoon/shared";
 
-export type SceneKind = "meadow" | "snow" | "night" | "ocean" | "farm" | "bathroom" | "playroom";
+export type SceneKind = "meadow" | "snow" | "night" | "ocean" | "farm" | "bathroom" | "playroom" | "snownight";
 
 const useBase = () => {
   const { width, height } = useVideoConfig();
@@ -141,6 +141,26 @@ const Moon: React.FC<{ x: number; y: number }> = ({ x, y }) => {
   );
 };
 
+const SleepyMoon: React.FC<{ x: number; y: number }> = ({ x, y }) => {
+  const frame = useCurrentFrame();
+  const g = 1 + Math.sin(frame * 0.04) * 0.04;
+  return (
+    <Full>
+      <g transform={`translate(${x} ${y + Math.sin(frame * 0.02) * 6})`}>
+        <circle r={190 * g} fill="#fff6c7" opacity={0.12} />
+        <circle r={140 * g} fill="#fff6c7" opacity={0.18} />
+        <circle r={100} fill="#fff1a8" stroke={O} strokeWidth={SW} />
+        <circle cx={-40} cy={-38} r={14} fill="#f4dc80" />
+        <circle cx={42} cy={50} r={10} fill="#f4dc80" />
+        <path d="M -48 -2 Q -32 12 -16 -2 M 16 -2 Q 32 12 48 -2" stroke={O} strokeWidth={6} fill="none" strokeLinecap="round" />
+        <path d="M -18 32 Q 0 46 18 32" stroke={O} strokeWidth={6} fill="none" strokeLinecap="round" />
+        <ellipse cx={-58} cy={22} rx={13} ry={8} fill="#ffaecb" />
+        <ellipse cx={58} cy={22} rx={13} ry={8} fill="#ffaecb" />
+      </g>
+    </Full>
+  );
+};
+
 const PineTrees: React.FC<{ xs: number[]; y: number; s: number }> = ({ xs, y, s }) => (
   <Full>
     {xs.map((x, i) => (
@@ -252,6 +272,7 @@ const Indoor: React.FC<{ kind: "bathroom" | "playroom" }> = ({ kind }) => {
 
 const NIGHT_HILLS: HillColors = { back: "#2e7d5b", backShine: "#3f9a72", front: "#1f6b4a", frontShine: "#2e8460" };
 const SNOW_HILLS: HillColors = { back: "#f4fbff", backShine: "#ffffff", front: "#e3f2ff", frontShine: "#f7fcff" };
+const NIGHT_SNOW_HILLS: HillColors = { back: "#b9c6f0", backShine: "#d2dcfa", front: "#a6b4e8", frontShine: "#c3cff5" };
 const SAND_HILLS: HillColors = { back: "#ffe08a", backShine: "#fff0bd", front: "#f5c95c", frontShine: "#ffe08a" };
 
 /** Full background for a scene. `rainbowAt` reveals a rainbow (meadow/farm) from that frame on. */
@@ -285,6 +306,18 @@ export const SceneBack: React.FC<{ kind: SceneKind; rainbowAt?: number }> = ({ k
         <Moon x={wide ? 1700 : 860} y={wide ? 200 : 880} />
         <Hills back={L.backHill} front={L.frontHill} colors={NIGHT_HILLS} flowers={false} />
         <Fireflies />
+      </AbsoluteFill>
+    );
+  }
+
+  if (kind === "snownight") {
+    return (
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, #0f1546 0%, #262a78 45%, #4b3f9a 80%, #6a5ab0 100%)" }}>
+        <Twinkles count={60} />
+        <SleepyMoon x={wide ? 1650 : 880} y={wide ? 190 : 560} />
+        <PineTrees xs={wide ? [90, 260, 1660, 1830] : [90, 990]} y={wide ? 700 : 1240} s={wide ? 1 : 1.1} />
+        <Hills back={L.backHill} front={L.frontHill} colors={NIGHT_SNOW_HILLS} flowers={false} />
+        <Snowfall count={40} seed="n" />
       </AbsoluteFill>
     );
   }

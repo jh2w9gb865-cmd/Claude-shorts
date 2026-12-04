@@ -12,7 +12,7 @@ import { SceneBack, SceneKind } from "./scenes";
 
 /* ---------- spec ---------- */
 
-export type Act = "idle" | "jump" | "wave" | "shiver" | "sad" | "hop" | "look" | "dig" | "fly" | "flylook";
+export type Act = "idle" | "jump" | "wave" | "shiver" | "sad" | "hop" | "look" | "dig" | "fly" | "flylook" | "sleep" | "yawn" | "sway" | "rest";
 type StarAt = "tree" | "away" | "sammy" | string;
 
 export type StoryLine = {
@@ -30,8 +30,9 @@ export type StoryLine = {
   pauseAfter?: number;
   pops?: [string, string][];
   popAt?: number[];
-  prop?: { kind: "icicle" | "wrapper" | "snowstar"; x?: number; on?: string };
+  prop?: { kind: "icicle" | "wrapper" | "snowstar" | "cup"; x?: number; on?: string };
   shortEnd?: boolean;
+  lullaby?: boolean;
 };
 
 export type StoryShot = { stage: Record<string, number>; stageP?: Record<string, [number, "f" | "b"]>; wind?: boolean; pile?: number; pond?: boolean; title?: boolean; lines: StoryLine[] };
@@ -264,6 +265,27 @@ const Actor: React.FC<{
       dy += Math.abs(ph) * 8 * w;
       break;
     }
+    case "sleep":
+    case "rest": {
+      const b = Math.sin((frame - since) * 0.07);
+      rot += (act === "sleep" ? -9 : -3) * w + b * 1.5 * w;
+      armL = mix(armL, 12, w);
+      armR = mix(armR, -12, w);
+      dy += (act === "sleep" ? 10 : 3) * w;
+      break;
+    }
+    case "yawn": {
+      const ph = interpolate(frame - since, [0, 25, 70], [0, 1, 0.4], clamp);
+      armL = mix(armL, 165, ph * w);
+      armR = mix(armR, -165, ph * w);
+      dy -= 8 * ph;
+      break;
+    }
+    case "sway":
+      rot += Math.sin((frame - since) * 0.08 + phase) * 8 * w;
+      armL = mix(armL, 50 + Math.sin(frame * 0.08) * 15, w);
+      armR = mix(armR, -50 + Math.sin(frame * 0.08) * 15, w);
+      break;
     case "fly":
     case "flylook":
       break;
@@ -298,13 +320,16 @@ const Actor: React.FC<{
     rot += Math.sin(frame * 0.2) * 2;
   }
 
-  const breathe = Math.sin(t * 0.15);
+  const asleep = (act === "sleep" || act === "rest") && !talking;
+  const breathe = asleep ? Math.sin((frame - since) * 0.07) * 1.6 : Math.sin(t * 0.15);
   const sy = (1 + breathe * 0.025) * (1 - 0.14 * squash) * (1 + lvl * 0.04);
   const sx = (1 - breathe * 0.02) * (1 + 0.12 * squash);
-  const mouth = talking ? 0.12 + 0.88 * lvl : act === "jump" || act === "hop" ? 0.55 : act === "sad" ? 0.05 : 0.15;
+  const yawnOpen = act === "yawn" ? interpolate(frame - since, [0, 20, 60, 80], [0.2, 1, 1, 0.3], clamp) : 0;
+  const mouth = talking ? Math.max(0.12 + 0.88 * lvl, yawnOpen * 0.7) : act === "yawn" ? yawnOpen : asleep ? 0.06 : act === "jump" || act === "hop" ? 0.55 : act === "sad" ? 0.05 : 0.15;
   const cyc = (frame + phase * 29) % 95;
   const blink = cyc < 6 ? interpolate(cyc, [0, 3, 6], [1, 0.08, 1]) : 1;
-  const pose = { blink, mouth, armL, armR, t };
+  const shut = asleep ? interpolate(frame - since, [0, 12], [1, 0.06], clamp) : act === "yawn" ? 0.35 + 0.65 * (1 - yawnOpen) : 1;
+  const pose = { blink: Math.min(blink, shut), mouth, armL, armR, t };
 
   const x = p.x + dx;
   const y = p.y + dy * s;
@@ -315,8 +340,49 @@ const Actor: React.FC<{
       <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${sx * s} ${sy * s})`}>
         {kind === "tree" ? <ChristmasTree {...pose} noStar /> : <C {...pose} />}
       </g>
+      {act === "sleep" && !talking && frame - since > 20 ? <Zzz x={x + 60 * s} y={y - entry.height * s} s={s} from={since + 20} /> : null}
       {talking ? <TalkMarker x={x} y={y - (entry.height + 40) * s} color={c.color} /> : null}
     </>
+  );
+};
+
+const Zzz: React.FC<{ x: number; y: number; s: number; from: number }> = ({ x, y, s, from }) => {
+  const frame = useCurrentFrame();
+  return (
+    <g>
+      {[0, 1, 2].map((i) => {
+        const ph = (((frame - from) / 75 + i / 3) % 1 + 1) % 1;
+        const sz = (34 + ph * 40) * Math.max(0.8, s);
+        return (
+          <text key={i} x={x + ph * 90 + Math.sin(ph * 6 + i) * 12} y={y - ph * 170} fontSize={sz} fontFamily={fontFamily} fontWeight={900}
+            fill="#cfe3ff" stroke={OUTLINE} strokeWidth={sz * 0.12} paintOrder="stroke" opacity={interpolate(ph, [0, 0.15, 0.8, 1], [0, 1, 1, 0])}>
+            Z
+          </text>
+        );
+      })}
+    </g>
+  );
+};
+
+const Notes: React.FC<{ from: number; to: number; width: number; y: number }> = ({ from, to, width, y }) => {
+  const frame = useCurrentFrame();
+  if (frame < from || frame > to + 40) return null;
+  const fade = interpolate(frame, [from, from + 15, to, to + 40], [0, 1, 1, 0], clamp);
+  const cols = ["#ff4f9a", "#ffc300", "#2fa8ff", "#3ec43e", "#b06bff"];
+  return (
+    <g opacity={fade}>
+      {Array.from({ length: 10 }).map((_, i) => {
+        const ph = (((frame - from) / 120 + i / 10) % 1 + 1) % 1;
+        const nx = (0.08 + 0.84 * ((i * 0.37) % 1)) * width + Math.sin(frame * 0.05 + i) * 30;
+        const ny = y - ph * 420;
+        return (
+          <text key={i} x={nx} y={ny} fontSize={70} fill={cols[i % 5]} stroke={OUTLINE} strokeWidth={6} paintOrder="stroke"
+            opacity={interpolate(ph, [0, 0.1, 0.85, 1], [0, 1, 1, 0])} transform={`rotate(${Math.sin(frame * 0.07 + i) * 15} ${nx} ${ny})`}>
+            {i % 2 ? "♪" : "♫"}
+          </text>
+        );
+      })}
+    </g>
   );
 };
 
@@ -538,6 +604,19 @@ const Prop: React.FC<{ kind: string; x: number; y: number; s: number; from: numb
           <ellipse cx={0} cy={-30} rx={36} ry={24} fill="#ff5d5d" stroke={OUTLINE} strokeWidth={6} />
           <path d="M -18 -40 Q 0 -48 16 -40" stroke="#ffffff" strokeWidth={6} fill="none" strokeLinecap="round" />
         </>
+      ) : kind === "cup" ? (
+        <>
+          {[0, 1, 2].map((i) => {
+            const ph = ((frame / 50 + i / 3) % 1);
+            return <path key={i} d={`M ${-18 + i * 18} ${-80 - ph * 70} q 12 -15 0 -30 q -12 -15 0 -30`} stroke="#ffffff" strokeWidth={7} fill="none" strokeLinecap="round" opacity={0.85 * Math.sin(ph * Math.PI)} />;
+          })}
+          <path d="M 40 -60 q 38 0 34 26 q -4 22 -36 20" stroke={OUTLINE} strokeWidth={14} fill="none" />
+          <path d="M 40 -60 q 38 0 34 26 q -4 22 -36 20" stroke="#ffd36b" strokeWidth={6} fill="none" />
+          <path d="M -46 -80 L 46 -80 L 38 0 L -38 0 Z" fill="#ffd36b" stroke={OUTLINE} strokeWidth={6} strokeLinejoin="round" />
+          <ellipse cx={0} cy={-80} rx={46} ry={12} fill="#fffaf0" stroke={OUTLINE} strokeWidth={5} />
+          <circle cx={-12} cy={-40} r={10} fill="#ff4f9a" />
+          <circle cx={14} cy={-30} r={8} fill="#ff4f9a" />
+        </>
       ) : (
         <>
           <circle r={55} fill="#e8f8ff" opacity={0.5 + 0.3 * glint} />
@@ -545,7 +624,7 @@ const Prop: React.FC<{ kind: string; x: number; y: number; s: number; from: numb
           <path d={starPath(0, 0, 16, 7)} fill="#cfeeff" />
         </>
       )}
-      {kind !== "snowstar" ? <path d={starPath(kind === "icicle" ? 26 : 40, kind === "icicle" ? -100 : -66, 18 * glint, 6 * glint, 4)} fill="#ffffff" /> : null}
+      {kind !== "snowstar" && kind !== "cup" ? <path d={starPath(kind === "icicle" ? 26 : 40, kind === "icicle" ? -100 : -66, 18 * glint, 6 * glint, 4)} fill="#ffffff" /> : null}
     </g>
   );
 };
@@ -564,7 +643,9 @@ const Caption: React.FC<{ lines: TLine[]; spec: StorySpec; wide: boolean }> = ({
   const box = wide ? { left: 150, width: 1620, top: 905, minHeight: 150 } : { left: 40, width: 1000, top: 1655, minHeight: 200 };
   const words = l.text.split(" ");
   const prog = interpolate(frame, [l.from, l.to - 4], [0, words.length], clamp);
-  const fs = wide ? (l.text.length > 90 ? 46 : 52) : l.text.length > 90 ? 46 : 52;
+  const long = l.text.length > 130;
+  const fs = long ? (wide ? 40 : 42) : l.text.length > 90 ? 46 : 52;
+  if (long && wide) box.top -= 40;
   return (
     <div style={{ position: "absolute", ...box, opacity: out, scale: `${interpolate(pop, [0, 1], [0.9, 1])}`, fontFamily, fontWeight: 900 }}>
       <div
@@ -647,7 +728,7 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
   const si = Math.max(0, shots.findIndex((s) => frame >= s.from && frame < s.to));
   const shot = shots[si] ?? shots[shots.length - 1];
   const last = shots[shots.length - 1];
-  const dusk = interpolate(frame, [last.from, last.from + 60], [0, 0.42], clamp) * (1 - lit * 0.35);
+  const dusk = spec.scene === "snow" ? interpolate(frame, [last.from, last.from + 60], [0, 0.42], clamp) * (1 - lit * 0.35) : 0;
 
   // music ducks under voices
   const ranges = lines.map((l) => [l.from, l.to] as const);
@@ -684,6 +765,12 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
         return <Prop key={`pr${i}`} kind="snowstar" x={a.x} y={a.y} s={wide ? 1.1 : 1.2} from={l.from + 20} />;
       }
       if (frame >= sh.to) return null;
+      if (pr.kind === "cup") {
+        if (frame < l.from + 15) return null;
+        const p = pos(pr.on ?? "polo", frame);
+        if (!p) return null;
+        return <Prop key={`pr${i}`} kind="cup" x={p.x + 95 * p.size} y={p.y - 120 * p.size} s={p.size * 1.1} from={l.from + 15} />;
+      }
       const x = wide ? 80 + (pr.x ?? 0.85) * 1760 : (pr.x ?? 0.85) * 1080;
       return <Prop key={`pr${i}`} kind={pr.kind} x={x} y={wide ? 885 : 1600} s={wide ? 1.1 : 1} from={l.from + 15} />;
     });
@@ -721,6 +808,7 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
         ))}
         <StarProp lines={lines} at={at} lightAt={lightAt} wide={wide} pos={pos} />
         {propEls}
+        {lines.filter((l) => l.lullaby).map((l, i) => <Notes key={`n${i}`} from={l.from} to={l.to} width={width} y={wide ? 700 : 1250} />)}
         {lit > 0 ? <Sparkles x={width / 2} y={wide ? 450 : 1000} spread={wide ? 1600 : 1000} /> : null}
         {keys.map((k) => {
           const p = pos(k, frame);
