@@ -182,7 +182,8 @@ const Actor: React.FC<{
   phase: number;
   wide: boolean;
   lit: number;
-}> = ({ k, spec, shots, lines, pos, env, phase, wide, lit }) => {
+  noMarker?: boolean;
+}> = ({ k, spec, shots, lines, pos, env, phase, wide, lit, noMarker }) => {
   const frame = useCurrentFrame();
   const p = pos(k, frame);
   if (!p) return null;
@@ -341,7 +342,7 @@ const Actor: React.FC<{
         {kind === "tree" ? <ChristmasTree {...pose} noStar /> : <C {...pose} />}
       </g>
       {act === "sleep" && !talking && frame - since > 20 ? <Zzz x={x + 60 * s} y={y - entry.height * s} s={s} from={since + 20} /> : null}
-      {talking ? <TalkMarker x={x} y={y - (entry.height + 40) * s} color={c.color} /> : null}
+      {talking && !noMarker ? <TalkMarker x={x} y={y - (entry.height + 40) * s} color={c.color} /> : null}
     </>
   );
 };
@@ -851,7 +852,7 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
           <SnowPile x={wide ? 80 + (pileShot.pile ?? 0.85) * 1760 : 1010} y={wide ? 885 : 1590} s={wide ? 1 : 0.75} digFrom={digLine?.from ?? 0} digTo={digLine?.to ?? 0} />
         ) : null}
         {order.map(({ k, i }) => (
-          <Actor key={k} k={k} spec={spec} shots={shots} lines={lines} pos={pos} env={env} phase={i + 1} wide={wide} lit={lit} />
+          <Actor key={k} k={k} spec={spec} shots={shots} lines={lines} pos={pos} env={env} phase={i + 1} wide={wide} lit={lit} noMarker={still} />
         ))}
         <StarProp lines={lines} at={at} lightAt={lightAt} wide={wide} pos={pos} />
         {propEls}
