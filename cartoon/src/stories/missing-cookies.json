@@ -1,0 +1,864 @@
+{
+  "slug": "missing-cookies",
+  "id": "MissingCookies",
+  "title": {
+    "landscape": [
+      "The Missing Cookies"
+    ],
+    "portrait": [
+      "The Missing",
+      "Cookies"
+    ]
+  },
+  "scene": "snow",
+  "music": "stories/missing-cookies/music.mp3",
+  "musicStyle": [
+    "playful Christmas mystery music for kids",
+    "pizzicato strings, glockenspiel and sleigh bells",
+    "light, curious and warm",
+    "children's story background music",
+    "quiet, sits under narration"
+  ],
+  "musicMoods": [
+    "curious and gently sneaky",
+    "playful detective tiptoe",
+    "warm, kind and cozy",
+    "joyful Christmas sparkle, soft ending"
+  ],
+  "stillFrame": 0,
+  "cast": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "color": "#6b4bd8"
+    },
+    "bella": {
+      "kind": "bunny",
+      "name": "Bella Bunny",
+      "voice": "FGY2WhTYpPnrIDTdsKH5",
+      "color": "#ff4f9a",
+      "h": 360,
+      "about": "a kind bunny who bakes the yummiest cookies",
+      "emoji": "🐰"
+    },
+    "pippa": {
+      "kind": "penguin",
+      "name": "Pippa Penguin",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "color": "#2b3a67",
+      "h": 300,
+      "about": "a clever little penguin detective",
+      "emoji": "🐧"
+    },
+    "polo": {
+      "kind": "polarbear",
+      "name": "Polo Polar Bear",
+      "voice": "nPczCjzI2devNBz1zQrb",
+      "color": "#2fa8ff",
+      "h": 380,
+      "about": "a big, gentle polar bear with a very good nose",
+      "emoji": "🐻‍❄️"
+    },
+    "rudy": {
+      "kind": "reindeer",
+      "name": "Rudy Reindeer",
+      "voice": "TX3LPaxmHKxFdv7VOQHJ",
+      "color": "#a8692f",
+      "h": 400,
+      "about": "a friendly reindeer who spots every clue",
+      "emoji": "🦌"
+    },
+    "tinsel": {
+      "kind": "elfgreen",
+      "name": "Tinsel the Elf",
+      "voice": "pFZP5JQG7iQjIQuC4Bku",
+      "color": "#2fae4a",
+      "h": 300,
+      "about": "a tiny elf who got lost and very hungry",
+      "emoji": "🧝"
+    },
+    "santa": {
+      "kind": "santa",
+      "name": "Santa",
+      "voice": "pqHfZKP75CvOlQylNhV4",
+      "color": "#e02828",
+      "h": 410,
+      "about": "jolly, kind and looking for his little helper",
+      "emoji": "🎅"
+    }
+  },
+  "shots": [
+    {
+      "stage": {},
+      "title": true,
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Hello, little friends! Are you ready for a story? Today's story is a little mystery. It's called... The Missing Cookies!",
+          "file": "stories/missing-cookies/narrator-a92c80dc.mp3",
+          "ms": 7889,
+          "gain": 1.0
+        }
+      ]
+    },
+    {
+      "stage": {
+        "bella": 0.3
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "It was the day before Christmas on Snowy Hill. Bella Bunny was very busy. She was baking cookies for Santa!",
+          "acts": {
+            "bella": "hop"
+          },
+          "file": "stories/missing-cookies/narrator-e5a2aa7d.mp3",
+          "ms": 7105,
+          "gain": 0.989
+        },
+        {
+          "who": "bella",
+          "text": "Santa works so hard on Christmas. I want to give him the yummiest cookies in the world!",
+          "acts": {
+            "bella": "idle"
+          },
+          "file": "stories/missing-cookies/bella-2ecfc992.mp3",
+          "ms": 5251,
+          "gain": 0.902
+        },
+        {
+          "who": "narrator",
+          "text": "Bella put the cookies on a plate. Let's count them together! One... two... three... four... five!",
+          "prop": {
+            "kind": "plate",
+            "x": 0.66,
+            "n": 5
+          },
+          "pops": [
+            [
+              "1",
+              "#ff3b3b"
+            ],
+            [
+              "2",
+              "#ff8a1f"
+            ],
+            [
+              "3",
+              "#ffc300"
+            ],
+            [
+              "4",
+              "#3ec43e"
+            ],
+            [
+              "5",
+              "#2fa8ff"
+            ]
+          ],
+          "file": "stories/missing-cookies/narrator-9d8811d6.mp3",
+          "ms": 9326,
+          "gain": 1.148,
+          "popAt": [
+            3348,
+            4266,
+            5189,
+            6193,
+            7332
+          ]
+        },
+        {
+          "who": "bella",
+          "text": "Five yummy cookies! Now I need a big glass of milk for Santa. I'll be right back!",
+          "acts": {
+            "bella": "wave"
+          },
+          "file": "stories/missing-cookies/bella-c6438996.mp3",
+          "ms": 4911,
+          "gain": 0.813
+        },
+        {
+          "who": "narrator",
+          "text": "Bella hopped home to get the milk. But when she came back... the plate was empty! All the cookies were gone!",
+          "acts": {
+            "bella": "sad"
+          },
+          "prop": {
+            "kind": "plate",
+            "x": 0.66,
+            "n": 0
+          },
+          "sfx": "magic",
+          "shortEnd": true,
+          "file": "stories/missing-cookies/narrator-a4571bda.mp3",
+          "ms": 6400,
+          "gain": 1.047
+        }
+      ],
+      "stageP": {
+        "bella": [
+          0.25,
+          "f"
+        ]
+      }
+    },
+    {
+      "stage": {
+        "bella": 0.12,
+        "pippa": 0.3,
+        "polo": 0.5
+      },
+      "lines": [
+        {
+          "who": "bella",
+          "text": "Oh no! Where are my cookies? Who took them?",
+          "acts": {
+            "bella": "sad"
+          },
+          "file": "stories/missing-cookies/bella-15fd9af2.mp3",
+          "ms": 2325,
+          "gain": 0.767
+        },
+        {
+          "who": "narrator",
+          "text": "Pippa Penguin and Polo the Polar Bear came running.",
+          "acts": {
+            "bella": "idle"
+          },
+          "file": "stories/missing-cookies/narrator-bd8698d5.mp3",
+          "ms": 2926,
+          "gain": 1.072
+        },
+        {
+          "who": "pippa",
+          "text": "Don't cry, Bella. We will find your cookies. Let's be detectives!",
+          "acts": {
+            "pippa": "jump"
+          },
+          "file": "stories/missing-cookies/pippa-81397127.mp3",
+          "ms": 3709,
+          "gain": 0.881
+        },
+        {
+          "who": "polo",
+          "text": "Detectives! Ooh, I love mysteries! What do detectives do?",
+          "acts": {
+            "pippa": "idle",
+            "polo": "hop"
+          },
+          "file": "stories/missing-cookies/polo-b1bbd422.mp3",
+          "ms": 3239,
+          "gain": 0.832
+        },
+        {
+          "who": "pippa",
+          "text": "Detectives look for clues. Look carefully, everybody!",
+          "acts": {
+            "polo": "idle",
+            "pippa": "look",
+            "bella": "look"
+          },
+          "file": "stories/missing-cookies/pippa-5c48e6e5.mp3",
+          "ms": 3187,
+          "gain": 1.0
+        },
+        {
+          "who": "narrator",
+          "text": "They looked high, and they looked low. Can you help them look, too?",
+          "acts": {
+            "polo": "look"
+          },
+          "file": "stories/missing-cookies/narrator-b00e4780.mp3",
+          "ms": 4127,
+          "gain": 0.955
+        },
+        {
+          "who": "polo",
+          "text": "Look! Crumbs! Little cookie crumbs in the snow!",
+          "acts": {
+            "polo": "jump",
+            "pippa": "idle",
+            "bella": "idle"
+          },
+          "prop": {
+            "kind": "crumbs",
+            "x": 0.62
+          },
+          "sfx": "sparkle",
+          "file": "stories/missing-cookies/polo-c72b23c5.mp3",
+          "ms": 2769,
+          "gain": 0.902
+        },
+        {
+          "who": "narrator",
+          "text": "Let's count the crumbs. One... two... three!",
+          "acts": {
+            "polo": "idle"
+          },
+          "pops": [
+            [
+              "1",
+              "#ff3b3b"
+            ],
+            [
+              "2",
+              "#ff8a1f"
+            ],
+            [
+              "3",
+              "#ffc300"
+            ]
+          ],
+          "file": "stories/missing-cookies/narrator-c5841b3e.mp3",
+          "ms": 3944,
+          "gain": 1.122,
+          "popAt": [
+            1360,
+            2105,
+            2840
+          ]
+        },
+        {
+          "who": "pippa",
+          "text": "The crumbs go this way. Come on, let's follow them!",
+          "acts": {
+            "pippa": "wave"
+          },
+          "file": "stories/missing-cookies/pippa-0e29c253.mp3",
+          "ms": 2821,
+          "gain": 0.891
+        }
+      ]
+    },
+    {
+      "stage": {
+        "bella": 0.15,
+        "pippa": 0.33,
+        "polo": 0.52,
+        "rudy": 0.8
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Along the trail, they met Rudy the Reindeer.",
+          "acts": {
+            "rudy": "wave"
+          },
+          "file": "stories/missing-cookies/narrator-b97cf952.mp3",
+          "ms": 2769,
+          "gain": 0.871
+        },
+        {
+          "who": "rudy",
+          "text": "Hi, friends! Why are you looking at the snow?",
+          "acts": {
+            "rudy": "idle"
+          },
+          "file": "stories/missing-cookies/rudy-2ea5b8cc.mp3",
+          "ms": 2508,
+          "gain": 0.955
+        },
+        {
+          "who": "bella",
+          "text": "Someone ate Santa's cookies! Rudy... was it you?",
+          "acts": {
+            "bella": "sad"
+          },
+          "file": "stories/missing-cookies/bella-d7dba5e2.mp3",
+          "ms": 3239,
+          "gain": 1.059
+        },
+        {
+          "who": "rudy",
+          "text": "Me? No, no! Reindeer eat carrots and hay. Not cookies!",
+          "acts": {
+            "rudy": "jump",
+            "bella": "idle"
+          },
+          "file": "stories/missing-cookies/rudy-a6b611be.mp3",
+          "ms": 4258,
+          "gain": 1.059
+        },
+        {
+          "who": "polo",
+          "text": "And it wasn't me. I was taking a nap!",
+          "acts": {
+            "rudy": "idle"
+          },
+          "file": "stories/missing-cookies/polo-fd91fdc0.mp3",
+          "ms": 2351,
+          "gain": 0.759
+        },
+        {
+          "who": "rudy",
+          "text": "But I saw something! A tiny someone, with a pointy green hat, running to the big pine tree!",
+          "acts": {
+            "rudy": "look"
+          },
+          "file": "stories/missing-cookies/rudy-707fbc2f.mp3",
+          "ms": 5878,
+          "gain": 1.023
+        },
+        {
+          "who": "pippa",
+          "text": "A pointy green hat? Another clue! Let's go to the big pine tree!",
+          "acts": {
+            "pippa": "hop",
+            "rudy": "idle"
+          },
+          "file": "stories/missing-cookies/pippa-8d2acc75.mp3",
+          "ms": 4023,
+          "gain": 0.977
+        }
+      ]
+    },
+    {
+      "stage": {
+        "bella": 0.12,
+        "pippa": 0.28,
+        "polo": 0.45,
+        "rudy": 0.62,
+        "tinsel": 0.86
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Behind the big pine tree, they heard a little sniffle. Sniff... sniff...",
+          "acts": {
+            "tinsel": "sad"
+          },
+          "file": "stories/missing-cookies/narrator-59a9a0b2.mp3",
+          "ms": 5251,
+          "gain": 1.161
+        },
+        {
+          "who": "narrator",
+          "text": "It was a tiny elf, with a pointy green hat, and cookie crumbs on his chin!",
+          "acts": {
+            "tinsel": "sad",
+            "pippa": "look"
+          },
+          "file": "stories/missing-cookies/narrator-c546ab93.mp3",
+          "ms": 4963,
+          "gain": 1.122
+        },
+        {
+          "who": "pippa",
+          "text": "Hello, little elf. Who are you? Why are you sad?",
+          "acts": {
+            "pippa": "idle"
+          },
+          "file": "stories/missing-cookies/pippa-d865ada1.mp3",
+          "ms": 3344,
+          "gain": 0.977
+        },
+        {
+          "who": "tinsel",
+          "text": "I'm Tinsel. I'm one of Santa's helpers. I fell off the sleigh when we were practicing, and now I'm lost.",
+          "acts": {
+            "tinsel": "sad"
+          },
+          "file": "stories/missing-cookies/tinsel-dd0ba809.mp3",
+          "ms": 6504,
+          "gain": 0.923
+        },
+        {
+          "who": "tinsel",
+          "text": "I was so cold, and so hungry. I saw the cookies, and I ate them all. I'm sorry, Bella.",
+          "acts": {
+            "tinsel": "sad"
+          },
+          "file": "stories/missing-cookies/tinsel-252f2c61.mp3",
+          "ms": 5198,
+          "gain": 0.891
+        },
+        {
+          "who": "narrator",
+          "text": "Everybody was quiet. What do you think Bella will do?",
+          "pauseAfter": 1200,
+          "file": "stories/missing-cookies/narrator-44a49051.mp3",
+          "ms": 3370,
+          "gain": 1.023
+        }
+      ]
+    },
+    {
+      "stage": {
+        "bella": 0.12,
+        "pippa": 0.28,
+        "polo": 0.45,
+        "rudy": 0.62,
+        "tinsel": 0.86
+      },
+      "lines": [
+        {
+          "who": "bella",
+          "text": "It's okay, Tinsel. You were lost and hungry. Thank you for telling the truth.",
+          "acts": {
+            "bella": "idle",
+            "tinsel": "idle"
+          },
+          "file": "stories/missing-cookies/bella-286e167d.mp3",
+          "ms": 4258,
+          "gain": 0.966
+        },
+        {
+          "who": "bella",
+          "text": "But next time, just ask! Friends love to share.",
+          "acts": {
+            "bella": "wave"
+          },
+          "file": "stories/missing-cookies/bella-8311197e.mp3",
+          "ms": 3056,
+          "gain": 0.977
+        },
+        {
+          "who": "tinsel",
+          "text": "I will! Thank you, Bella. You are so kind!",
+          "acts": {
+            "tinsel": "jump",
+            "bella": "idle"
+          },
+          "file": "stories/missing-cookies/tinsel-48f10015.mp3",
+          "ms": 3187,
+          "gain": 0.902
+        },
+        {
+          "who": "pippa",
+          "text": "Now we have no cookies for Santa. What can we do?",
+          "acts": {
+            "tinsel": "idle"
+          },
+          "file": "stories/missing-cookies/pippa-a5ecb3f9.mp3",
+          "ms": 2638,
+          "gain": 0.944
+        },
+        {
+          "who": "bella",
+          "text": "I know! Let's bake new cookies, all together!",
+          "acts": {
+            "bella": "hop"
+          },
+          "file": "stories/missing-cookies/bella-5e4e2e18.mp3",
+          "ms": 2534,
+          "gain": 0.881
+        },
+        {
+          "who": "all",
+          "text": "Yay! Let's bake!",
+          "acts": {
+            "bella": "jump",
+            "pippa": "jump",
+            "polo": "jump",
+            "rudy": "jump",
+            "tinsel": "jump"
+          },
+          "voices": [
+            "bella",
+            "pippa",
+            "polo",
+            "rudy",
+            "tinsel"
+          ],
+          "file": "stories/missing-cookies/all-6d68a3f8.mp3",
+          "ms": 1802,
+          "gain": 0.891
+        }
+      ]
+    },
+    {
+      "stage": {
+        "pippa": 0.12,
+        "polo": 0.28,
+        "bella": 0.45,
+        "rudy": 0.66,
+        "tinsel": 0.86
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "So everyone helped. They mixed the dough, they rolled it flat, and they baked the cookies until they were warm and golden.",
+          "acts": {
+            "pippa": "dig",
+            "polo": "dig",
+            "bella": "dig",
+            "rudy": "dig",
+            "tinsel": "dig"
+          },
+          "pops": [
+            [
+              "MIX",
+              "#ff4f9a"
+            ],
+            [
+              "ROLL",
+              "#ffc300"
+            ],
+            [
+              "BAKE",
+              "#ff8a1f"
+            ]
+          ],
+          "file": "stories/missing-cookies/narrator-97502670.mp3",
+          "ms": 7105,
+          "gain": 1.035,
+          "popAt": [
+            1300,
+            2443,
+            3900
+          ]
+        },
+        {
+          "who": "polo",
+          "text": "Mmm! It smells so good!",
+          "acts": {
+            "pippa": "idle",
+            "polo": "hop",
+            "bella": "idle",
+            "rudy": "idle",
+            "tinsel": "idle"
+          },
+          "file": "stories/missing-cookies/polo-fc954dd2.mp3",
+          "ms": 1750,
+          "gain": 0.933
+        },
+        {
+          "who": "tinsel",
+          "text": "Can I please have one little cookie?",
+          "acts": {
+            "polo": "idle"
+          },
+          "file": "stories/missing-cookies/tinsel-f1f0e2ae.mp3",
+          "ms": 1907,
+          "gain": 0.794
+        },
+        {
+          "who": "bella",
+          "text": "Yes, of course, Tinsel! Thank you for asking so nicely. Here you go!",
+          "acts": {
+            "bella": "wave"
+          },
+          "prop": {
+            "kind": "plate",
+            "x": 0.55,
+            "n": 5
+          },
+          "sfx": "sparkle",
+          "file": "stories/missing-cookies/bella-b1e6956f.mp3",
+          "ms": 4023,
+          "gain": 0.923
+        },
+        {
+          "who": "narrator",
+          "text": "Now there were lots of cookies, enough for Santa, and enough for everyone to share.",
+          "file": "stories/missing-cookies/narrator-dfedd11b.mp3",
+          "ms": 5094,
+          "gain": 1.059
+        }
+      ]
+    },
+    {
+      "stage": {
+        "pippa": 0.08,
+        "polo": 0.22,
+        "bella": 0.38,
+        "tinsel": 0.52,
+        "rudy": 0.68,
+        "santa": 0.88
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "As the sun went down, they heard a sound. Jingle, jingle, jingle!",
+          "acts": {
+            "pippa": "look",
+            "polo": "look",
+            "bella": "look"
+          },
+          "sfx": "magic",
+          "file": "stories/missing-cookies/narrator-bac82e18.mp3",
+          "ms": 5695,
+          "gain": 1.072
+        },
+        {
+          "who": "santa",
+          "text": "Ho, ho, ho! Tinsel! There you are! I looked for you everywhere!",
+          "acts": {
+            "santa": "wave",
+            "pippa": "idle",
+            "polo": "idle",
+            "bella": "idle"
+          },
+          "file": "stories/missing-cookies/santa-285e7830.mp3",
+          "ms": 4833,
+          "gain": 0.881
+        },
+        {
+          "who": "tinsel",
+          "text": "Santa! I'm so happy to see you! My new friends helped me.",
+          "acts": {
+            "tinsel": "jump",
+            "santa": "idle"
+          },
+          "file": "stories/missing-cookies/tinsel-624d4b09.mp3",
+          "ms": 3109,
+          "gain": 0.871
+        },
+        {
+          "who": "santa",
+          "text": "Thank you, friends, for being so kind to my little helper.",
+          "acts": {
+            "tinsel": "idle"
+          },
+          "file": "stories/missing-cookies/santa-fdb73c4b.mp3",
+          "ms": 3344,
+          "gain": 1.012
+        },
+        {
+          "who": "bella",
+          "text": "And these cookies are for you, Santa. We baked them together!",
+          "acts": {
+            "bella": "hop"
+          },
+          "file": "stories/missing-cookies/bella-fc233a93.mp3",
+          "ms": 3109,
+          "gain": 0.902
+        },
+        {
+          "who": "santa",
+          "text": "Mmm! These are the best cookies in the whole world. Ho, ho, ho!",
+          "acts": {
+            "bella": "idle",
+            "santa": "jump"
+          },
+          "file": "stories/missing-cookies/santa-690467df.mp3",
+          "ms": 6348,
+          "gain": 0.832
+        },
+        {
+          "who": "all",
+          "text": "Merry Christmas, Santa!",
+          "acts": {
+            "pippa": "jump",
+            "polo": "jump",
+            "bella": "jump",
+            "tinsel": "jump",
+            "rudy": "jump",
+            "santa": "wave"
+          },
+          "lightup": true,
+          "file": "stories/missing-cookies/all-6982b088.mp3",
+          "ms": 1829,
+          "gain": 0.684
+        }
+      ]
+    },
+    {
+      "stage": {
+        "pippa": 0.08,
+        "polo": 0.22,
+        "bella": 0.38,
+        "tinsel": 0.52,
+        "rudy": 0.68,
+        "santa": 0.88
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Now, little friends, can you remember? What should Tinsel do next time he is hungry?",
+          "pauseAfter": 1800,
+          "acts": {
+            "santa": "idle"
+          },
+          "file": "stories/missing-cookies/narrator-5c43e7c8.mp3",
+          "ms": 5251,
+          "gain": 1.059
+        },
+        {
+          "who": "narrator",
+          "text": "Yes! Just ask nicely! And Bella was kind, and shared with a friend.",
+          "file": "stories/missing-cookies/narrator-d0db5489.mp3",
+          "ms": 5512,
+          "gain": 1.202
+        },
+        {
+          "who": "narrator",
+          "text": "Remember: always tell the truth, ask nicely, and share with your friends. The end.",
+          "file": "stories/missing-cookies/narrator-aeaed73f.mp3",
+          "ms": 7419,
+          "gain": 1.122
+        },
+        {
+          "who": "narrator",
+          "text": "Thank you for listening, little friend. See you next time on Sunny Sprouts!",
+          "acts": {
+            "pippa": "wave",
+            "polo": "wave",
+            "bella": "wave",
+            "tinsel": "wave",
+            "rudy": "wave",
+            "santa": "wave"
+          },
+          "file": "stories/missing-cookies/narrator-8a4629d3.mp3",
+          "ms": 4023,
+          "gain": 0.966
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "The Missing Cookies",
+    "shortTitle": "Who Ate Santa's Cookies? 🍪 Christmas Story #shorts",
+    "longTitle": "The Missing Cookies 🍪 Christmas Story for Kids | Sunny Sprouts",
+    "hook": "🍪 Santa's cookies are gone! Who ate them? Let's be detectives!",
+    "hookShort": "🍪 Santa's cookies are gone! Who ate them? Let's be detectives!",
+    "summary": "A cozy Christmas mystery about kindness, sharing and telling the truth.",
+    "oneLiner": "A cozy 5-minute Christmas mystery about telling the truth, asking nicely and sharing. For ages 2–6.",
+    "learn": [
+      "telling the truth",
+      "asking nicely",
+      "sharing with friends",
+      "counting to five"
+    ],
+    "chapters": [
+      "Story time!",
+      "Cookies for Santa",
+      "Let's be detectives!",
+      "Was it Rudy?",
+      "The little elf",
+      "Being kind",
+      "Baking together",
+      "Santa arrives!",
+      "Can you remember?"
+    ],
+    "keyChapters": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hashtags": [
+      "#christmasstory",
+      "#kidsstories",
+      "#storytime"
+    ],
+    "tags": [
+      "christmas stories for kids",
+      "christmas story",
+      "kids stories",
+      "story time for kids",
+      "animated story for kids",
+      "santa story for kids",
+      "christmas cookies",
+      "kindness story for kids",
+      "sunny sprouts"
+    ],
+    "playlist": "Bedtime Stories"
+  },
+  "durationFrames": 8537
+}

@@ -30,7 +30,7 @@ export type StoryLine = {
   pauseAfter?: number;
   pops?: [string, string][];
   popAt?: number[];
-  prop?: { kind: "icicle" | "wrapper" | "snowstar" | "cup"; x?: number; on?: string };
+  prop?: { kind: "icicle" | "wrapper" | "snowstar" | "cup" | "plate" | "crumbs"; n?: number; x?: number; on?: string };
   shortEnd?: boolean;
   lullaby?: boolean;
 };
@@ -583,7 +583,17 @@ const CountPop: React.FC<{ at: number[]; wide: boolean; labels?: [string, string
   );
 };
 
-const Prop: React.FC<{ kind: string; x: number; y: number; s: number; from: number }> = ({ kind, x, y, s, from }) => {
+const Cookie: React.FC<{ x: number; y: number; r: number }> = ({ x, y, r }) => (
+  <g transform={`translate(${x} ${y})`}>
+    <circle r={r} fill="#d98a3a" stroke={OUTLINE} strokeWidth={5} />
+    <circle r={r * 0.78} fill="#e9a457" />
+    {[[-0.35, -0.3], [0.3, -0.15], [-0.1, 0.35], [0.38, 0.32], [-0.45, 0.15]].map(([a, b], i) => (
+      <circle key={i} cx={a * r} cy={b * r} r={r * 0.13} fill="#5a3418" />
+    ))}
+  </g>
+);
+
+const Prop: React.FC<{ kind: string; x: number; y: number; s: number; from: number; n?: number }> = ({ kind, x, y, s, from, n = 5 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const pop = spring({ frame: frame - from, fps, config: { damping: 9, stiffness: 160 } });
@@ -603,6 +613,37 @@ const Prop: React.FC<{ kind: string; x: number; y: number; s: number; from: numb
           <path d="M 70 -60 L 30 -40 L 30 -20 L 70 0 Z" fill="#ff3b3b" stroke={OUTLINE} strokeWidth={6} strokeLinejoin="round" />
           <ellipse cx={0} cy={-30} rx={36} ry={24} fill="#ff5d5d" stroke={OUTLINE} strokeWidth={6} />
           <path d="M -18 -40 Q 0 -48 16 -40" stroke="#ffffff" strokeWidth={6} fill="none" strokeLinecap="round" />
+        </>
+      ) : kind === "plate" ? (
+        <>
+          <rect x={-14} y={-150} width={28} height={150} fill="#8a5a2b" stroke={OUTLINE} strokeWidth={6} />
+          <ellipse cx={0} cy={-150} rx={150} ry={30} fill="#ff4f4f" stroke={OUTLINE} strokeWidth={6} />
+          <ellipse cx={0} cy={-162} rx={110} ry={22} fill="#ffffff" stroke={OUTLINE} strokeWidth={6} />
+          <ellipse cx={0} cy={-164} rx={80} ry={14} fill="#eef6ff" />
+          {[[-55, -180], [0, -184], [55, -180], [-28, -208], [28, -208]].slice(0, n).map(([cx, cy], i) => {
+            const pp = interpolate(frame - from - i * 4, [0, 8], [0, 1], clamp);
+            return (
+              <g key={i} transform={`translate(${cx} ${cy}) scale(${pp})`}>
+                <Cookie x={0} y={0} r={30} />
+              </g>
+            );
+          })}
+          {n === 0 ? <text x={0} y={-215} textAnchor="middle" fontSize={70} fontFamily={fontFamily} fontWeight={900} fill="#ffc300" stroke={OUTLINE} strokeWidth={8} paintOrder="stroke">?</text> : null}
+        </>
+      ) : kind === "crumbs" ? (
+        <>
+          {Array.from({ length: 9 }).map((_, i) => {
+            const pp = interpolate(frame - from - i * 3, [0, 8], [0, 1], clamp);
+            const cx = i * 70;
+            const cy = Math.sin(i * 1.7) * 12;
+            const tw = 0.5 + 0.5 * Math.abs(Math.sin(frame * 0.12 + i));
+            return (
+              <g key={i} transform={`translate(${cx} ${cy}) scale(${pp})`}>
+                <circle r={13 - (i % 3) * 2} fill="#d98a3a" stroke={OUTLINE} strokeWidth={4} />
+                <path d={starPath(14, -16, 10 * tw, 4 * tw, 4)} fill="#ffffff" />
+              </g>
+            );
+          })}
         </>
       ) : kind === "cup" ? (
         <>
@@ -624,7 +665,7 @@ const Prop: React.FC<{ kind: string; x: number; y: number; s: number; from: numb
           <path d={starPath(0, 0, 16, 7)} fill="#cfeeff" />
         </>
       )}
-      {kind !== "snowstar" && kind !== "cup" ? <path d={starPath(kind === "icicle" ? 26 : 40, kind === "icicle" ? -100 : -66, 18 * glint, 6 * glint, 4)} fill="#ffffff" /> : null}
+      {kind === "icicle" || kind === "wrapper" ? <path d={starPath(kind === "icicle" ? 26 : 40, kind === "icicle" ? -100 : -66, 18 * glint, 6 * glint, 4)} fill="#ffffff" /> : null}
     </g>
   );
 };
@@ -728,7 +769,7 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
   const si = Math.max(0, shots.findIndex((s) => frame >= s.from && frame < s.to));
   const shot = shots[si] ?? shots[shots.length - 1];
   const last = shots[shots.length - 1];
-  const dusk = spec.scene === "snow" ? interpolate(frame, [last.from, last.from + 60], [0, 0.42], clamp) * (1 - lit * 0.35) : 0;
+  const dusk = spec.scene === "snow" && !short ? interpolate(frame, [last.from, last.from + 60], [0, 0.42], clamp) * (1 - lit * 0.35) : 0;
 
   // music ducks under voices
   const ranges = lines.map((l) => [l.from, l.to] as const);
@@ -764,7 +805,8 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
         if (a.hidden) return null;
         return <Prop key={`pr${i}`} kind="snowstar" x={a.x} y={a.y} s={wide ? 1.1 : 1.2} from={l.from + 20} />;
       }
-      if (frame >= sh.to) return null;
+      const next = lines.find((m) => m.shot === l.shot && m.from > l.from && m.prop?.kind === pr.kind);
+      if (frame >= sh.to || (next && frame >= next.from + 15)) return null;
       if (pr.kind === "cup") {
         if (frame < l.from + 15) return null;
         const p = pos(pr.on ?? "polo", frame);
@@ -772,8 +814,12 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
         return <Prop key={`pr${i}`} kind="cup" x={p.x + 95 * p.size} y={p.y - 120 * p.size} s={p.size * 1.1} from={l.from + 15} />;
       }
       const x = wide ? 80 + (pr.x ?? 0.85) * 1760 : (pr.x ?? 0.85) * 1080;
-      return <Prop key={`pr${i}`} kind={pr.kind} x={x} y={wide ? 885 : 1600} s={wide ? 1.1 : 1} from={l.from + 15} />;
+      const fromP = l.from + 15;
+      return <Prop key={`pr${i}`} kind={pr.kind} n={pr.n} x={x} y={wide ? (pr.kind === "crumbs" ? 872 : 885) : pr.kind === "crumbs" ? 1680 : 1600} s={wide ? 1.1 : 1} from={fromP} />;
     });
+  // gentle camera: slow push-in during each shot, soft light dip between shots
+  const zoom = still ? 1 : 1 + 0.045 * interpolate(frame, [shot.from, shot.to], [0, 1], clamp) * (shot.title ? 0.5 : 1);
+  const dip = still ? 0 : Math.max(0, ...shots.slice(1).map((s2) => interpolate(frame, [s2.from - 10, s2.from, s2.from + 14], [0, 0.85, 0], clamp)));
   const endPop = spring({ frame: frame - outroAt, fps, config: { damping: 10, stiffness: 120 } });
 
   return (
@@ -794,6 +840,7 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
         ) : null,
       )}
 
+      <AbsoluteFill style={{ transform: `scale(${zoom})`, transformOrigin: wide ? "50% 80%" : "50% 82%" }}>
       <SceneBack kind={spec.scene} />
       <AbsoluteFill style={{ background: "linear-gradient(180deg, #1b2266 0%, #3a3590 60%, #6a55b8 100%)", opacity: dusk }} />
       {shot.wind ? <Wind /> : null}
@@ -819,6 +866,8 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
           return frame - enter < 30 && frame >= enter ? <Burst key={`b${k}`} x={p.x} y={p.y - 150 * p.size} local={frame - enter - 20} /> : null;
         })}
       </svg>
+      </AbsoluteFill>
+      <AbsoluteFill style={{ background: "radial-gradient(circle, rgba(255,255,255,0.0) 20%, rgba(235,245,255,1) 75%)", opacity: dip, pointerEvents: "none" }} />
 
       {lit > 0 ? <Confetti startAt={lightAt} count={wide ? 90 : 70} /> : null}
       {lines

@@ -104,7 +104,7 @@ def tts(slug):
                 # every character says it, slightly staggered, mixed into one cheer
                 parts = []
                 for k, c in spec["cast"].items():
-                    if k == "narrator":
+                    if k == "narrator" or ("voices" in l and k not in l["voices"]):
                         continue
                     p = os.path.join(d, f"all-{h}-{k}.mp3")
                     if not os.path.exists(p):
