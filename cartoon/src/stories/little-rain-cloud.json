@@ -819,7 +819,29 @@
           "ms": 3474,
           "gain": 0.442
         }
-      ]
+      ],
+      "stageP": {
+        "bella": [
+          0.18,
+          "f"
+        ],
+        "freddie": [
+          0.5,
+          "f"
+        ],
+        "chickpea": [
+          0.82,
+          "f"
+        ],
+        "drizzle": [
+          0.3,
+          "b"
+        ],
+        "sunny": [
+          0.75,
+          "b"
+        ]
+      }
     },
     {
       "stage": {
@@ -937,5 +959,6 @@
     ],
     "playlist": "Bedtime Stories"
   },
-  "durationFrames": 8756
+  "durationFrames": 8756,
+  "stillFrame": 7245
 }
