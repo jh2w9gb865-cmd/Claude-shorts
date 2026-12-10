@@ -96,6 +96,8 @@ def tts(slug):
     allv = lines(spec)
     narr = [l for l in allv if l["who"] == "narrator"]
     for i, l in enumerate(allv):
+        if l.get("song"):
+            continue
         h = hashlib.sha1(l["text"].encode()).hexdigest()[:8]
         name = f"{l['who']}-{h}.mp3"
         path = os.path.join(d, name)
@@ -221,6 +223,8 @@ def music(slug):
 
 
 SFX = {
+    # gentle rain shower
+    "rain": "anoisesrc=d=4:c=pink:a=0.35,highpass=f=900,lowpass=f=7000,afade=t=in:d=0.8,afade=t=out:st=2.6:d=1.4",
     # soft wind gust: filtered noise swelling in and out
     "wind": "anoisesrc=d=3.2:c=pink:a=0.5,bandpass=f=500:width_type=o:w=1.6,afade=t=in:d=1.2,afade=t=out:st=1.6:d=1.6,volume=0.9",
     # little rising chime arpeggio
@@ -239,6 +243,52 @@ def sfx(slug):
         out = os.path.join(d, f"sfx-{name}.mp3")
         subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", graph, "-ac", "2", "-ar", "44100", "-b:a", "192k", out])
         print(f"sfx {name}: {dur_ms(out)} ms")
+
+
+SONG_STYLES = [
+    "happy children's song", "upbeat kids pop", "bright cheerful female lead vocal", "116 bpm",
+    "clear simple lyrics, every word easy to hear", "ukulele, glockenspiel and hand claps", "great production quality",
+]
+
+
+def song(slug):
+    """ONE ElevenLabs Music request for the sung line(s) of a story (line with "song": {sections})."""
+    spec = load(slug)
+    d = os.path.join(PUB, "stories", slug)
+    for l in lines(spec):
+        if not l.get("song"):
+            continue
+        secs = l["song"]["sections"]
+        chunks = []
+        for i, sec in enumerate(secs):
+            name = sec["kind"].capitalize()
+            text = f"[{name}]" + ("\n" + "\n".join(sec.get("lines", [])) if sec.get("lines") else "")
+            pos = (SONG_STYLES + l["song"].get("styles", [])) if i == 0 else ["same lead vocal and melody"]
+            pos = pos + {"intro": ["short instrumental intro before the vocals start"], "chorus": ["catchy sing-along chorus", "kids choir backing vocals"],
+                         "verse": ["playful verse"], "outro": ["short happy ending, big final shout"]}[sec["kind"]]
+            chunks.append({"text": text, "duration_ms": sec["ms"], "positive_styles": pos, "negative_styles": ["sad", "dark", "explicit"],
+                           "context_adherence": "high" if i else "medium"})
+        data = post("https://api.elevenlabs.io/v1/music?output_format=mp3_44100_192", {"model_id": "music_v2_5", "composition_plan": {"chunks": chunks}})
+        out = os.path.join(d, "song.mp3")
+        raw = out + ".raw.mp3"
+        open(raw, "wb").write(data)
+        subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "44100", "-b:a", "256k", out])
+        os.remove(raw)
+        l["file"] = f"stories/{slug}/song.mp3"
+        l["ms"] = dur_ms(out)
+        l["gain"] = 1.0
+        # lyric timing: lines spread evenly through each sung section
+        lyr, at = [], 0
+        for sec in secs:
+            ls = sec.get("lines", [])
+            for j, t in enumerate(ls):
+                lyr.append([int(at + 250 + j * (sec["ms"] - 300) / len(ls)), t])
+            at += sec["ms"]
+        l["lyrics"] = lyr
+        l["text"] = " ".join(t for _, t in lyr)
+        print(f"song: {l['ms'] / 1000:.1f}s")
+    spec["durationFrames"] = timeline(spec)["end"]
+    save(slug, spec)
 
 
 def ts(frames):
@@ -261,6 +311,12 @@ def srt(spec, until=None):
         for a, b, l in ls:
             if until is not None and a >= until:
                 continue
+            if l.get("lyrics"):
+                for j, (ms, txt) in enumerate(l["lyrics"]):
+                    end = l["lyrics"][j + 1][0] if j + 1 < len(l["lyrics"]) else l["ms"]
+                    n += 1
+                    out.append(f"{n}\n{ts(a + f(ms))} --> {ts(a + f(end))}\n♪ {txt} ♪\n")
+                continue
             n += 1
             who = spec["cast"].get(l["who"], {}).get("name", "Everyone")
             text = l["text"] if l["who"] == "narrator" else f"{who}: {l['text']}"
@@ -273,7 +329,9 @@ def story_text(spec):
     for sh in spec["shots"]:
         ps = []
         for l in sh["lines"]:
-            if l["who"] == "narrator":
+            if l.get("lyrics"):
+                ps.append("🎵 Song:\n" + "\n".join(t for _, t in l["lyrics"]))
+            elif l["who"] == "narrator":
                 ps.append(l["text"])
             else:
                 who = spec["cast"].get(l["who"], {}).get("name", "Everyone")
@@ -386,4 +444,4 @@ Voices: ElevenLabs text-to-speech. Background music: ElevenLabs Music (instrumen
 
 if __name__ == "__main__":
     cmd, slug = sys.argv[1], sys.argv[2]
-    {"tts": tts, "env": env, "music": music, "sfx": sfx, "package": package}[cmd](slug)
+    {"tts": tts, "env": env, "music": music, "sfx": sfx, "song": song, "package": package}[cmd](slug)

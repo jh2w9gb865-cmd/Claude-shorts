@@ -1,0 +1,941 @@
+{
+  "slug": "little-rain-cloud",
+  "id": "LittleRainCloud",
+  "title": {
+    "landscape": [
+      "The Little Rain Cloud"
+    ],
+    "portrait": [
+      "The Little",
+      "Rain Cloud"
+    ]
+  },
+  "scene": "meadow",
+  "music": "stories/little-rain-cloud/music.mp3",
+  "musicStyle": [
+    "gentle playful children's story music",
+    "ukulele, soft marimba and light strings",
+    "warm, bright and friendly",
+    "children's story background music",
+    "quiet, sits under narration"
+  ],
+  "musicMoods": [
+    "sunny and playful",
+    "a little wistful, gentle rain",
+    "hopeful and warm",
+    "joyful rainbow sparkle, soft ending"
+  ],
+  "cast": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "color": "#6b4bd8"
+    },
+    "bella": {
+      "kind": "bunny",
+      "name": "Bella Bunny",
+      "voice": "FGY2WhTYpPnrIDTdsKH5",
+      "color": "#ff4f9a",
+      "h": 360,
+      "about": "a kind bunny who loves carrots and her friends",
+      "emoji": "🐰"
+    },
+    "freddie": {
+      "kind": "frog",
+      "name": "Freddie Frog",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "color": "#3ec43e",
+      "h": 230,
+      "about": "a bouncy frog who loves puddles",
+      "emoji": "🐸"
+    },
+    "chickpea": {
+      "kind": "chick",
+      "name": "Chickpea",
+      "voice": "pFZP5JQG7iQjIQuC4Bku",
+      "color": "#ffb300",
+      "h": 250,
+      "about": "a little chick who loves flowers",
+      "emoji": "🐥"
+    },
+    "sunny": {
+      "kind": "sun",
+      "name": "Sunny the Sun",
+      "voice": "iP95p4xoKVk53GoZ742B",
+      "color": "#ff8a1f",
+      "h": 280,
+      "about": "the warm, smiling sun of Sunny Meadow",
+      "emoji": "☀️"
+    },
+    "drizzle": {
+      "kind": "cloud",
+      "name": "Drizzle",
+      "voice": "EXAVITQu4vr4xnSDxMaL",
+      "color": "#5c8fd6",
+      "h": 250,
+      "about": "a little rain cloud who thinks nobody likes rain",
+      "emoji": "🌧️"
+    }
+  },
+  "shots": [
+    {
+      "stage": {},
+      "title": true,
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Hello, little friends! Today's story is about feelings, friendship, and a very special surprise. It's called... The Little Rain Cloud!",
+          "file": "stories/little-rain-cloud/narrator-35f1bbe1.mp3",
+          "ms": 9744,
+          "gain": 0.977
+        }
+      ]
+    },
+    {
+      "stage": {
+        "bella": 0.15,
+        "freddie": 0.4,
+        "chickpea": 0.62,
+        "sunny": 0.86
+      },
+      "stageP": {
+        "bella": [
+          0.18,
+          "f"
+        ],
+        "freddie": [
+          0.5,
+          "f"
+        ],
+        "chickpea": [
+          0.82,
+          "f"
+        ],
+        "sunny": [
+          0.75,
+          "b"
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "It was a bright, sunny morning in Sunny Meadow. Sunny the Sun was shining, and the friends were playing tag.",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "hop",
+            "freddie": "hop",
+            "chickpea": "jump"
+          },
+          "file": "stories/little-rain-cloud/narrator-f863ca1d.mp3",
+          "ms": 6348,
+          "gain": 1.023
+        },
+        {
+          "who": "sunny",
+          "text": "Good morning, friends! What a beautiful day to play!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "idle",
+            "freddie": "idle",
+            "chickpea": "idle"
+          },
+          "file": "stories/little-rain-cloud/sunny-75bf654c.mp3",
+          "ms": 3056,
+          "gain": 1.023
+        },
+        {
+          "who": "bella",
+          "text": "Tag! You're it, Freddie!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "jump"
+          },
+          "file": "stories/little-rain-cloud/bella-272bf212.mp3",
+          "ms": 1567,
+          "gain": 0.7
+        },
+        {
+          "who": "freddie",
+          "text": "Ribbit! I'll catch you, Chickpea!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "idle",
+            "freddie": "hop"
+          },
+          "file": "stories/little-rain-cloud/freddie-97003299.mp3",
+          "ms": 1933,
+          "gain": 0.804
+        },
+        {
+          "who": "chickpea",
+          "text": "Peep, peep! You can't catch me!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "freddie": "idle",
+            "chickpea": "hop"
+          },
+          "file": "stories/little-rain-cloud/chickpea-441bcb5c.mp3",
+          "ms": 2038,
+          "gain": 0.794
+        }
+      ]
+    },
+    {
+      "stage": {
+        "bella": 0.15,
+        "freddie": 0.35,
+        "chickpea": 0.55,
+        "drizzle": 0.62,
+        "sunny": 0.88
+      },
+      "stageP": {
+        "bella": [
+          0.18,
+          "f"
+        ],
+        "freddie": [
+          0.5,
+          "f"
+        ],
+        "chickpea": [
+          0.82,
+          "f"
+        ],
+        "drizzle": [
+          0.3,
+          "b"
+        ],
+        "sunny": [
+          0.78,
+          "b"
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "But then, a little grey cloud floated across the sky. Her name was Drizzle.",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "look",
+            "freddie": "look",
+            "chickpea": "look"
+          },
+          "file": "stories/little-rain-cloud/narrator-86f623be.mp3",
+          "ms": 5433,
+          "gain": 1.148
+        },
+        {
+          "who": "narrator",
+          "text": "Pitter, patter, pitter, patter... it started to rain!",
+          "rain": "on",
+          "sfx": "rain",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "idle",
+            "freddie": "idle",
+            "chickpea": "idle"
+          },
+          "file": "stories/little-rain-cloud/narrator-505474e6.mp3",
+          "ms": 4258,
+          "gain": 1.303
+        },
+        {
+          "who": "chickpea",
+          "text": "Oh no, rain! Run, everybody! Run!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "chickpea": "hop",
+            "bella": "shiver",
+            "freddie": "idle"
+          },
+          "file": "stories/little-rain-cloud/chickpea-cd82240c.mp3",
+          "ms": 2586,
+          "gain": 0.569
+        },
+        {
+          "who": "narrator",
+          "text": "The friends covered their heads, and hurried away.",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "shiver",
+            "chickpea": "shiver",
+            "freddie": "shiver"
+          },
+          "file": "stories/little-rain-cloud/narrator-72bd584e.mp3",
+          "ms": 2873,
+          "gain": 1.175
+        },
+        {
+          "who": "drizzle",
+          "text": "Oh... everybody always runs away when I come. Nobody wants to play with a rain cloud.",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "flylook"
+          },
+          "file": "stories/little-rain-cloud/drizzle-cb546471.mp3",
+          "ms": 4963,
+          "gain": 0.468
+        },
+        {
+          "who": "narrator",
+          "text": "And the little cloud began to cry. Poor Drizzle! Can the friends help her feel happy again?",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly"
+          },
+          "shortEnd": true,
+          "file": "stories/little-rain-cloud/narrator-88e0e063.mp3",
+          "ms": 7184,
+          "gain": 1.189
+        }
+      ]
+    },
+    {
+      "stage": {
+        "bella": 0.14,
+        "freddie": 0.32,
+        "chickpea": 0.48,
+        "drizzle": 0.7,
+        "sunny": 0.9
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Drizzle didn't want to make rain anymore. So she tried to stop it. She held her breath, and puffed up her cheeks...",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "flylook",
+            "bella": "shiver",
+            "freddie": "shiver",
+            "chickpea": "shiver"
+          },
+          "file": "stories/little-rain-cloud/narrator-50ee8382.mp3",
+          "ms": 7837,
+          "gain": 1.274
+        },
+        {
+          "who": "drizzle",
+          "text": "Hmmmm! Stop, rain! Please stop!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "flylook"
+          },
+          "file": "stories/little-rain-cloud/drizzle-5924f096.mp3",
+          "ms": 2952,
+          "gain": 0.437
+        },
+        {
+          "who": "narrator",
+          "text": "But it was no use. Pitter, patter, pitter, patter... the rain kept falling.",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly"
+          },
+          "file": "stories/little-rain-cloud/narrator-4c8a33c7.mp3",
+          "ms": 5042,
+          "gain": 1.023
+        },
+        {
+          "who": "drizzle",
+          "text": "It's no use. I'll just float far away, where nobody can see me.",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly"
+          },
+          "file": "stories/little-rain-cloud/drizzle-0900ed8a.mp3",
+          "ms": 3657,
+          "gain": 0.417
+        },
+        {
+          "who": "sunny",
+          "text": "Wait, little cloud! Please don't go!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "idle",
+            "freddie": "idle",
+            "chickpea": "idle"
+          },
+          "file": "stories/little-rain-cloud/sunny-fe9ab6a1.mp3",
+          "ms": 1907,
+          "gain": 1.135
+        }
+      ]
+    },
+    {
+      "stage": {
+        "bella": 0.14,
+        "freddie": 0.32,
+        "chickpea": 0.48,
+        "drizzle": 0.7,
+        "sunny": 0.9
+      },
+      "lines": [
+        {
+          "who": "bella",
+          "text": "Listen! Do you hear that? Someone is crying.",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "look"
+          },
+          "file": "stories/little-rain-cloud/bella-4598f5a9.mp3",
+          "ms": 2691,
+          "gain": 0.989
+        },
+        {
+          "who": "freddie",
+          "text": "It's the little cloud! Hello up there! Why are you sad?",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "idle",
+            "freddie": "wave"
+          },
+          "file": "stories/little-rain-cloud/freddie-088ad7ac.mp3",
+          "ms": 3422,
+          "gain": 0.804
+        },
+        {
+          "who": "drizzle",
+          "text": "Because I make rain, and rain makes everyone run away. I wish I could make friends happy, like Sunny does.",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "freddie": "idle"
+          },
+          "file": "stories/little-rain-cloud/drizzle-d6402891.mp3",
+          "ms": 6818,
+          "gain": 0.452
+        },
+        {
+          "who": "sunny",
+          "text": "Oh, Drizzle. Rain is special too! Friends, can you tell Drizzle why?",
+          "file": "stories/little-rain-cloud/sunny-7cb5a0e3.mp3",
+          "ms": 4676,
+          "gain": 1.38
+        }
+      ]
+    },
+    {
+      "stage": {
+        "bella": 0.14,
+        "freddie": 0.32,
+        "chickpea": 0.48,
+        "drizzle": 0.7,
+        "sunny": 0.9
+      },
+      "lines": [
+        {
+          "who": "freddie",
+          "text": "Me! Me! I love rain! I can jump in the puddles. Watch me!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "freddie": "hop"
+          },
+          "prop": {
+            "kind": "puddle",
+            "x": 0.32
+          },
+          "file": "stories/little-rain-cloud/freddie-e100050e.mp3",
+          "ms": 3187,
+          "gain": 0.881
+        },
+        {
+          "who": "narrator",
+          "text": "Let's count Freddie's splashes! One... two... three!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "freddie": "hop"
+          },
+          "pops": [
+            [
+              "1",
+              "#ff3b3b"
+            ],
+            [
+              "2",
+              "#ff8a1f"
+            ],
+            [
+              "3",
+              "#ffc300"
+            ]
+          ],
+          "file": "stories/little-rain-cloud/narrator-bca4cccf.mp3",
+          "ms": 4362,
+          "gain": 1.035,
+          "popAt": [
+            1953,
+            2502,
+            3045
+          ]
+        },
+        {
+          "who": "chickpea",
+          "text": "And rain gives water to the flowers! Look, Drizzle! They are growing!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "freddie": "idle",
+            "chickpea": "jump"
+          },
+          "prop": {
+            "kind": "flowers",
+            "x": 0.56
+          },
+          "sfx": "sparkle",
+          "file": "stories/little-rain-cloud/chickpea-681e3f72.mp3",
+          "ms": 3840,
+          "gain": 0.596
+        },
+        {
+          "who": "bella",
+          "text": "And the grass gets green, and my carrots grow big and yummy!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "chickpea": "idle",
+            "bella": "hop"
+          },
+          "file": "stories/little-rain-cloud/bella-106c0475.mp3",
+          "ms": 3344,
+          "gain": 0.902
+        },
+        {
+          "who": "sunny",
+          "text": "And rain fills the ponds and rivers, so the fish and the ducks have a home!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "idle"
+          },
+          "file": "stories/little-rain-cloud/sunny-d19c3955.mp3",
+          "ms": 4075,
+          "gain": 0.966
+        },
+        {
+          "who": "freddie",
+          "text": "My pond! I live in a pond! Thank you, rain!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "freddie": "jump"
+          },
+          "file": "stories/little-rain-cloud/freddie-e54843b7.mp3",
+          "ms": 3004,
+          "gain": 1.023
+        },
+        {
+          "who": "drizzle",
+          "text": "Really? My rain helps everyone?",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "freddie": "idle"
+          },
+          "file": "stories/little-rain-cloud/drizzle-47bab30b.mp3",
+          "ms": 2168,
+          "gain": 0.484
+        },
+        {
+          "who": "bella",
+          "text": "Yes! And we have a song for you, Drizzle. Sing with us, little friends!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "wave"
+          },
+          "file": "stories/little-rain-cloud/bella-9842ac9c.mp3",
+          "ms": 4310,
+          "gain": 0.861
+        }
+      ]
+    },
+    {
+      "stage": {
+        "bella": 0.14,
+        "freddie": 0.32,
+        "chickpea": 0.48,
+        "drizzle": 0.7,
+        "sunny": 0.9
+      },
+      "lines": [
+        {
+          "who": "all",
+          "text": "Drip, drop, splishy splash, jump in puddles, one, two, three! Rain gives water to the flowers, helps them grow for you and me! Every cloud can make a rainbow, every raindrop helps things grow! When you're sad, we'll be together, friends are sunshine, don't you know! Every cloud can make a rainbow, every raindrop helps things grow! When you're sad, we'll be together, friends are sunshine, don't you know! Hooray!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "sway",
+            "freddie": "hop",
+            "chickpea": "sway"
+          },
+          "lullaby": true,
+          "song": {
+            "sections": [
+              {
+                "kind": "intro",
+                "ms": 4000
+              },
+              {
+                "kind": "verse",
+                "ms": 15000,
+                "lines": [
+                  "Drip, drop, splishy splash,",
+                  "jump in puddles, one, two, three!",
+                  "Rain gives water to the flowers,",
+                  "helps them grow for you and me!"
+                ]
+              },
+              {
+                "kind": "chorus",
+                "ms": 15000,
+                "lines": [
+                  "Every cloud can make a rainbow,",
+                  "every raindrop helps things grow!",
+                  "When you're sad, we'll be together,",
+                  "friends are sunshine, don't you know!"
+                ]
+              },
+              {
+                "kind": "chorus",
+                "ms": 15000,
+                "lines": [
+                  "Every cloud can make a rainbow,",
+                  "every raindrop helps things grow!",
+                  "When you're sad, we'll be together,",
+                  "friends are sunshine, don't you know!"
+                ]
+              },
+              {
+                "kind": "outro",
+                "ms": 3500,
+                "lines": [
+                  "Hooray!"
+                ]
+              }
+            ]
+          },
+          "file": "stories/little-rain-cloud/song.mp3",
+          "ms": 52584,
+          "gain": 1.0,
+          "lyrics": [
+            [
+              4900,
+              "Drip, drop, splishy splash,"
+            ],
+            [
+              7600,
+              "jump in puddles, one, two, three!"
+            ],
+            [
+              10300,
+              "Rain gives water to the flowers,"
+            ],
+            [
+              13000,
+              "helps them grow for you and me!"
+            ],
+            [
+              22900,
+              "Every cloud can make a rainbow,"
+            ],
+            [
+              25000,
+              "every raindrop helps things grow!"
+            ],
+            [
+              27100,
+              "When you're sad, we'll be together,"
+            ],
+            [
+              29300,
+              "friends are sunshine, don't you know!"
+            ],
+            [
+              37300,
+              "Every cloud can make a rainbow,"
+            ],
+            [
+              39900,
+              "every raindrop helps things grow!"
+            ],
+            [
+              42400,
+              "When you're sad, we'll be together,"
+            ],
+            [
+              45000,
+              "friends are sunshine, don't you know!"
+            ],
+            [
+              50600,
+              "Hooray!"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "stage": {
+        "bella": 0.14,
+        "freddie": 0.32,
+        "chickpea": 0.48,
+        "drizzle": 0.68,
+        "sunny": 0.88
+      },
+      "lines": [
+        {
+          "who": "drizzle",
+          "text": "That song made me so happy! Thank you, friends!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "flylook",
+            "bella": "idle",
+            "freddie": "idle",
+            "chickpea": "idle"
+          },
+          "file": "stories/little-rain-cloud/drizzle-a66c3519.mp3",
+          "ms": 3004,
+          "gain": 0.501
+        },
+        {
+          "who": "narrator",
+          "text": "Drizzle smiled, and Sunny smiled too. The sun shone through the raindrops, and something magic happened...",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly"
+          },
+          "sfx": "magic",
+          "file": "stories/little-rain-cloud/narrator-761d2b55.mp3",
+          "ms": 7105,
+          "gain": 1.202
+        },
+        {
+          "who": "narrator",
+          "text": "A beautiful rainbow! Let's say the colors together! Red... orange... yellow... green... blue... purple!",
+          "lightup": true,
+          "rain": "off",
+          "pops": [
+            [
+              "RED",
+              "#ff3b3b"
+            ],
+            [
+              "ORANGE",
+              "#ff8a1f"
+            ],
+            [
+              "YELLOW",
+              "#ffc300"
+            ],
+            [
+              "GREEN",
+              "#3ec43e"
+            ],
+            [
+              "BLUE",
+              "#2fa8ff"
+            ],
+            [
+              "PURPLE",
+              "#9b5cff"
+            ]
+          ],
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "look",
+            "freddie": "look",
+            "chickpea": "look"
+          },
+          "file": "stories/little-rain-cloud/narrator-23aaf434.mp3",
+          "ms": 9744,
+          "gain": 1.109,
+          "popAt": [
+            3938,
+            4763,
+            5604,
+            6334,
+            7112,
+            8465
+          ]
+        },
+        {
+          "who": "all",
+          "text": "Hooray! A rainbow!",
+          "voices": [
+            "bella",
+            "freddie",
+            "chickpea",
+            "sunny",
+            "drizzle"
+          ],
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "jump",
+            "freddie": "jump",
+            "chickpea": "jump"
+          },
+          "file": "stories/little-rain-cloud/all-1ae97ce0.mp3",
+          "ms": 1776,
+          "gain": 0.49
+        },
+        {
+          "who": "sunny",
+          "text": "You see, Drizzle? Sun and rain together make a rainbow. We need you!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "idle",
+            "freddie": "idle",
+            "chickpea": "idle"
+          },
+          "file": "stories/little-rain-cloud/sunny-ff30d21c.mp3",
+          "ms": 5198,
+          "gain": 1.0
+        },
+        {
+          "who": "drizzle",
+          "text": "Now I know that rain is special too. I'm so happy!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "flylook"
+          },
+          "file": "stories/little-rain-cloud/drizzle-c9ec5f73.mp3",
+          "ms": 3474,
+          "gain": 0.442
+        }
+      ]
+    },
+    {
+      "stage": {
+        "bella": 0.14,
+        "freddie": 0.32,
+        "chickpea": 0.48,
+        "drizzle": 0.68,
+        "sunny": 0.88
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "From that day on, whenever Drizzle came to Sunny Meadow, the friends shouted, Hooray! And they jumped in the puddles together.",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "hop",
+            "freddie": "hop",
+            "chickpea": "hop"
+          },
+          "file": "stories/little-rain-cloud/narrator-7594ff1b.mp3",
+          "ms": 7523,
+          "gain": 0.989
+        },
+        {
+          "who": "narrator",
+          "text": "Now, little friends, can you remember? What did Sunny and Drizzle make together?",
+          "pauseAfter": 1800,
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "idle",
+            "freddie": "idle",
+            "chickpea": "idle"
+          },
+          "file": "stories/little-rain-cloud/narrator-d07c95f8.mp3",
+          "ms": 4728,
+          "gain": 1.035
+        },
+        {
+          "who": "narrator",
+          "text": "Yes! A rainbow! Remember: everybody feels sad sometimes. A kind word and a good friend can make the sun come out again. The end.",
+          "file": "stories/little-rain-cloud/narrator-b6891cdd.mp3",
+          "ms": 10684,
+          "gain": 1.072
+        },
+        {
+          "who": "narrator",
+          "text": "Thank you for listening, little friend. See you next time on Sunny Sprouts!",
+          "acts": {
+            "sunny": "fly",
+            "drizzle": "fly",
+            "bella": "wave",
+            "freddie": "wave",
+            "chickpea": "wave"
+          },
+          "file": "stories/little-rain-cloud/narrator-8a4629d3.mp3",
+          "ms": 3840,
+          "gain": 0.966
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "The Little Rain Cloud",
+    "shortTitle": "The Little Rain Cloud 🌧️🌈 Story for Kids #shorts",
+    "longTitle": "The Little Rain Cloud 🌈 Story & Song for Kids about Feelings | Sunny Sprouts",
+    "hook": "🌧️ Nobody wants to play with Drizzle the rain cloud... until the friends find out how special rain is! 🌈",
+    "hookShort": "🌧️ Nobody wants to play with Drizzle the rain cloud... until the friends find out how special rain is! 🌈",
+    "summary": "A warm story with a sing-along song about feelings, kindness and the colors of the rainbow.",
+    "oneLiner": "A warm 5-minute story with a sing-along song about feelings, kindness and the colors of the rainbow. For ages 2–6.",
+    "learn": [
+      "naming feelings",
+      "being kind to a sad friend",
+      "why rain is important",
+      "the colors of the rainbow"
+    ],
+    "chapters": [
+      "Story time!",
+      "Playing in Sunny Meadow",
+      "Here comes Drizzle",
+      "Stop, rain, stop!",
+      "Why are you sad?",
+      "Rain is special!",
+      "Sing-along song",
+      "The magic rainbow",
+      "Can you remember?"
+    ],
+    "keyChapters": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hashtags": [
+      "#kidsstories",
+      "#rainbow",
+      "#storytime"
+    ],
+    "tags": [
+      "stories for kids",
+      "kids stories",
+      "story time for kids",
+      "rain song for kids",
+      "rainbow song for kids",
+      "feelings story for kids",
+      "animated story for kids",
+      "rain cloud story",
+      "sunny sprouts"
+    ],
+    "playlist": "Bedtime Stories"
+  },
+  "durationFrames": 8756
+}

@@ -8,7 +8,7 @@ import { BouncyTitle } from "../cartoon/Text";
 import { Burst, Shadow } from "../cartoon/Veggie";
 import { ChristmasTree } from "./chars-winter";
 import { CHARACTERS } from "./registry";
-import { SceneBack, SceneKind } from "./scenes";
+import { Rain, SceneBack, SceneKind } from "./scenes";
 
 /* ---------- spec ---------- */
 
@@ -30,9 +30,12 @@ export type StoryLine = {
   pauseAfter?: number;
   pops?: [string, string][];
   popAt?: number[];
-  prop?: { kind: "icicle" | "wrapper" | "snowstar" | "cup" | "plate" | "crumbs"; n?: number; x?: number; on?: string };
+  prop?: { kind: "icicle" | "wrapper" | "snowstar" | "cup" | "plate" | "crumbs" | "puddle" | "flowers"; n?: number; x?: number; on?: string };
   shortEnd?: boolean;
   lullaby?: boolean;
+  rain?: "on" | "off";
+  lyrics?: [number, string][];
+  voices?: string[];
 };
 
 export type StoryShot = { stage: Record<string, number>; stageP?: Record<string, [number, "f" | "b"]>; wind?: boolean; pile?: number; pond?: boolean; title?: boolean; lines: StoryLine[] };
@@ -183,7 +186,9 @@ const Actor: React.FC<{
   wide: boolean;
   lit: number;
   noMarker?: boolean;
-}> = ({ k, spec, shots, lines, pos, env, phase, wide, lit, noMarker }) => {
+  grey?: number;
+  cry?: number;
+}> = ({ k, spec, shots, lines, pos, env, phase, wide, lit, noMarker, grey = 0, cry = 0 }) => {
   const frame = useCurrentFrame();
   const p = pos(k, frame);
   if (!p) return null;
@@ -338,9 +343,21 @@ const Actor: React.FC<{
     <>
       <Shadow x={p.x} y={p.y} enterAt={-100} danceAt={0} phase={0} size={s * 0.9 * (1 - upE * 0.5)} />
       {kind === "tree" && lit > 0 ? <TreeGlow x={x} y={y} s={s} lit={lit} /> : null}
-      <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${sx * s} ${sy * s})`}>
+      <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${sx * s} ${sy * s})`} style={grey > 0 ? { filter: `brightness(${1 - 0.28 * grey}) saturate(${1 - 0.5 * grey})` } : undefined}>
         {kind === "tree" ? <ChristmasTree {...pose} noStar /> : <C {...pose} />}
       </g>
+      {cry > 0
+        ? [-1, 1].flatMap((side) =>
+            [0, 1].map((j) => {
+              const ph = ((frame / 26 + j / 2 + (side > 0 ? 0.25 : 0)) % 1);
+              return (
+                <path key={`${side}${j}`} d="M 0 -14 Q 9 0 0 6 Q -9 0 0 -14 Z" fill="#7fd0ff" stroke={OUTLINE} strokeWidth={3}
+                  opacity={cry * interpolate(ph, [0, 0.1, 0.8, 1], [0, 1, 1, 0])}
+                  transform={`translate(${x + (side * 30 - 45) * s} ${y - entry.height * s * 0.5 + ph * 90 * s}) scale(${s * 1.6})`} />
+              );
+            }),
+          )
+        : null}
       {act === "sleep" && !talking && frame - since > 20 ? <Zzz x={x + 60 * s} y={y - entry.height * s} s={s} from={since + 20} /> : null}
       {talking && !noMarker ? <TalkMarker x={x} y={y - (entry.height + 40) * s} color={c.color} /> : null}
     </>
@@ -646,6 +663,37 @@ const Prop: React.FC<{ kind: string; x: number; y: number; s: number; from: numb
             );
           })}
         </>
+      ) : kind === "puddle" ? (
+        <>
+          <ellipse cx={0} cy={0} rx={120} ry={26} fill="#5cc2ff" stroke={OUTLINE} strokeWidth={5} />
+          <ellipse cx={-30} cy={-6} rx={40} ry={7} fill="#bfe9ff" />
+          {[0, 1].map((i) => {
+            const ph = ((frame / 28 + i / 2) % 1);
+            return <ellipse key={i} cx={10} cy={0} rx={20 + ph * 90} ry={5 + ph * 18} fill="none" stroke="#ffffff" strokeWidth={4} opacity={1 - ph} />;
+          })}
+        </>
+      ) : kind === "flowers" ? (
+        <>
+          {[0, 1, 2, 3, 4, 5].map((i) => {
+            const g = interpolate(frame - from - i * 6, [0, 18], [0, 1], clamp);
+            const cols = ["#ff4f9a", "#ffc300", "#9b5cff", "#ff3b3b", "#2fa8ff", "#ff8a1f"];
+            const fx = i * 150;
+            const hgt = (70 + (i % 2) * 25) * g;
+            const sway = Math.sin(frame * 0.06 + i) * 6;
+            return (
+              <g key={i} transform={`translate(${fx} 0)`}>
+                <path d={`M 0 0 Q ${sway} ${-hgt / 2} ${sway} ${-hgt}`} stroke="#2e9e5a" strokeWidth={8} fill="none" />
+                <ellipse cx={-14} cy={-hgt * 0.45} rx={14} ry={7} fill="#3ec43e" stroke={OUTLINE} strokeWidth={3} transform={`rotate(-30 -14 ${-hgt * 0.45})`} />
+                <g transform={`translate(${sway} ${-hgt}) scale(${g})`}>
+                  {[0, 72, 144, 216, 288].map((a) => (
+                    <circle key={a} cx={Math.cos((a * Math.PI) / 180) * 18} cy={Math.sin((a * Math.PI) / 180) * 18} r={15} fill={cols[i]} stroke={OUTLINE} strokeWidth={4} />
+                  ))}
+                  <circle r={12} fill="#ffe14d" stroke={OUTLINE} strokeWidth={4} />
+                </g>
+              </g>
+            );
+          })}
+        </>
       ) : kind === "cup" ? (
         <>
           {[0, 1, 2].map((i) => {
@@ -676,9 +724,23 @@ const Prop: React.FC<{ kind: string; x: number; y: number; s: number; from: numb
 const Caption: React.FC<{ lines: TLine[]; spec: StorySpec; wide: boolean }> = ({ lines, spec, wide }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const l = lines.find((x) => frame >= x.from - 4 && frame < x.to + 8);
+  let l = lines.find((x) => frame >= x.from - 4 && frame < x.to + 8);
   if (!l) return null;
-  const who = l.who === "all" ? { name: "Everyone", color: "#ff8a1f" } : spec.cast[l.who];
+  let sing = false;
+  if (l.lyrics) {
+    // karaoke: one lyric line at a time
+    const base = l.from;
+    const ly = l.lyrics.map(([ms, t], j) => {
+      const a = base + Math.round((ms / 1000) * 30);
+      const nx = j + 1 < l!.lyrics!.length ? base + Math.round((l!.lyrics![j + 1][0] / 1000) * 30) : l!.to;
+      return { ...l!, from: a, to: Math.min(nx - 2, a + 105), text: t };
+    });
+    const cur = ly.find((x) => frame >= x.from - 4 && frame < x.to + 8);
+    if (!cur) return null;
+    l = cur;
+    sing = true;
+  }
+  const who = sing ? { name: "♪ Sing along! ♪", color: "#ff4f9a" } : l.who === "all" ? { name: "Everyone", color: "#ff8a1f" } : spec.cast[l.who];
   const narrator = l.who === "narrator";
   const pop = spring({ frame: frame - l.from + 4, fps, config: { damping: 14, stiffness: 220 } });
   const out = interpolate(frame, [l.to + 2, l.to + 8], [1, 0], clamp);
@@ -774,11 +836,21 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
 
   // music ducks under voices
   const ranges = lines.map((l) => [l.from, l.to] as const);
+  const songRanges = lines.filter((l) => l.lyrics).map((l) => [l.from, l.to] as const);
+  // rain: from a line marked rain "on" until one marked "off"
+  const rainSpans: [number, number][] = [];
+  for (const l of lines) {
+    if (l.rain === "on") rainSpans.push([l.from + 15, 1e9]);
+    if (l.rain === "off" && rainSpans.length) rainSpans[rainSpans.length - 1][1] = l.from + 40;
+  }
+  const rainAmt = rainSpans.reduce((m, [a, b]) => Math.max(m, interpolate(frame, [a, a + 30, b, b + 40], [0, 1, 1, 0], clamp)), 0);
+  const hasSunActor = Object.values(spec.cast).some((c) => c.kind === "sun");
   const musicVol = (fr: number) => {
     let d = 1e9;
     for (const [a, b] of ranges) d = Math.min(d, fr < a ? a - fr : fr > b ? fr - b : 0);
     const duck = interpolate(d, [0, 12], [0.12, 0.3], clamp);
-    return duck * interpolate(fr, [0, 15], [0, 1], clamp) * interpolate(fr, [durationInFrames - 45, durationInFrames], [1, 0], clamp);
+    const sung = songRanges.reduce((m, [a, b]) => Math.min(m, interpolate(fr, [a - 20, a, b, b + 25], [1, 0, 0, 1], clamp)), 1);
+    return sung * duck * interpolate(fr, [0, 15], [0, 1], clamp) * interpolate(fr, [durationInFrames - 45, durationInFrames], [1, 0], clamp);
   };
 
   const order = keys
@@ -795,8 +867,9 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
   const shortCard = short && frame >= shortLineEnd + 12;
   const cardPop = spring({ frame: frame - shortLineEnd - 12, fps, config: { damping: 10, stiffness: 120 } });
   // props: shown from their line to the end of that shot (a snow star stays on its owner)
-  const propEls = lines
-    .filter((l) => l.prop)
+  const UNDER = ["puddle", "flowers"];
+  const mkProps = (under: boolean) => lines
+    .filter((l) => l.prop && UNDER.includes(l.prop.kind) === under)
     .map((l, i) => {
       const pr = l.prop!;
       const sh = shots[l.shot];
@@ -818,6 +891,8 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
       const fromP = l.from + 15;
       return <Prop key={`pr${i}`} kind={pr.kind} n={pr.n} x={x} y={wide ? (pr.kind === "crumbs" ? 872 : 885) : pr.kind === "crumbs" ? 1680 : 1600} s={wide ? 1.1 : 1} from={fromP} />;
     });
+  const propEls = mkProps(false);
+  const underEls = mkProps(true);
   // gentle camera: slow push-in during each shot, soft light dip between shots
   const zoom = still ? 1 : 1 + 0.045 * interpolate(frame, [shot.from, shot.to], [0, 1], clamp) * (shot.title ? 0.5 : 1);
   const dip = still ? 0 : Math.max(0, ...shots.slice(1).map((s2) => interpolate(frame, [s2.from - 10, s2.from, s2.from + 14], [0, 0.85, 0], clamp)));
@@ -842,7 +917,8 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
       )}
 
       <AbsoluteFill style={{ transform: `scale(${zoom})`, transformOrigin: wide ? "50% 80%" : "50% 82%" }}>
-      <SceneBack kind={spec.scene} />
+      <SceneBack kind={spec.scene} noSun={hasSunActor} rainbowAt={(spec.scene === "meadow" || spec.scene === "farm") && lightLine ? lightAt : undefined} />
+      {rainAmt > 0 ? <AbsoluteFill style={{ background: "linear-gradient(180deg, #5d6b8a 0%, #8f9bb5 60%, rgba(143,155,181,0) 100%)", opacity: rainAmt * 0.55 }} /> : null}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, #1b2266 0%, #3a3590 60%, #6a55b8 100%)", opacity: dusk }} />
       {shot.wind ? <Wind /> : null}
 
@@ -851,8 +927,9 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
         {pileShot && frame >= pileShot.from && frame < pileShot.to ? (
           <SnowPile x={wide ? 80 + (pileShot.pile ?? 0.85) * 1760 : 1010} y={wide ? 885 : 1590} s={wide ? 1 : 0.75} digFrom={digLine?.from ?? 0} digTo={digLine?.to ?? 0} />
         ) : null}
+        {underEls}
         {order.map(({ k, i }) => (
-          <Actor key={k} k={k} spec={spec} shots={shots} lines={lines} pos={pos} env={env} phase={i + 1} wide={wide} lit={lit} noMarker={still} />
+          <Actor key={k} k={k} spec={spec} shots={shots} lines={lines} pos={pos} env={env} phase={i + 1} wide={wide} lit={lit} noMarker={still} grey={spec.cast[k].kind === "cloud" ? rainAmt : 0} cry={spec.cast[k].kind === "cloud" && songRanges.length && frame < songRanges[0][0] ? rainAmt : 0} />
         ))}
         <StarProp lines={lines} at={at} lightAt={lightAt} wide={wide} pos={pos} />
         {propEls}
@@ -870,6 +947,7 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "radial-gradient(circle, rgba(255,255,255,0.0) 20%, rgba(235,245,255,1) 75%)", opacity: dip, pointerEvents: "none" }} />
 
+      {rainAmt > 0 ? <AbsoluteFill style={{ opacity: rainAmt }}><Rain /></AbsoluteFill> : null}
       {lit > 0 ? <Confetti startAt={lightAt} count={wide ? 90 : 70} /> : null}
       {lines
         .filter((l) => l.count && l.countAt)

@@ -276,7 +276,7 @@ const NIGHT_SNOW_HILLS: HillColors = { back: "#b9c6f0", backShine: "#d2dcfa", fr
 const SAND_HILLS: HillColors = { back: "#ffe08a", backShine: "#fff0bd", front: "#f5c95c", frontShine: "#ffe08a" };
 
 /** Full background for a scene. `rainbowAt` reveals a rainbow (meadow/farm) from that frame on. */
-export const SceneBack: React.FC<{ kind: SceneKind; rainbowAt?: number }> = ({ kind, rainbowAt }) => {
+export const SceneBack: React.FC<{ kind: SceneKind; rainbowAt?: number; noSun?: boolean }> = ({ kind, rainbowAt, noSun }) => {
   const { L, wide, width, height } = useBase();
   const theme = React.useContext(SkyContext);
   const rainbow = wide ? { cx: 960, cy: 1010, r: 740 } : { cx: 540, cy: 1330, r: 520 };
@@ -335,7 +335,7 @@ export const SceneBack: React.FC<{ kind: SceneKind; rainbowAt?: number }> = ({ k
 
   return (
     <AbsoluteFill style={{ background: SKIES[theme] }}>
-      <Sun x={sun[0]} y={sun[1]} />
+      {noSun ? null : <Sun x={sun[0]} y={sun[1]} />}
       {rainbowAt !== undefined ? <Rainbow startAt={rainbowAt} {...rainbow} /> : null}
       <Clouds clouds={L.clouds} />
       {kind === "farm" ? <Barn x={wide ? 1650 : 900} y={wide ? 700 : 1240} s={wide ? 0.9 : 0.8} /> : null}
