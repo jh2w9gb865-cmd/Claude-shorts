@@ -30,15 +30,16 @@ export type StoryLine = {
   pauseAfter?: number;
   pops?: [string, string][];
   popAt?: number[];
-  prop?: { kind: "icicle" | "wrapper" | "snowstar" | "cup" | "plate" | "crumbs" | "puddle" | "flowers"; n?: number; x?: number; on?: string };
+  prop?: { kind: "icicle" | "wrapper" | "snowstar" | "cup" | "plate" | "crumbs" | "puddle" | "flowers" | "bottle" | "map" | "shells" | "chest" | "pearl"; n?: number; x?: number; on?: string };
   shortEnd?: boolean;
   lullaby?: boolean;
   rain?: "on" | "off";
   lyrics?: [number, string][];
   voices?: string[];
+  glow?: string;
 };
 
-export type StoryShot = { stage: Record<string, number>; stageP?: Record<string, [number, "f" | "b"]>; wind?: boolean; pile?: number; pond?: boolean; title?: boolean; lines: StoryLine[] };
+export type StoryShot = { stage: Record<string, number>; stageP?: Record<string, [number, "f" | "b"]>; wind?: boolean; pile?: number; pond?: boolean; title?: boolean; dark?: boolean; lines: StoryLine[] };
 
 export type CastMember = { kind?: string; name: string; voice: string; color: string; h?: number; about?: string; emoji?: string };
 
@@ -663,6 +664,67 @@ const Prop: React.FC<{ kind: string; x: number; y: number; s: number; from: numb
             );
           })}
         </>
+      ) : kind === "bottle" ? (
+        <g transform={`translate(0 ${-60 + Math.sin(frame * 0.08) * 10}) rotate(${-20 + Math.sin(frame * 0.05) * 8})`}>
+          <rect x={-34} y={-70} width={68} height={100} rx={24} fill="#bff3e6" fillOpacity={0.85} stroke={OUTLINE} strokeWidth={6} />
+          <rect x={-14} y={-100} width={28} height={34} rx={6} fill="#bff3e6" stroke={OUTLINE} strokeWidth={6} />
+          <rect x={-16} y={-116} width={32} height={18} rx={5} fill="#a0632e" stroke={OUTLINE} strokeWidth={5} />
+          <rect x={-18} y={-40} width={36} height={52} rx={6} fill="#fff1c9" stroke={OUTLINE} strokeWidth={4} />
+          <path d="M -24 -60 L -24 10" stroke="#ffffff" strokeWidth={6} strokeLinecap="round" opacity={0.8} />
+        </g>
+      ) : kind === "map" ? (
+        <g transform={`translate(0 ${-150 + Math.sin(frame * 0.07) * 8})`}>
+          <path d="M -150 -90 L 150 -90 L 150 90 L -150 90 Z" fill="#fff1c9" stroke={OUTLINE} strokeWidth={6} strokeLinejoin="round" />
+          <rect x={-170} y={-104} width={30} height={208} rx={15} fill="#e9c98a" stroke={OUTLINE} strokeWidth={6} />
+          <rect x={140} y={-104} width={30} height={208} rx={15} fill="#e9c98a" stroke={OUTLINE} strokeWidth={6} />
+          <path d="M -110 50 Q -60 -40 0 20 T 90 -40" stroke="#a0632e" strokeWidth={6} fill="none" strokeDasharray="14 12" strokeLinecap="round" />
+          <circle cx={-110} cy={50} r={12} fill="#2fa8ff" stroke={OUTLINE} strokeWidth={4} />
+          <path d="M 72 -60 L 108 -22 M 108 -60 L 72 -22" stroke="#ff3b3b" strokeWidth={13} strokeLinecap="round" />
+          <path d={starPath(118, -78, 16 * glint, 6 * glint, 4)} fill="#ffffff" />
+        </g>
+      ) : kind === "shells" ? (
+        <>
+          {[0, 1, 2].map((i) => {
+            const pp = interpolate(frame - from - i * 8, [0, 10], [0, 1], clamp);
+            return (
+              <g key={i} transform={`translate(${(i - 1) * 85} ${i === 1 ? -14 : 0}) scale(${pp})`}>
+                <path d="M -32 0 Q -36 -44 0 -52 Q 36 -44 32 0 Z" fill="#ff9ec0" stroke={OUTLINE} strokeWidth={5} strokeLinejoin="round" />
+                <path d="M 0 -50 L 0 -2 M -16 -44 L -10 -2 M 16 -44 L 10 -2" stroke="#e0628f" strokeWidth={4} strokeLinecap="round" />
+                <rect x={-12} y={-6} width={24} height={10} rx={4} fill="#ff9ec0" stroke={OUTLINE} strokeWidth={4} />
+              </g>
+            );
+          })}
+        </>
+      ) : kind === "chest" ? (
+        <>
+          {n > 0 ? <circle cx={0} cy={-110} r={150 + Math.sin(frame * 0.1) * 12} fill="#fff3a0" opacity={0.35} /> : null}
+          <rect x={-100} y={-110} width={200} height={110} rx={12} fill="#b5702f" stroke={OUTLINE} strokeWidth={7} />
+          <rect x={-100} y={-80} width={200} height={18} fill="#ffc300" stroke={OUTLINE} strokeWidth={5} />
+          <rect x={-18} y={-92} width={36} height={40} rx={6} fill="#ffc300" stroke={OUTLINE} strokeWidth={5} />
+          {n > 0 ? (
+            <>
+              <path d="M -100 -112 L -86 -205 L 86 -205 L 100 -112 Z" fill="#8a5222" stroke={OUTLINE} strokeWidth={7} strokeLinejoin="round" />
+              <rect x={-100} y={-118} width={200} height={14} fill="#5a3418" />
+              {[-54, -18, 18, 54].map((px, i) => (
+                <g key={i}>
+                  <circle cx={px} cy={-122 - (i % 2) * 10} r={22} fill="#f7f3ff" stroke={OUTLINE} strokeWidth={5} />
+                  <circle cx={px - 7} cy={-130 - (i % 2) * 10} r={7} fill="#ffffff" />
+                </g>
+              ))}
+              <path d={starPath(-70, -190, 18 * glint, 7 * glint, 4)} fill="#ffffff" />
+              <path d={starPath(80, -170, 14 * (1 - glint), 5 * (1 - glint), 4)} fill="#ffffff" />
+            </>
+          ) : (
+            <path d="M -100 -110 Q 0 -190 100 -110 Z" fill="#a0632e" stroke={OUTLINE} strokeWidth={7} strokeLinejoin="round" />
+          )}
+        </>
+      ) : kind === "pearl" ? (
+        <>
+          <circle cx={0} cy={-40} r={60} fill="#fff3a0" opacity={0.3 + 0.2 * glint} />
+          <circle cx={0} cy={-40} r={30} fill="#f7f3ff" stroke={OUTLINE} strokeWidth={5} />
+          <circle cx={-9} cy={-50} r={9} fill="#ffffff" />
+          <path d={starPath(28, -70, 14 * glint, 5 * glint, 4)} fill="#ffffff" />
+        </>
       ) : kind === "puddle" ? (
         <>
           <ellipse cx={0} cy={0} rx={120} ry={26} fill="#5cc2ff" stroke={OUTLINE} strokeWidth={5} />
@@ -845,6 +907,18 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
   }
   const rainAmt = rainSpans.reduce((m, [a, b]) => Math.max(m, interpolate(frame, [a, a + 30, b, b + 40], [0, 1, 1, 0], clamp)), 0);
   const hasSunActor = Object.values(spec.cast).some((c) => c.kind === "sun");
+  // dark shots (a cave): merged spans, lifted by a glowing character and by the light-up moment
+  const darkSpans: [number, number][] = [];
+  for (const sh of shots) {
+    if (!sh.dark) continue;
+    const lastSpan = darkSpans[darkSpans.length - 1];
+    if (lastSpan && Math.abs(lastSpan[1] - sh.from) < 2) lastSpan[1] = sh.to;
+    else darkSpans.push([sh.from, sh.to]);
+  }
+  const darkAmt = darkSpans.reduce((m, [a, b]) => Math.max(m, interpolate(frame, [a - 6, a + 14, b - 10, b + 8], [0, 1, 1, 0], clamp)), 0) * (1 - 0.7 * lit);
+  const glowLine = lines.find((l) => l.glow);
+  const glowR = glowLine ? interpolate(frame, [glowLine.from + 15, glowLine.from + 55], [0, 1], clamp) : 0;
+  const glowP = glowLine ? pos(glowLine.glow!, frame) : null;
   const musicVol = (fr: number) => {
     let d = 1e9;
     for (const [a, b] of ranges) d = Math.min(d, fr < a ? a - fr : fr > b ? fr - b : 0);
@@ -879,13 +953,13 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
         if (a.hidden) return null;
         return <Prop key={`pr${i}`} kind="snowstar" x={a.x} y={a.y} s={wide ? 1.1 : 1.2} from={l.from + 20} />;
       }
-      const next = lines.find((m) => m.shot === l.shot && m.from > l.from && m.prop?.kind === pr.kind);
+      const next = lines.find((m) => m.shot === l.shot && m.from > l.from && (m.prop?.kind === pr.kind || (m.prop?.x !== undefined && m.prop?.x === pr.x)));
       if (frame >= sh.to || (next && frame >= next.from + 15)) return null;
-      if (pr.kind === "cup") {
+      if (pr.kind === "cup" || pr.kind === "pearl") {
         if (frame < l.from + 15) return null;
         const p = pos(pr.on ?? "polo", frame);
         if (!p) return null;
-        return <Prop key={`pr${i}`} kind="cup" x={p.x + 95 * p.size} y={p.y - 120 * p.size} s={p.size * 1.1} from={l.from + 15} />;
+        return <Prop key={`pr${i}`} kind={pr.kind} x={p.x + 95 * p.size} y={p.y - 120 * p.size} s={p.size * (pr.kind === "pearl" ? 1.5 : 1.1)} from={l.from + 15} />;
       }
       const x = wide ? 80 + (pr.x ?? 0.85) * 1760 : (pr.x ?? 0.85) * 1080;
       const fromP = l.from + 15;
@@ -944,6 +1018,17 @@ export const StoryVideo: React.FC<{ spec: StorySpec; env: Envelopes; titleAlways
           return frame - enter < 30 && frame >= enter ? <Burst key={`b${k}`} x={p.x} y={p.y - 150 * p.size} local={frame - enter - 20} /> : null;
         })}
       </svg>
+      {darkAmt > 0 ? (
+        <AbsoluteFill
+          style={{
+            background:
+              glowP && glowR > 0
+                ? `radial-gradient(circle at ${glowP.x}px ${glowP.y - 150 * glowP.size}px, rgba(255,240,180,0.18) 0px, rgba(8,18,48,0) ${170 * glowR}px, rgba(8,18,48,${0.5 * glowR}) ${520 * glowR + 60}px, rgba(8,18,48,0.88) ${900 * glowR + 160}px)`
+                : "rgba(8,18,48,0.88)",
+            opacity: darkAmt,
+          }}
+        />
+      ) : null}
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "radial-gradient(circle, rgba(255,255,255,0.0) 20%, rgba(235,245,255,1) 75%)", opacity: dip, pointerEvents: "none" }} />
 

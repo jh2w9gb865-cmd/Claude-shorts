@@ -1,0 +1,905 @@
+{
+  "slug": "sea-treasure",
+  "id": "SeaTreasure",
+  "title": {
+    "landscape": [
+      "The Secret Sea Treasure"
+    ],
+    "portrait": [
+      "The Secret",
+      "Sea Treasure"
+    ]
+  },
+  "scene": "ocean",
+  "music": "stories/sea-treasure/music.mp3",
+  "musicStyle": [
+    "playful underwater adventure music for kids",
+    "marimba, pizzicato strings and soft steel drum",
+    "curious, bubbly and warm",
+    "children's story background music",
+    "quiet, sits under narration"
+  ],
+  "musicMoods": [
+    "bubbly and curious",
+    "adventurous treasure hunt",
+    "mysterious but gentle, then magical",
+    "joyful and warm, soft ending"
+  ],
+  "cast": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "color": "#6b4bd8"
+    },
+    "finn": {
+      "kind": "fish",
+      "name": "Finn the Fish",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "color": "#ff8a1f",
+      "h": 250,
+      "about": "a brave little fish who loves adventures",
+      "emoji": "🐠"
+    },
+    "ollie": {
+      "kind": "octopus",
+      "name": "Ollie Octopus",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "color": "#ff4f9a",
+      "h": 280,
+      "about": "a clever octopus whose spots can glow in the dark",
+      "emoji": "🐙"
+    },
+    "tilly": {
+      "kind": "turtle",
+      "name": "Tilly Turtle",
+      "voice": "FGY2WhTYpPnrIDTdsKH5",
+      "color": "#3ec43e",
+      "h": 300,
+      "about": "a kind sea turtle who always uses kind words",
+      "emoji": "🐢"
+    },
+    "crab": {
+      "kind": "crab",
+      "name": "Mister Crab",
+      "voice": "pqHfZKP75CvOlQylNhV4",
+      "color": "#e02828",
+      "h": 250,
+      "about": "a grumpy crab who guards the secret cave",
+      "emoji": "🦀"
+    }
+  },
+  "shots": [
+    {
+      "stage": {},
+      "title": true,
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Hello, little friends! Get ready for an adventure, deep under the sea! Today's story is called... The Secret Sea Treasure!",
+          "file": "stories/sea-treasure/narrator-485bdace.mp3",
+          "ms": 8176,
+          "gain": 1.072
+        }
+      ]
+    },
+    {
+      "stage": {
+        "finn": 0.3,
+        "ollie": 0.62
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Deep down under the sea, Finn the Fish was swimming with his best friend, Ollie the Octopus.",
+          "acts": {
+            "finn": "hop",
+            "ollie": "hop"
+          },
+          "file": "stories/sea-treasure/narrator-6570661a.mp3",
+          "ms": 5878,
+          "gain": 1.035
+        },
+        {
+          "who": "narrator",
+          "text": "Suddenly, something shiny floated down. Clink! It was a little glass bottle!",
+          "acts": {
+            "finn": "look",
+            "ollie": "look"
+          },
+          "prop": {
+            "kind": "bottle",
+            "x": 0.47
+          },
+          "sfx": "sparkle",
+          "file": "stories/sea-treasure/narrator-a0ee9c12.mp3",
+          "ms": 5042,
+          "gain": 1.161
+        },
+        {
+          "who": "finn",
+          "text": "Look, Ollie! There's a paper inside the bottle!",
+          "acts": {
+            "finn": "jump",
+            "ollie": "idle"
+          },
+          "file": "stories/sea-treasure/finn-cc869e7f.mp3",
+          "ms": 2586,
+          "gain": 0.724
+        },
+        {
+          "who": "ollie",
+          "text": "It's a map! A real treasure map!",
+          "acts": {
+            "finn": "idle",
+            "ollie": "jump"
+          },
+          "prop": {
+            "kind": "map",
+            "x": 0.47
+          },
+          "sfx": "magic",
+          "file": "stories/sea-treasure/ollie-37c76d1a.mp3",
+          "ms": 1985,
+          "gain": 0.822
+        },
+        {
+          "who": "narrator",
+          "text": "On the map, there was a big red X, and three secret clues. The first clue said: Find three pink shells.",
+          "acts": {
+            "ollie": "idle"
+          },
+          "file": "stories/sea-treasure/narrator-8d7597bb.mp3",
+          "ms": 7758,
+          "gain": 1.122
+        },
+        {
+          "who": "finn",
+          "text": "A treasure hunt! I wonder what the treasure is!",
+          "acts": {
+            "finn": "hop"
+          },
+          "file": "stories/sea-treasure/finn-10cb6f39.mp3",
+          "ms": 2769,
+          "gain": 1.035
+        },
+        {
+          "who": "narrator",
+          "text": "What do you think is hiding at the big red X? Let's find out!",
+          "acts": {
+            "finn": "wave",
+            "ollie": "wave"
+          },
+          "shortEnd": true,
+          "file": "stories/sea-treasure/narrator-c0b4a666.mp3",
+          "ms": 4310,
+          "gain": 1.135
+        }
+      ],
+      "stageP": {
+        "finn": [
+          0.17,
+          "f"
+        ],
+        "ollie": [
+          0.83,
+          "f"
+        ]
+      }
+    },
+    {
+      "stage": {
+        "finn": 0.2,
+        "ollie": 0.45,
+        "tilly": 0.7
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Finn and Ollie swam past the swaying seaweed, and they met Tilly the Turtle.",
+          "acts": {
+            "tilly": "wave"
+          },
+          "file": "stories/sea-treasure/narrator-8442d038.mp3",
+          "ms": 4911,
+          "gain": 1.109
+        },
+        {
+          "who": "tilly",
+          "text": "Hi, friends! Where are you swimming so fast?",
+          "acts": {
+            "tilly": "idle"
+          },
+          "file": "stories/sea-treasure/tilly-60097bff.mp3",
+          "ms": 2456,
+          "gain": 0.923
+        },
+        {
+          "who": "ollie",
+          "text": "We're on a treasure hunt! We need to find three pink shells. Can you help us?",
+          "acts": {
+            "ollie": "hop"
+          },
+          "file": "stories/sea-treasure/ollie-a64b77d3.mp3",
+          "ms": 4441,
+          "gain": 0.944
+        },
+        {
+          "who": "tilly",
+          "text": "Oh, I love shells! Look, over there, in the sand!",
+          "acts": {
+            "ollie": "idle",
+            "tilly": "look"
+          },
+          "prop": {
+            "kind": "shells",
+            "x": 0.84
+          },
+          "file": "stories/sea-treasure/tilly-d30a9cb9.mp3",
+          "ms": 3109,
+          "gain": 0.832
+        },
+        {
+          "who": "narrator",
+          "text": "Can you count the pink shells with them? One... two... three!",
+          "acts": {
+            "tilly": "idle",
+            "finn": "look",
+            "ollie": "look"
+          },
+          "pops": [
+            [
+              "1",
+              "#ff3b3b"
+            ],
+            [
+              "2",
+              "#ff8a1f"
+            ],
+            [
+              "3",
+              "#ffc300"
+            ]
+          ],
+          "file": "stories/sea-treasure/narrator-41eeeac0.mp3",
+          "ms": 5198,
+          "gain": 1.202,
+          "popAt": [
+            2273,
+            3267,
+            4116
+          ]
+        },
+        {
+          "who": "finn",
+          "text": "Three pink shells! Clue number one is done!",
+          "acts": {
+            "finn": "jump",
+            "ollie": "idle"
+          },
+          "file": "stories/sea-treasure/finn-ecfa1f30.mp3",
+          "ms": 2586,
+          "gain": 0.989
+        },
+        {
+          "who": "ollie",
+          "text": "Clue number two says: Ask the guard of the cave to let you in.",
+          "acts": {
+            "finn": "idle"
+          },
+          "file": "stories/sea-treasure/ollie-43b7d507.mp3",
+          "ms": 3892,
+          "gain": 1.122
+        }
+      ]
+    },
+    {
+      "stage": {
+        "finn": 0.12,
+        "ollie": 0.3,
+        "tilly": 0.48,
+        "crab": 0.82
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "At the end of the coral reef was a dark cave. And in front of it sat a very big, very grumpy crab.",
+          "acts": {
+            "crab": "shiver"
+          },
+          "file": "stories/sea-treasure/narrator-ebf2c68a.mp3",
+          "ms": 7105,
+          "gain": 1.135
+        },
+        {
+          "who": "crab",
+          "text": "Snap, snap! Who goes there? Nobody goes into my cave!",
+          "acts": {
+            "crab": "jump"
+          },
+          "file": "stories/sea-treasure/crab-4b894db7.mp3",
+          "ms": 4206,
+          "gain": 0.871
+        },
+        {
+          "who": "finn",
+          "text": "Hey, crab! Move out of the way! We want the treasure!",
+          "acts": {
+            "crab": "idle",
+            "finn": "hop"
+          },
+          "file": "stories/sea-treasure/finn-ab20e379.mp3",
+          "ms": 2952,
+          "gain": 0.75
+        },
+        {
+          "who": "crab",
+          "text": "Snap! Not with words like that! Go away!",
+          "acts": {
+            "finn": "sad",
+            "crab": "jump"
+          },
+          "file": "stories/sea-treasure/crab-4a850d03.mp3",
+          "ms": 3239,
+          "gain": 0.813
+        },
+        {
+          "who": "tilly",
+          "text": "Wait, Finn. Let's try kind words. Kind words are like magic.",
+          "acts": {
+            "crab": "idle"
+          },
+          "file": "stories/sea-treasure/tilly-28d05b6d.mp3",
+          "ms": 3762,
+          "gain": 1.023
+        },
+        {
+          "who": "tilly",
+          "text": "Hello, Mister Crab. My name is Tilly. Could we please come into your cave? We will be very careful.",
+          "acts": {
+            "tilly": "wave",
+            "finn": "idle"
+          },
+          "file": "stories/sea-treasure/tilly-243350ca.mp3",
+          "ms": 5616,
+          "gain": 0.923
+        },
+        {
+          "who": "crab",
+          "text": "Well... since you asked so nicely, and you said please... yes, you may go in!",
+          "acts": {
+            "tilly": "idle",
+            "crab": "wave"
+          },
+          "file": "stories/sea-treasure/crab-71890bf5.mp3",
+          "ms": 8438,
+          "gain": 1.122
+        },
+        {
+          "who": "finn",
+          "text": "Thank you, Mister Crab. And I'm sorry I was rude.",
+          "acts": {
+            "crab": "idle"
+          },
+          "file": "stories/sea-treasure/finn-e189c0aa.mp3",
+          "ms": 3422,
+          "gain": 1.202
+        },
+        {
+          "who": "narrator",
+          "text": "Mister Crab moved aside, and the friends swam into the cave.",
+          "acts": {
+            "finn": "hop",
+            "ollie": "hop",
+            "tilly": "hop"
+          },
+          "file": "stories/sea-treasure/narrator-a660992f.mp3",
+          "ms": 4075,
+          "gain": 1.059
+        }
+      ]
+    },
+    {
+      "stage": {
+        "finn": 0.2,
+        "ollie": 0.45,
+        "tilly": 0.7
+      },
+      "dark": true,
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Inside the cave, it was very, very dark.",
+          "acts": {
+            "finn": "shiver",
+            "tilly": "shiver"
+          },
+          "file": "stories/sea-treasure/narrator-0879305a.mp3",
+          "ms": 2926,
+          "gain": 1.109
+        },
+        {
+          "who": "finn",
+          "text": "I can't see anything! I'm a little bit scared.",
+          "acts": {
+            "finn": "shiver"
+          },
+          "file": "stories/sea-treasure/finn-45d6f4c4.mp3",
+          "ms": 2456,
+          "gain": 0.902
+        },
+        {
+          "who": "ollie",
+          "text": "Don't worry, Finn! Look what I can do! Glow, glow, glow!",
+          "glow": "ollie",
+          "sfx": "magic",
+          "acts": {
+            "ollie": "jump",
+            "finn": "idle",
+            "tilly": "idle"
+          },
+          "file": "stories/sea-treasure/ollie-edbbe542.mp3",
+          "ms": 3997,
+          "gain": 0.881
+        },
+        {
+          "who": "narrator",
+          "text": "Ollie's spots began to glow, and the cave filled with soft, twinkly light.",
+          "acts": {
+            "ollie": "idle",
+            "finn": "look",
+            "tilly": "look"
+          },
+          "file": "stories/sea-treasure/narrator-6d4cc4cc.mp3",
+          "ms": 4676,
+          "gain": 1.059
+        },
+        {
+          "who": "tilly",
+          "text": "Wow, Ollie! You're like a little lantern!",
+          "acts": {
+            "tilly": "jump",
+            "finn": "idle"
+          },
+          "file": "stories/sea-treasure/tilly-f38556ca.mp3",
+          "ms": 2456,
+          "gain": 0.676
+        },
+        {
+          "who": "ollie",
+          "text": "The last clue says: Sing a happy song together, and the treasure will appear!",
+          "acts": {
+            "tilly": "idle"
+          },
+          "file": "stories/sea-treasure/ollie-481c35d1.mp3",
+          "ms": 4206,
+          "gain": 0.912
+        },
+        {
+          "who": "finn",
+          "text": "A song? Let's all sing! Sing with us, little friends!",
+          "acts": {
+            "finn": "wave"
+          },
+          "file": "stories/sea-treasure/finn-81f967ee.mp3",
+          "ms": 3579,
+          "gain": 0.871
+        }
+      ]
+    },
+    {
+      "stage": {
+        "finn": 0.2,
+        "ollie": 0.45,
+        "tilly": 0.7
+      },
+      "dark": true,
+      "lines": [
+        {
+          "who": "all",
+          "text": "Swimming, swimming, deep and blue, bubbles pop for me and you! Over sand and through the sea, we're a team, just wait and see! Friends are the treasure, shining bright, friends make the darkest cave feel light! Splish, splash, swim along with me, friends are the treasure of the sea! Friends are the treasure, shining bright, friends make the darkest cave feel light! Splish, splash, swim along with me, friends are the treasure of the sea! Hooray!",
+          "acts": {
+            "finn": "sway",
+            "ollie": "hop",
+            "tilly": "sway"
+          },
+          "lullaby": true,
+          "song": {
+            "styles": [
+              "happy calypso kids song",
+              "steel drums, ukulele and marimba",
+              "ocean adventure feeling"
+            ],
+            "sections": [
+              {
+                "kind": "intro",
+                "ms": 4000
+              },
+              {
+                "kind": "verse",
+                "ms": 15000,
+                "lines": [
+                  "Swimming, swimming, deep and blue,",
+                  "bubbles pop for me and you!",
+                  "Over sand and through the sea,",
+                  "we're a team, just wait and see!"
+                ]
+              },
+              {
+                "kind": "chorus",
+                "ms": 15000,
+                "lines": [
+                  "Friends are the treasure, shining bright,",
+                  "friends make the darkest cave feel light!",
+                  "Splish, splash, swim along with me,",
+                  "friends are the treasure of the sea!"
+                ]
+              },
+              {
+                "kind": "chorus",
+                "ms": 15000,
+                "lines": [
+                  "Friends are the treasure, shining bright,",
+                  "friends make the darkest cave feel light!",
+                  "Splish, splash, swim along with me,",
+                  "friends are the treasure of the sea!"
+                ]
+              },
+              {
+                "kind": "outro",
+                "ms": 3500,
+                "lines": [
+                  "Hooray!"
+                ]
+              }
+            ]
+          },
+          "file": "stories/sea-treasure/song.mp3",
+          "ms": 52584,
+          "gain": 1.0,
+          "lyrics": [
+            [
+              8400,
+              "Swimming, swimming, deep and blue,"
+            ],
+            [
+              11100,
+              "bubbles pop for me and you!"
+            ],
+            [
+              13800,
+              "Over sand and through the sea,"
+            ],
+            [
+              16500,
+              "we're a team, just wait and see!"
+            ],
+            [
+              21000,
+              "Friends are the treasure, shining bright,"
+            ],
+            [
+              24100,
+              "friends make the darkest cave feel light!"
+            ],
+            [
+              27200,
+              "Splish, splash, swim along with me,"
+            ],
+            [
+              30300,
+              "friends are the treasure of the sea!"
+            ],
+            [
+              35100,
+              "Friends are the treasure, shining bright,"
+            ],
+            [
+              38200,
+              "friends make the darkest cave feel light!"
+            ],
+            [
+              41300,
+              "Splish, splash, swim along with me,"
+            ],
+            [
+              44400,
+              "friends are the treasure of the sea!"
+            ],
+            [
+              49300,
+              "Hooray!"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "stage": {
+        "finn": 0.2,
+        "ollie": 0.45,
+        "tilly": 0.7
+      },
+      "dark": true,
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "As they sang, the sand began to shake... and up came a treasure chest!",
+          "acts": {
+            "finn": "look",
+            "ollie": "look",
+            "tilly": "look"
+          },
+          "prop": {
+            "kind": "chest",
+            "x": 0.86,
+            "n": 0
+          },
+          "sfx": "dig",
+          "file": "stories/sea-treasure/narrator-c82cf1dd.mp3",
+          "ms": 4258,
+          "gain": 1.122
+        },
+        {
+          "who": "finn",
+          "text": "The treasure! Let's open it!",
+          "acts": {
+            "finn": "jump",
+            "ollie": "idle",
+            "tilly": "idle"
+          },
+          "file": "stories/sea-treasure/finn-02e5901a.mp3",
+          "ms": 1489,
+          "gain": 0.733
+        },
+        {
+          "who": "narrator",
+          "text": "Creak! The chest opened. Inside were shiny pearls, one for each friend. Let's count them! One... two... three... four!",
+          "prop": {
+            "kind": "chest",
+            "x": 0.86,
+            "n": 4
+          },
+          "lightup": true,
+          "pops": [
+            [
+              "1",
+              "#ff3b3b"
+            ],
+            [
+              "2",
+              "#ff8a1f"
+            ],
+            [
+              "3",
+              "#ffc300"
+            ],
+            [
+              "4",
+              "#3ec43e"
+            ]
+          ],
+          "acts": {
+            "finn": "idle"
+          },
+          "file": "stories/sea-treasure/narrator-4067f259.mp3",
+          "ms": 11964,
+          "gain": 1.288,
+          "popAt": [
+            7308,
+            8410,
+            9536,
+            10681
+          ]
+        },
+        {
+          "who": "ollie",
+          "text": "Four pearls? But there are only three of us. And look, there's a note!",
+          "acts": {
+            "ollie": "look"
+          },
+          "file": "stories/sea-treasure/ollie-642698ee.mp3",
+          "ms": 4859,
+          "gain": 0.923
+        },
+        {
+          "who": "narrator",
+          "text": "The note said: The best treasure is friends who help each other. Share the pearls, and share your kindness!",
+          "acts": {
+            "ollie": "idle"
+          },
+          "file": "stories/sea-treasure/narrator-9e83b060.mp3",
+          "ms": 6504,
+          "gain": 1.148
+        },
+        {
+          "who": "tilly",
+          "text": "I know! One for Finn, one for Ollie, one for me... and one for Mister Crab!",
+          "acts": {
+            "tilly": "hop"
+          },
+          "file": "stories/sea-treasure/tilly-d9634a5d.mp3",
+          "ms": 4963,
+          "gain": 0.933
+        },
+        {
+          "who": "finn",
+          "text": "Yes! Let's give it to him right now!",
+          "acts": {
+            "tilly": "idle",
+            "finn": "jump"
+          },
+          "file": "stories/sea-treasure/finn-fd6851af.mp3",
+          "ms": 1907,
+          "gain": 0.861
+        }
+      ]
+    },
+    {
+      "stage": {
+        "finn": 0.12,
+        "ollie": 0.3,
+        "tilly": 0.48,
+        "crab": 0.82
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The friends swam back to the cave door, and gave the last shiny pearl to Mister Crab.",
+          "acts": {
+            "finn": "hop",
+            "ollie": "hop",
+            "tilly": "hop"
+          },
+          "prop": {
+            "kind": "pearl",
+            "on": "crab"
+          },
+          "sfx": "sparkle",
+          "file": "stories/sea-treasure/narrator-286ea87d.mp3",
+          "ms": 5512,
+          "gain": 1.096
+        },
+        {
+          "who": "crab",
+          "text": "For me? Nobody ever gave me a present before. Thank you, friends!",
+          "acts": {
+            "finn": "idle",
+            "ollie": "idle",
+            "tilly": "idle",
+            "crab": "jump"
+          },
+          "file": "stories/sea-treasure/crab-1a593057.mp3",
+          "ms": 4833,
+          "gain": 1.035
+        },
+        {
+          "who": "crab",
+          "text": "Snap, snap, hooray! Can I be your friend, too?",
+          "acts": {
+            "crab": "hop"
+          },
+          "file": "stories/sea-treasure/crab-f90a722a.mp3",
+          "ms": 3605,
+          "gain": 1.035
+        },
+        {
+          "who": "all",
+          "text": "Yes! Welcome, friend!",
+          "voices": [
+            "finn",
+            "ollie",
+            "tilly"
+          ],
+          "acts": {
+            "finn": "jump",
+            "ollie": "jump",
+            "tilly": "jump",
+            "crab": "wave"
+          },
+          "file": "stories/sea-treasure/all-c917cc5c.mp3",
+          "ms": 1620,
+          "gain": 0.944
+        }
+      ]
+    },
+    {
+      "stage": {
+        "finn": 0.12,
+        "ollie": 0.3,
+        "tilly": 0.48,
+        "crab": 0.82
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Now, little friends, can you remember? What helped the friends get past Mister Crab?",
+          "pauseAfter": 1800,
+          "acts": {
+            "finn": "idle",
+            "ollie": "idle",
+            "tilly": "idle",
+            "crab": "idle"
+          },
+          "file": "stories/sea-treasure/narrator-13763337.mp3",
+          "ms": 5198,
+          "gain": 1.059
+        },
+        {
+          "who": "narrator",
+          "text": "Yes! Kind words, and saying please! Remember: kind words are like magic, and friends are the best treasure of all. The end.",
+          "file": "stories/sea-treasure/narrator-bbff6773.mp3",
+          "ms": 9326,
+          "gain": 1.059
+        },
+        {
+          "who": "narrator",
+          "text": "Thank you for listening, little friend. See you next time on Sunny Sprouts!",
+          "acts": {
+            "finn": "wave",
+            "ollie": "wave",
+            "tilly": "wave",
+            "crab": "wave"
+          },
+          "file": "stories/sea-treasure/narrator-8a4629d3.mp3",
+          "ms": 4127,
+          "gain": 1.0
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "The Secret Sea Treasure",
+    "shortTitle": "The Secret Sea Treasure 🐠 Treasure Map Story #shorts",
+    "longTitle": "The Secret Sea Treasure 🐙 Story & Song for Kids about Kind Words | Sunny Sprouts",
+    "hook": "🗺️ Finn and Ollie find a treasure map in a bottle! Can they solve all three clues?",
+    "hookShort": "🗺️ Finn and Ollie find a treasure map in a bottle! Can they solve all three clues?",
+    "summary": "An underwater treasure hunt with a sing-along song about kind words and sharing.",
+    "oneLiner": "A 5-minute underwater treasure hunt with a sing-along song about kind words, saying please and sharing. For ages 2–6.",
+    "learn": [
+      "saying please and using kind words",
+      "sharing with others",
+      "counting to four",
+      "being brave in the dark"
+    ],
+    "chapters": [
+      "Story time!",
+      "A map in a bottle",
+      "Three pink shells",
+      "The grumpy crab",
+      "The dark cave",
+      "Sing-along song",
+      "The treasure chest",
+      "A new friend",
+      "Can you remember?"
+    ],
+    "keyChapters": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hashtags": [
+      "#kidsstories",
+      "#underthesea",
+      "#storytime"
+    ],
+    "tags": [
+      "stories for kids",
+      "kids stories",
+      "story time for kids",
+      "under the sea story",
+      "treasure hunt for kids",
+      "ocean song for kids",
+      "kindness story for kids",
+      "animated story for kids",
+      "sunny sprouts"
+    ],
+    "playlist": "Bedtime Stories"
+  },
+  "durationFrames": 9699
+}
