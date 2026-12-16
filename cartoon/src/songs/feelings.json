@@ -1,0 +1,268 @@
+{
+  "slug": "feelings",
+  "id": "Feelings",
+  "audio": "audio/feelings.mp3",
+  "durationFrames": 4681,
+  "scene": "meadow",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "warm gentle pop, heartfelt and reassuring"
+  ],
+  "title": {
+    "portrait": [
+      "How Do You",
+      "Feel?"
+    ],
+    "landscape": [
+      "How Do You Feel?"
+    ]
+  },
+  "outroText": "HUG!",
+  "cast": [
+    {
+      "kind": "happy",
+      "name": "Happy Hattie",
+      "emoji": "😀",
+      "about": "feels happy and bright"
+    },
+    {
+      "kind": "sad",
+      "name": "Sad Sammy",
+      "emoji": "😢",
+      "about": "feels sad sometimes"
+    },
+    {
+      "kind": "angry",
+      "name": "Grumpy Gus",
+      "emoji": "😠",
+      "about": "feels mad when things go wrong"
+    },
+    {
+      "kind": "scared",
+      "name": "Scaredy Sue",
+      "emoji": "😨",
+      "about": "feels scared of the dark"
+    },
+    {
+      "kind": "silly",
+      "name": "Silly Billy",
+      "emoji": "😜",
+      "about": "feels silly and giggly"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "When I'm happy, I smile so wide,",
+        "I feel sunshine deep inside!",
+        "Clap, clap, clap and jump with glee,",
+        "happy, happy, that is me!"
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        {
+          "word": "HAPPY",
+          "color": "#ffc300"
+        },
+        null,
+        null,
+        null
+      ],
+      "delayMs": 1000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "How do you feel? How do you feel?",
+        "Every feeling is okay!",
+        "Happy, sad, or mad, or scared,",
+        "feelings are okay to share!"
+      ],
+      "delayMs": 1000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "When I'm sad, I cry boo-hoo,",
+        "a big hug helps me, how about you?",
+        "When I'm mad, I stomp my feet,",
+        "then I breathe in nice and deep!"
+      ],
+      "focus": [
+        1,
+        2
+      ],
+      "words": [
+        {
+          "word": "SAD",
+          "color": "#2fa8ff"
+        },
+        null,
+        {
+          "word": "MAD",
+          "color": "#ff3b3b"
+        },
+        null
+      ],
+      "delayMs": 1000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "How do you feel? How do you feel?",
+        "Every feeling is okay!",
+        "Happy, sad, or mad, or scared,",
+        "feelings are okay to share!"
+      ],
+      "delayMs": 1000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "When I'm scared, I hold on tight",
+        "to someone who makes it all right!",
+        "When I'm silly, I wiggle and giggle,",
+        "make a funny face and wiggle!"
+      ],
+      "focus": [
+        3,
+        4
+      ],
+      "words": [
+        {
+          "word": "SCARED",
+          "color": "#8e5bff"
+        },
+        null,
+        {
+          "word": "SILLY",
+          "color": "#3ec43e"
+        },
+        null
+      ],
+      "delayMs": 1000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "How do you feel? How do you feel?",
+        "Every feeling is okay!",
+        "Happy, sad, or mad, or scared,",
+        "feelings are okay to share!"
+      ],
+      "delayMs": 1000
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Smell the flower, breathe in slow...",
+        "blow the candle, let it go...",
+        "Smell the flower, breathe in deep...",
+        "blow the candle... now I'm calm."
+      ],
+      "words": [
+        {
+          "word": "BREATHE IN",
+          "color": "#ff4f9a"
+        },
+        {
+          "word": "BREATHE OUT",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "BREATHE IN",
+          "color": "#ff4f9a"
+        },
+        {
+          "word": "CALM",
+          "color": "#3ec43e"
+        }
+      ],
+      "delayMs": 1000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "How do you feel? How do you feel?",
+        "Every feeling is okay!",
+        "Happy, sad, or mad, or scared,",
+        "feelings are okay to share!"
+      ],
+      "delayMs": 1000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "How do you feel? How do you feel?",
+        "Every feeling is okay!",
+        "Happy, sad, or mad, or scared,",
+        "feelings are okay to share!"
+      ],
+      "delayMs": 1000
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Every feeling is okay!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "How Do You Feel?",
+    "shortTitle": "How Do You Feel? 😀😢 Feelings Song for Kids",
+    "longTitle": "How Do You Feel? 😀😢😠 Feelings & Emotions Song for Kids | Calm Breathing | Sunny Sprouts",
+    "hook": "😀😢😠😨😜 Happy, sad, mad, scared or silly? Every feeling is okay!",
+    "about": "Happy Hattie, Sad Sammy, Grumpy Gus, Scaredy Sue and Silly Billy sing about big feelings and what helps: a hug, holding a hand, and a calm deep breath. A gentle social-emotional song for toddlers and preschoolers.",
+    "learn": [
+      "naming feelings: happy, sad, mad, scared, silly",
+      "every feeling is okay",
+      "calm breathing: smell the flower, blow the candle",
+      "asking for a hug or help"
+    ],
+    "tags": [
+      "feelings song",
+      "emotions song for kids",
+      "feelings for kids",
+      "how do you feel song",
+      "social emotional learning",
+      "calm down song",
+      "breathing for kids",
+      "happy sad song",
+      "emotions for toddlers",
+      "kindness song",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#feelings",
+      "#emotions",
+      "#kidssongs",
+      "#sel"
+    ],
+    "playlist": "Good Manners & Feelings"
+  }
+}

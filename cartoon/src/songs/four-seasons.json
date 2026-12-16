@@ -1,0 +1,243 @@
+{
+  "slug": "four-seasons",
+  "id": "FourSeasons",
+  "audio": "audio/four-seasons.mp3",
+  "durationFrames": 4681,
+  "scene": "meadow",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "bright orchestral pop, dreamy and joyful"
+  ],
+  "title": {
+    "portrait": [
+      "Four",
+      "Seasons!"
+    ],
+    "landscape": [
+      "The Four Seasons Song"
+    ]
+  },
+  "outroText": "HOORAY!",
+  "cast": [
+    {
+      "kind": "flower",
+      "name": "Blossom Flower",
+      "emoji": "🌸",
+      "about": "blooms in spring"
+    },
+    {
+      "kind": "sun",
+      "name": "Sunny Sun",
+      "emoji": "☀️",
+      "about": "shines hot in summer"
+    },
+    {
+      "kind": "leaf",
+      "name": "Maple Leaf",
+      "emoji": "🍁",
+      "about": "falls in autumn"
+    },
+    {
+      "kind": "snowflake",
+      "name": "Flurry Snowflake",
+      "emoji": "❄️",
+      "about": "falls in winter"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "In spring the flowers bloom and grow,",
+        "the rain comes down, the soft winds blow!",
+        "Baby birds go tweet, tweet, tweet,",
+        "spring is fresh and spring is sweet!"
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        {
+          "word": "SPRING",
+          "color": "#3ec43e"
+        },
+        null,
+        null,
+        null
+      ],
+      "scene": "garden"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Spring, summer, fall and winter,",
+        "four seasons all year round!",
+        "Spring, summer, fall and winter,",
+        "round and round and round!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "In summer the sun is big and hot,",
+        "we play outside a lot, a lot!",
+        "Splash in the water, build in the sand,",
+        "summer is fun, it's really grand!"
+      ],
+      "focus": [
+        1
+      ],
+      "words": [
+        {
+          "word": "SUMMER",
+          "color": "#ff8a1f"
+        },
+        null,
+        null,
+        null
+      ],
+      "scene": "beach"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Spring, summer, fall and winter,",
+        "four seasons all year round!",
+        "Spring, summer, fall and winter,",
+        "round and round and round!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "In fall the leaves turn red and brown,",
+        "they twirl and swirl and tumble down!",
+        "Jump in the pile, crunch, crunch, crunch,",
+        "apples and pumpkins, munch, munch, munch!"
+      ],
+      "focus": [
+        2
+      ],
+      "words": [
+        {
+          "word": "FALL",
+          "color": "#ff8a1f"
+        },
+        null,
+        null,
+        null
+      ],
+      "scene": "autumn"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Spring, summer, fall and winter,",
+        "four seasons all year round!",
+        "Spring, summer, fall and winter,",
+        "round and round and round!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "In winter the snowflakes fall, fall, fall,",
+        "let's build a snowman, big and tall!",
+        "Hats and mittens, cold, cold toes,",
+        "winter's here, the cold wind blows!"
+      ],
+      "focus": [
+        3
+      ],
+      "words": [
+        {
+          "word": "WINTER",
+          "color": "#2fa8ff"
+        },
+        null,
+        null,
+        null
+      ],
+      "scene": "snow"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Spring, summer, fall and winter,",
+        "four seasons all year round!",
+        "Spring, summer, fall and winter,",
+        "round and round and round!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Spring, summer, fall and winter,",
+        "four seasons all year round!",
+        "Spring, summer, fall and winter,",
+        "round and round and round!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "All year round!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "The Four Seasons Song",
+    "shortTitle": "The Four Seasons Song 🌸☀️🍁❄️ for Kids",
+    "longTitle": "The Four Seasons Song 🌸☀️🍁❄️ Seasons for Kids | Spring, Summer, Fall, Winter | Sunny Sprouts",
+    "hook": "🌸☀️🍁❄️ Spring, summer, fall and winter, four seasons all year round!",
+    "about": "Travel through the year with Blossom Flower, Sunny Sun, Maple Leaf and Flurry Snowflake. Each season has its own colors, weather and fun: flowers in spring, splashing in summer, crunchy leaves in fall and snowmen in winter.",
+    "learn": [
+      "the four seasons in order",
+      "weather in each season",
+      "what we do in spring, summer, fall and winter",
+      "nature changes through the year"
+    ],
+    "tags": [
+      "seasons song",
+      "four seasons song",
+      "seasons for kids",
+      "spring summer fall winter",
+      "seasons of the year",
+      "weather song for kids",
+      "learn seasons",
+      "autumn song for kids",
+      "winter song for kids",
+      "science for kids",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#seasons",
+      "#learningsongs",
+      "#kidssongs",
+      "#weather"
+    ],
+    "playlist": "Seasons & Weather Songs"
+  }
+}

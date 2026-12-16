@@ -1,0 +1,284 @@
+{
+  "slug": "abc-parade",
+  "id": "AbcParade",
+  "audio": "audio/abc-parade.mp3",
+  "durationFrames": 4681,
+  "scene": "meadow",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "marching band with glockenspiel and snare drum"
+  ],
+  "title": {
+    "portrait": [
+      "ABC Animal",
+      "Parade!"
+    ],
+    "landscape": [
+      "ABC Animal Parade!"
+    ]
+  },
+  "outroText": "A to Z!",
+  "cast": [
+    {
+      "kind": "fox",
+      "name": "Foxy Fox",
+      "emoji": "🦊",
+      "about": "leads the alphabet parade"
+    },
+    {
+      "kind": "bunny",
+      "name": "Bunny Bo",
+      "emoji": "🐰",
+      "about": "hops from A to Z"
+    },
+    {
+      "kind": "chick",
+      "name": "Chirpy Chick",
+      "emoji": "🐥",
+      "about": "sings every letter"
+    },
+    {
+      "kind": "bear",
+      "name": "Benji Bear",
+      "emoji": "🐻",
+      "about": "beats the parade drum"
+    },
+    {
+      "kind": "frog",
+      "name": "Froggy",
+      "emoji": "🐸",
+      "about": "jumps at every letter"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "A is for apple, B is for bee,",
+        "C is for cat, climbing a tree!",
+        "D is for dog, E is for egg,",
+        "F is for frog with a jumpy leg!"
+      ],
+      "focus": [
+        0,
+        4
+      ],
+      "words": [
+        {
+          "word": "A · B",
+          "color": "#ff3b3b"
+        },
+        {
+          "word": "C",
+          "color": "#ff8a1f"
+        },
+        {
+          "word": "D · E",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "F",
+          "color": "#2fa8ff"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "A B C, sing with me,",
+        "march in the alphabet parade!",
+        "Letters, letters, one by one,",
+        "learning letters is so much fun!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "G is for goat, H is for hen,",
+        "I is for igloo, J, jump again!",
+        "K is for kite up in the sky,",
+        "L is for lion, M, moon so high!"
+      ],
+      "focus": [
+        1,
+        2
+      ],
+      "words": [
+        {
+          "word": "G · H",
+          "color": "#8e5bff"
+        },
+        {
+          "word": "I · J",
+          "color": "#ff4f9a"
+        },
+        {
+          "word": "K",
+          "color": "#ff3b3b"
+        },
+        {
+          "word": "L · M",
+          "color": "#ff8a1f"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "A B C, sing with me,",
+        "march in the alphabet parade!",
+        "Letters, letters, one by one,",
+        "learning letters is so much fun!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "N is for nest, O, octopus,",
+        "P is for pig, Q, quiet, shush!",
+        "R is for rainbow, S is for sun,",
+        "T is for turtle, slow but fun!"
+      ],
+      "focus": [
+        3
+      ],
+      "words": [
+        {
+          "word": "N · O",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "P · Q",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "R · S",
+          "color": "#8e5bff"
+        },
+        {
+          "word": "T",
+          "color": "#ff4f9a"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "A B C, sing with me,",
+        "march in the alphabet parade!",
+        "Letters, letters, one by one,",
+        "learning letters is so much fun!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "U is for umbrella, V is for van,",
+        "W, whale, catch it if you can!",
+        "X is for xylophone, Y, yo-yo,",
+        "Z is for zebra, now there we go!"
+      ],
+      "focus": [
+        0,
+        4
+      ],
+      "words": [
+        {
+          "word": "U · V",
+          "color": "#ff3b3b"
+        },
+        {
+          "word": "W",
+          "color": "#ff8a1f"
+        },
+        {
+          "word": "X · Y",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "Z",
+          "color": "#2fa8ff"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "A B C, sing with me,",
+        "march in the alphabet parade!",
+        "Letters, letters, one by one,",
+        "learning letters is so much fun!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "A B C, sing with me,",
+        "march in the alphabet parade!",
+        "Letters, letters, one by one,",
+        "learning letters is so much fun!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "From A to Z, hooray!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "ABC Animal Parade",
+    "shortTitle": "ABC Animal Parade 🔤 Alphabet Song for Kids",
+    "longTitle": "ABC Animal Parade 🔤🦊 Alphabet Song for Kids | A to Z Phonics Song | Sunny Sprouts",
+    "hook": "🔤 A is for apple, B is for bee… march from A to Z in the ABC Animal Parade!",
+    "about": "March through the whole alphabet with Foxy Fox, Bunny Bo, Chirpy Chick, Benji Bear and Froggy. Every letter from A to Z gets a word and a big colorful letter on screen: apple, bee, cat, dog… all the way to zebra!",
+    "learn": [
+      "the alphabet from A to Z",
+      "letter sounds and first words",
+      "letter recognition",
+      "new vocabulary words"
+    ],
+    "tags": [
+      "abc song",
+      "alphabet song",
+      "abc song for kids",
+      "phonics song",
+      "a to z song",
+      "learn the alphabet",
+      "letters for kids",
+      "abc for toddlers",
+      "alphabet for kids",
+      "phonics for kids",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#abcsong",
+      "#alphabet",
+      "#kidssongs",
+      "#phonics"
+    ],
+    "playlist": "Learning Songs"
+  }
+}

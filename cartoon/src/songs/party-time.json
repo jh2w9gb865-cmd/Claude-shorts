@@ -1,0 +1,256 @@
+{
+  "slug": "party-time",
+  "id": "PartyTime",
+  "audio": "audio/party-time.mp3",
+  "durationFrames": 4681,
+  "scene": "party",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "festive party pop with kazoo and claps"
+  ],
+  "title": {
+    "portrait": [
+      "It's Party",
+      "Time!"
+    ],
+    "landscape": [
+      "It's Party Time!"
+    ]
+  },
+  "outroText": "YAY!",
+  "cast": [
+    {
+      "kind": "cake",
+      "name": "Candy Cake",
+      "emoji": "🎂",
+      "about": "has three bright candles"
+    },
+    {
+      "kind": "balloon",
+      "name": "Bobby Balloon",
+      "emoji": "🎈",
+      "about": "floats up high"
+    },
+    {
+      "kind": "present",
+      "name": "Pip the Present",
+      "emoji": "🎁",
+      "about": "has a surprise inside"
+    },
+    {
+      "kind": "bunny",
+      "name": "Bonnie Bunny",
+      "emoji": "🐰",
+      "about": "hops to every party"
+    },
+    {
+      "kind": "bear",
+      "name": "Bruno Bear",
+      "emoji": "🐻",
+      "about": "loves to dance"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Here's the cake with candles, one, two, three,",
+        "make a wish and count with me!",
+        "Balloons go up, up, up so high,",
+        "red and blue up in the sky!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        {
+          "word": "CAKE",
+          "color": "#ff4f9a"
+        },
+        null,
+        {
+          "word": "BALLOONS",
+          "color": "#ff3b3b"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "It's party time, it's party time,",
+        "hip, hip, hooray, let's dance in line!",
+        "Hats and cake and games to play,",
+        "it's a happy, happy, happy day!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "What's inside this present box?",
+        "Shake it, shake it! Is it socks?",
+        "Pull the ribbon, open wide,",
+        "look, a teddy bear inside!"
+      ],
+      "focus": [
+        2
+      ],
+      "words": [
+        {
+          "word": "PRESENT",
+          "color": "#2fa8ff"
+        },
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "It's party time, it's party time,",
+        "hip, hip, hooray, let's dance in line!",
+        "Hats and cake and games to play,",
+        "it's a happy, happy, happy day!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Bunny hops to the party, hop, hop, hop!",
+        "Bear does a dance and doesn't stop!",
+        "Pass the cake and share a slice,",
+        "sharing with friends is extra nice!"
+      ],
+      "focus": [
+        3,
+        4
+      ],
+      "words": [
+        null,
+        null,
+        {
+          "word": "SHARE",
+          "color": "#3ec43e"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "It's party time, it's party time,",
+        "hip, hip, hooray, let's dance in line!",
+        "Hats and cake and games to play,",
+        "it's a happy, happy, happy day!"
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Blow the candles, one, two, three! Whoosh!",
+        "Everybody, clap with me!",
+        "Jump up high and touch the sky,",
+        "wave your party hats up high!"
+      ],
+      "words": [
+        {
+          "word": "BLOW",
+          "color": "#ff8a1f"
+        },
+        {
+          "word": "CLAP",
+          "color": "#ff4f9a"
+        },
+        {
+          "word": "JUMP",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "WAVE",
+          "color": "#2fa8ff"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "It's party time, it's party time,",
+        "hip, hip, hooray, let's dance in line!",
+        "Hats and cake and games to play,",
+        "it's a happy, happy, happy day!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "It's party time, it's party time,",
+        "hip, hip, hooray, let's dance in line!",
+        "Hats and cake and games to play,",
+        "it's a happy, happy, happy day!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Party time, hooray!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "It's Party Time!",
+    "shortTitle": "It's Party Time! 🎂 Birthday Party Song for Kids",
+    "longTitle": "It's Party Time! 🎂🎈🎁 Birthday Party Song for Kids | Party Dance & Sharing | Sunny Sprouts",
+    "hook": "🎂🎈🎁 Hip, hip, hooray, it's party time! Cake, balloons, presents and a party dance!",
+    "about": "Candy Cake, Bobby Balloon and Pip the Present throw a party with Bonnie Bunny and Bruno Bear. Count the candles, blow them out, open a present, share the cake and dance! Perfect for birthdays and celebrations.",
+    "learn": [
+      "counting candles: one, two, three",
+      "sharing with friends",
+      "party words: cake, balloons, presents",
+      "clapping, jumping and waving"
+    ],
+    "tags": [
+      "birthday song for kids",
+      "party song for kids",
+      "birthday party song",
+      "kids party music",
+      "party dance for kids",
+      "birthday celebration",
+      "balloon song",
+      "cake song",
+      "sharing song for kids",
+      "dance songs for kids",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#birthdaysong",
+      "#partytime",
+      "#kidssongs",
+      "#birthday"
+    ],
+    "playlist": "Music & Party Songs"
+  }
+}

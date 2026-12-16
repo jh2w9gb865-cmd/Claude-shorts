@@ -1,0 +1,260 @@
+{
+  "slug": "jungle-jamboree",
+  "id": "JungleJamboree",
+  "audio": "audio/jungle-jamboree.mp3",
+  "durationFrames": 4681,
+  "scene": "jungle",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "tropical jungle drums and marimba",
+    "playful animal sound effects"
+  ],
+  "title": {
+    "portrait": [
+      "Jungle",
+      "Jamboree!"
+    ],
+    "landscape": [
+      "Jungle Jamboree!"
+    ]
+  },
+  "outroText": "ROAR!",
+  "cast": [
+    {
+      "kind": "lion",
+      "name": "Leo Lion",
+      "emoji": "🦁",
+      "about": "the king of the jungle with a fluffy mane"
+    },
+    {
+      "kind": "elephant",
+      "name": "Ellie Elephant",
+      "emoji": "🐘",
+      "about": "has a long, swingy trunk"
+    },
+    {
+      "kind": "monkey",
+      "name": "Milo Monkey",
+      "emoji": "🐒",
+      "about": "loves to swing from tree to tree"
+    },
+    {
+      "kind": "giraffe",
+      "name": "Gigi Giraffe",
+      "emoji": "🦒",
+      "about": "the tallest animal in the jungle"
+    },
+    {
+      "kind": "zebra",
+      "name": "Ziggy Zebra",
+      "emoji": "🦓",
+      "about": "has black and white stripes"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The lion in the jungle goes roar, roar, roar,",
+        "shake your mane and stomp the floor!",
+        "The elephant swings her trunk up high,",
+        "toot, toot, trumpet to the sky!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        {
+          "word": "LION",
+          "color": "#ff8a1f"
+        },
+        null,
+        {
+          "word": "ELEPHANT",
+          "color": "#8e5bff"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Jungle, jungle jamboree,",
+        "dance with all your friends and me!",
+        "Swing and sway and jump around,",
+        "hear the happy jungle sound!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The monkey swings from tree to tree,",
+        "ooh, ooh, ah, ah, look at me!",
+        "Swinging left and swinging right,",
+        "holding on with all his might!"
+      ],
+      "focus": [
+        2
+      ],
+      "words": [
+        {
+          "word": "MONKEY",
+          "color": "#b9773a"
+        },
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Jungle, jungle jamboree,",
+        "dance with all your friends and me!",
+        "Swing and sway and jump around,",
+        "hear the happy jungle sound!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The giraffe is tall, she can reach so high,",
+        "munching leaves up near the sky!",
+        "The zebra's stripes are black and white,",
+        "gallop, gallop, what a sight!"
+      ],
+      "focus": [
+        3,
+        4
+      ],
+      "words": [
+        {
+          "word": "GIRAFFE",
+          "color": "#ffc300"
+        },
+        null,
+        {
+          "word": "ZEBRA",
+          "color": "#3a2a4f"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Jungle, jungle jamboree,",
+        "dance with all your friends and me!",
+        "Swing and sway and jump around,",
+        "hear the happy jungle sound!"
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Roar like a lion! Roar!",
+        "Swing like a monkey! Ooh, ooh!",
+        "Stretch up tall like a giraffe,",
+        "and stomp like an elephant! Stomp!"
+      ],
+      "words": [
+        {
+          "word": "ROAR",
+          "color": "#ff8a1f"
+        },
+        {
+          "word": "SWING",
+          "color": "#b9773a"
+        },
+        {
+          "word": "STRETCH",
+          "color": "#ffc300"
+        },
+        {
+          "word": "STOMP",
+          "color": "#8e5bff"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Jungle, jungle jamboree,",
+        "dance with all your friends and me!",
+        "Swing and sway and jump around,",
+        "hear the happy jungle sound!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Jungle, jungle jamboree,",
+        "dance with all your friends and me!",
+        "Swing and sway and jump around,",
+        "hear the happy jungle sound!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Jungle jamboree!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Jungle Jamboree",
+    "shortTitle": "Jungle Jamboree! 🦁 Jungle Animals Song for Kids",
+    "longTitle": "Jungle Jamboree 🦁🐘🐒 Jungle Animals Song for Kids | Animal Sounds & Moves | Sunny Sprouts",
+    "hook": "🦁🐘🐒🦒🦓 Roar, swing, stretch and stomp! Come dance at the Jungle Jamboree!",
+    "about": "A wild jungle party with Leo Lion, Ellie Elephant, Milo Monkey, Gigi Giraffe and Ziggy Zebra. Kids learn jungle animal names and sounds, then roar, swing, stretch and stomp along.",
+    "learn": [
+      "jungle animals: lion, elephant, monkey, giraffe, zebra",
+      "animal sounds",
+      "animal movements for active play",
+      "big body movements"
+    ],
+    "tags": [
+      "jungle animals song",
+      "jungle song for kids",
+      "safari animals for kids",
+      "animal song for kids",
+      "lion song",
+      "elephant song",
+      "monkey song",
+      "zoo animals song",
+      "animal sounds for kids",
+      "movement songs for kids",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#jungleanimals",
+      "#animalsongs",
+      "#kidssongs",
+      "#safari"
+    ],
+    "playlist": "Animal Songs"
+  }
+}

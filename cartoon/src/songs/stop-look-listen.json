@@ -1,0 +1,259 @@
+{
+  "slug": "stop-look-listen",
+  "id": "StopLookListen",
+  "audio": "audio/stop-look-listen.mp3",
+  "durationFrames": 4681,
+  "scene": "city",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "bright marching beat",
+    "clear and bouncy"
+  ],
+  "title": {
+    "portrait": [
+      "Stop, Look",
+      "and Listen!"
+    ],
+    "landscape": [
+      "Stop, Look and Listen!"
+    ]
+  },
+  "outroText": "SAFE!",
+  "cast": [
+    {
+      "kind": "trafficlight",
+      "name": "Tilly Traffic Light",
+      "emoji": "🚦",
+      "about": "tells cars when to stop and go"
+    },
+    {
+      "kind": "bunny",
+      "name": "Hoppy Bunny",
+      "emoji": "🐰",
+      "about": "always holds a grown-up's hand"
+    },
+    {
+      "kind": "bear",
+      "name": "Teddy Bear",
+      "emoji": "🐻",
+      "about": "looks both ways"
+    },
+    {
+      "kind": "car",
+      "name": "Carly Car",
+      "emoji": "🚗",
+      "about": "stops at the red light"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Red means stop, stop, stop!",
+        "Yellow means wait, don't hop!",
+        "Green means go, go, go!",
+        "Now you know, now you know!"
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        {
+          "word": "RED · STOP",
+          "color": "#ff3b3b"
+        },
+        {
+          "word": "YELLOW · WAIT",
+          "color": "#ffc300"
+        },
+        {
+          "word": "GREEN · GO",
+          "color": "#3ec43e"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Stop, look and listen",
+        "before you cross the street!",
+        "Hold a grown-up's hand",
+        "and walk with careful feet!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Look to the left, look to the right,",
+        "look again! Is a car in sight?",
+        "Listen, listen, what do you hear?",
+        "Vroom, vroom! Wait till it's clear!"
+      ],
+      "focus": [
+        1,
+        2
+      ],
+      "words": [
+        {
+          "word": "LEFT · RIGHT",
+          "color": "#2fa8ff"
+        },
+        null,
+        {
+          "word": "LISTEN",
+          "color": "#8e5bff"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Stop, look and listen",
+        "before you cross the street!",
+        "Hold a grown-up's hand",
+        "and walk with careful feet!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Buckle up when you ride in the car,",
+        "click, click, safe, near or far!",
+        "Sit in your seat and hold on tight,",
+        "be a safety star, that's right!"
+      ],
+      "focus": [
+        3
+      ],
+      "words": [
+        {
+          "word": "BUCKLE UP",
+          "color": "#2fa8ff"
+        },
+        null,
+        null,
+        {
+          "word": "SAFETY STAR",
+          "color": "#ffc300"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Stop, look and listen",
+        "before you cross the street!",
+        "Hold a grown-up's hand",
+        "and walk with careful feet!"
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Stop! Stop, stop!",
+        "Look! Look left, look right!",
+        "Listen! Shh, listen!",
+        "Now cross with a grown-up!"
+      ],
+      "words": [
+        {
+          "word": "STOP",
+          "color": "#ff3b3b"
+        },
+        {
+          "word": "LOOK",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "LISTEN",
+          "color": "#8e5bff"
+        },
+        {
+          "word": "CROSS",
+          "color": "#3ec43e"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Stop, look and listen",
+        "before you cross the street!",
+        "Hold a grown-up's hand",
+        "and walk with careful feet!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Stop, look and listen",
+        "before you cross the street!",
+        "Hold a grown-up's hand",
+        "and walk with careful feet!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Safety star!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Stop, Look and Listen!",
+    "shortTitle": "Stop, Look and Listen! 🚦 Road Safety Song for Kids",
+    "longTitle": "Stop, Look and Listen! 🚦 Road Safety Song for Kids | Traffic Lights & Crossing the Street | Sunny Sprouts",
+    "hook": "🚦 Red means stop, green means go! Stop, look and listen before you cross the street!",
+    "about": "Tilly Traffic Light teaches Hoppy Bunny and Teddy Bear how to cross the street safely: stop, look left and right, listen, and hold a grown-up's hand. Carly Car reminds everyone to buckle up!",
+    "learn": [
+      "traffic light colors: red, yellow, green",
+      "crossing the street safely",
+      "look left and right, listen",
+      "holding a grown-up's hand and buckling up"
+    ],
+    "tags": [
+      "road safety song",
+      "safety song for kids",
+      "traffic light song",
+      "crossing the street song",
+      "stop look and listen",
+      "street safety for kids",
+      "car safety for kids",
+      "red yellow green song",
+      "safety rules for kids",
+      "learn traffic lights",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#roadsafety",
+      "#safetysong",
+      "#kidssongs",
+      "#trafficlight"
+    ],
+    "playlist": "Safety Songs"
+  }
+}

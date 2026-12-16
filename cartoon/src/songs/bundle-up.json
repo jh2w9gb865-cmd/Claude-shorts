@@ -1,0 +1,262 @@
+{
+  "slug": "bundle-up",
+  "id": "BundleUp",
+  "audio": "audio/bundle-up.mp3",
+  "durationFrames": 4681,
+  "scene": "snow",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "cozy winter pop with sleigh bells"
+  ],
+  "title": {
+    "portrait": [
+      "Bundle",
+      "Up!"
+    ],
+    "landscape": [
+      "Bundle Up for Snow!"
+    ]
+  },
+  "outroText": "BRRR!",
+  "cast": [
+    {
+      "kind": "hat",
+      "name": "Hattie Hat",
+      "emoji": "🧶",
+      "about": "keeps your head warm"
+    },
+    {
+      "kind": "mitten",
+      "name": "Mitty Mitten",
+      "emoji": "🧤",
+      "about": "keeps your fingers toasty"
+    },
+    {
+      "kind": "boot",
+      "name": "Bootsy Boot",
+      "emoji": "👢",
+      "about": "stomps in the snow"
+    },
+    {
+      "kind": "coat",
+      "name": "Cozy Coat",
+      "emoji": "🧥",
+      "about": "zips up nice and warm"
+    },
+    {
+      "kind": "snowman",
+      "name": "Snowy Snowman",
+      "emoji": "⛄",
+      "about": "waits for you outside"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Brrr, it's cold, the snow is white,",
+        "put on your coat and zip it tight!",
+        "Zip, zip, zip, all the way up,",
+        "warm as cocoa in a cup!"
+      ],
+      "focus": [
+        3
+      ],
+      "words": [
+        null,
+        {
+          "word": "COAT",
+          "color": "#ff4f9a"
+        },
+        {
+          "word": "ZIP!",
+          "color": "#2fa8ff"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Bundle up, bundle up,",
+        "snowflakes falling down!",
+        "Hat and mittens, boots and coat,",
+        "let's go out and play around!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Put on your hat and pull it down,",
+        "over your ears, all around!",
+        "Mittens, mittens, one and two,",
+        "a thumb for me and a thumb for you!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        {
+          "word": "HAT",
+          "color": "#ff3b3b"
+        },
+        null,
+        {
+          "word": "MITTENS",
+          "color": "#2fa8ff"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Bundle up, bundle up,",
+        "snowflakes falling down!",
+        "Hat and mittens, boots and coat,",
+        "let's go out and play around!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Stomp, stomp, boots go on your feet,",
+        "stomping in the snow, so neat!",
+        "Now we're ready, out we go,",
+        "let's build a snowman in the snow!"
+      ],
+      "focus": [
+        2,
+        4
+      ],
+      "words": [
+        {
+          "word": "BOOTS",
+          "color": "#ffc300"
+        },
+        null,
+        null,
+        {
+          "word": "SNOWMAN",
+          "color": "#2fa8ff"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Bundle up, bundle up,",
+        "snowflakes falling down!",
+        "Hat and mittens, boots and coat,",
+        "let's go out and play around!"
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Hat on your head! Pat, pat!",
+        "Mittens on your hands! Clap, clap!",
+        "Boots on your feet! Stomp, stomp!",
+        "Coat on, zip! Zzzip!"
+      ],
+      "words": [
+        {
+          "word": "HAT",
+          "color": "#ff3b3b"
+        },
+        {
+          "word": "MITTENS",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "BOOTS",
+          "color": "#ffc300"
+        },
+        {
+          "word": "COAT",
+          "color": "#ff4f9a"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Bundle up, bundle up,",
+        "snowflakes falling down!",
+        "Hat and mittens, boots and coat,",
+        "let's go out and play around!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Bundle up, bundle up,",
+        "snowflakes falling down!",
+        "Hat and mittens, boots and coat,",
+        "let's go out and play around!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Let's play in the snow!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Bundle Up for Snow!",
+    "shortTitle": "Bundle Up! 🧤 Winter Clothes Song for Kids",
+    "longTitle": "Bundle Up for Snow! 🧤🧣 Winter Clothes Song for Kids | Getting Dressed for Winter | Sunny Sprouts",
+    "hook": "🧤👢🧥 Brrr, it's snowing! Hat, mittens, boots and coat… let's bundle up!",
+    "about": "Hattie Hat, Mitty Mitten, Bootsy Boot and Cozy Coat help kids get dressed for a snowy day, one piece at a time, so they can play with Snowy Snowman. Teaches winter clothes and getting dressed by yourself.",
+    "learn": [
+      "winter clothes: hat, mittens, boots, coat",
+      "getting dressed by yourself",
+      "staying warm in cold weather",
+      "zipping and pulling on"
+    ],
+    "tags": [
+      "winter clothes song",
+      "winter song for kids",
+      "getting dressed song",
+      "snow song for kids",
+      "bundle up song",
+      "clothes song for kids",
+      "winter clothes for kids",
+      "mittens song",
+      "snowman song",
+      "cold weather song",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#wintersong",
+      "#snowday",
+      "#kidssongs",
+      "#winter"
+    ],
+    "playlist": "Seasons & Weather Songs"
+  }
+}

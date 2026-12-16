@@ -1,0 +1,252 @@
+{
+  "slug": "magic-words",
+  "id": "MagicWords",
+  "audio": "audio/magic-words.mp3",
+  "durationFrames": 4681,
+  "scene": "playroom",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "sweet ukulele pop with whistling"
+  ],
+  "title": {
+    "portrait": [
+      "Please and",
+      "Thank You!"
+    ],
+    "landscape": [
+      "Please and Thank You!"
+    ]
+  },
+  "outroText": "THANK YOU!",
+  "cast": [
+    {
+      "kind": "elephant",
+      "name": "Elly Elephant",
+      "emoji": "🐘",
+      "about": "always says please"
+    },
+    {
+      "kind": "monkey",
+      "name": "Milo Monkey",
+      "emoji": "🐒",
+      "about": "always says thank you"
+    },
+    {
+      "kind": "puppy",
+      "name": "Pepper Puppy",
+      "emoji": "🐶",
+      "about": "says sorry when she bumps a friend"
+    },
+    {
+      "kind": "kitten",
+      "name": "Mittens Kitten",
+      "emoji": "🐱",
+      "about": "says excuse me"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "When you want a toy, what do you say?",
+        "Please! Say please, the polite way!",
+        "When a friend gives you a treat,",
+        "thank you, thank you, that's so sweet!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        null,
+        {
+          "word": "PLEASE",
+          "color": "#8e5bff"
+        },
+        null,
+        {
+          "word": "THANK YOU",
+          "color": "#3ec43e"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Please and thank you,",
+        "magic words to say!",
+        "Sorry and excuse me,",
+        "kindness every day!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Oops, I bumped you, I didn't mean to,",
+        "I'm sorry, I'm sorry, are you okay too?",
+        "Give a hug and say it right,",
+        "friends again, now hug me tight!"
+      ],
+      "focus": [
+        2
+      ],
+      "words": [
+        null,
+        {
+          "word": "SORRY",
+          "color": "#2fa8ff"
+        },
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Please and thank you,",
+        "magic words to say!",
+        "Sorry and excuse me,",
+        "kindness every day!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "When you need to pass, don't push, don't shove,",
+        "say 'Excuse me' with lots of love!",
+        "When someone talks, just wait your turn,",
+        "listening is good to learn!"
+      ],
+      "focus": [
+        3
+      ],
+      "words": [
+        null,
+        {
+          "word": "EXCUSE ME",
+          "color": "#ff8a1f"
+        },
+        {
+          "word": "WAIT YOUR TURN",
+          "color": "#ff4f9a"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Please and thank you,",
+        "magic words to say!",
+        "Sorry and excuse me,",
+        "kindness every day!"
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Please! Please!",
+        "Thank you! Thank you!",
+        "Sorry! Sorry!",
+        "You're welcome! You're welcome!"
+      ],
+      "words": [
+        {
+          "word": "PLEASE",
+          "color": "#8e5bff"
+        },
+        {
+          "word": "THANK YOU",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "SORRY",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "YOU'RE WELCOME",
+          "color": "#ff4f9a"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Please and thank you,",
+        "magic words to say!",
+        "Sorry and excuse me,",
+        "kindness every day!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Please and thank you,",
+        "magic words to say!",
+        "Sorry and excuse me,",
+        "kindness every day!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Thank you, hooray!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Please and Thank You!",
+    "shortTitle": "Please and Thank You! 🙏 Manners Song for Kids",
+    "longTitle": "Please and Thank You! 🙏 Magic Words Manners Song for Kids | Sorry & Excuse Me | Sunny Sprouts",
+    "hook": "🐘🐒🐶🐱 Please, thank you, sorry and excuse me: the magic words of kindness!",
+    "about": "Elly Elephant, Milo Monkey, Pepper Puppy and Mittens Kitten learn the magic words: please, thank you, sorry, excuse me and you're welcome. A friendly manners song about kindness and taking turns.",
+    "learn": [
+      "polite words: please, thank you, you're welcome",
+      "saying sorry and excuse me",
+      "waiting your turn",
+      "kindness to friends"
+    ],
+    "tags": [
+      "manners song for kids",
+      "please and thank you song",
+      "magic words song",
+      "good manners for kids",
+      "polite words for kids",
+      "kindness song for kids",
+      "sorry song",
+      "social skills for kids",
+      "manners for toddlers",
+      "being kind",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#manners",
+      "#pleaseandthankyou",
+      "#kidssongs",
+      "#kindness"
+    ],
+    "playlist": "Good Manners & Feelings"
+  }
+}

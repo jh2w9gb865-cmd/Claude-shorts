@@ -374,7 +374,7 @@ export const SongVideo: React.FC<{ spec: SongSpec; short?: boolean }> = ({ spec,
               : { lines: spec.title.portrait, size: 140, topFrom: 760, topTo: 160, scaleFrom: 1.15, scaleTo: 0.92 }
           }
         />
-        {outro ? <HeyBurst at={outro.from} x={wide ? 960 : 540} y={wide ? 400 : 660} text={spec.outroText ?? "HOORAY!"} fontSize={(spec.outroText ?? "HOORAY!").length > 6 ? 104 : 140} /> : null}
+        {outro ? <HeyBurst at={outro.from} x={wide ? 960 : 540} y={wide ? 400 : 660} text={spec.outroText ?? "HOORAY!"} fontSize={(spec.outroText ?? "HOORAY!").length > 8 ? 76 : (spec.outroText ?? "HOORAY!").length > 6 ? 104 : 140} /> : null}
       </AbsoluteFill>
     </SkyContext.Provider>
   );

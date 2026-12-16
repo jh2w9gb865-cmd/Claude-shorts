@@ -1,0 +1,262 @@
+{
+  "slug": "monster-dance",
+  "id": "MonsterDance",
+  "audio": "audio/monster-dance.mp3",
+  "durationFrames": 4681,
+  "scene": "night",
+  "sky": "night",
+  "mood": "party",
+  "styles": [
+    "silly surf rock, goofy and friendly, not scary"
+  ],
+  "title": {
+    "portrait": [
+      "Silly Monster",
+      "Dance!"
+    ],
+    "landscape": [
+      "Silly Monster Dance!"
+    ]
+  },
+  "outroText": "RAWR!",
+  "cast": [
+    {
+      "kind": "monsterpurple",
+      "name": "Mo",
+      "emoji": "💜",
+      "about": "a purple monster with one big eye"
+    },
+    {
+      "kind": "monstergreen",
+      "name": "Gloop",
+      "emoji": "💚",
+      "about": "a fuzzy green monster with three eyes"
+    },
+    {
+      "kind": "monsterblue",
+      "name": "Fuzz",
+      "emoji": "💙",
+      "about": "a fluffy blue monster who gives big hugs"
+    },
+    {
+      "kind": "monsterorange",
+      "name": "Bop",
+      "emoji": "🧡",
+      "about": "an orange monster who loves to spin"
+    },
+    {
+      "kind": "monsterpink",
+      "name": "Zizi",
+      "emoji": "🩷",
+      "about": "a pink monster who loves to clap"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "I'm a little monster, purple and round,",
+        "with one big eye, I look around!",
+        "I'm a fuzzy monster, green as a pea,",
+        "with three big eyes, I see, see, see!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        {
+          "word": "1 EYE",
+          "color": "#8e5bff"
+        },
+        null,
+        {
+          "word": "3 EYES",
+          "color": "#3ec43e"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Do the silly monster dance,",
+        "stomp, stomp, wiggle and prance!",
+        "Make a funny monster face",
+        "and dance all over the place!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "I'm a blue monster, fuzzy and tall,",
+        "I give the biggest hugs of all!",
+        "Stomp, stomp, stomp my feet,",
+        "monster dancing to the beat!"
+      ],
+      "focus": [
+        2
+      ],
+      "words": [
+        {
+          "word": "HUG",
+          "color": "#2fa8ff"
+        },
+        null,
+        {
+          "word": "STOMP",
+          "color": "#2fa8ff"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Do the silly monster dance,",
+        "stomp, stomp, wiggle and prance!",
+        "Make a funny monster face",
+        "and dance all over the place!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "I'm an orange monster, I love to spin,",
+        "round and round with a great big grin!",
+        "I'm a pink monster, I love to clap,",
+        "clap, clap, clap, and snap, snap, snap!"
+      ],
+      "focus": [
+        3,
+        4
+      ],
+      "words": [
+        {
+          "word": "SPIN",
+          "color": "#ff8a1f"
+        },
+        null,
+        {
+          "word": "CLAP",
+          "color": "#ff4f9a"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Do the silly monster dance,",
+        "stomp, stomp, wiggle and prance!",
+        "Make a funny monster face",
+        "and dance all over the place!"
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Monsters, make a growly face! Rawr!",
+        "Now a silly face! Bleh!",
+        "Now a happy face! Hee, hee!",
+        "Monsters are our friends! Yay!"
+      ],
+      "words": [
+        {
+          "word": "RAWR!",
+          "color": "#8e5bff"
+        },
+        {
+          "word": "SILLY",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "HAPPY",
+          "color": "#ffc300"
+        },
+        {
+          "word": "FRIENDS",
+          "color": "#ff4f9a"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Do the silly monster dance,",
+        "stomp, stomp, wiggle and prance!",
+        "Make a funny monster face",
+        "and dance all over the place!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Do the silly monster dance,",
+        "stomp, stomp, wiggle and prance!",
+        "Make a funny monster face",
+        "and dance all over the place!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Monster dance, hooray!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Silly Monster Dance",
+    "shortTitle": "Silly Monster Dance 👾 Funny Dance Song for Kids",
+    "longTitle": "Silly Monster Dance 👾💜 Funny Monster Song for Kids | Friendly Monsters Dance | Sunny Sprouts",
+    "hook": "💜💚💙🧡🩷 Stomp, spin, clap and make a funny face! Do the silly monster dance!",
+    "about": "Meet five friendly, silly monsters: Mo, Gloop, Fuzz, Bop and Zizi! Count their eyes, stomp, spin and clap, and make funny monster faces. A goofy dance song that's silly, not scary.",
+    "learn": [
+      "counting eyes: one, two, three",
+      "colors: purple, green, blue, orange, pink",
+      "dance moves: stomp, spin, clap",
+      "making faces: happy, silly"
+    ],
+    "tags": [
+      "monster song for kids",
+      "monster dance",
+      "silly songs for kids",
+      "funny songs for kids",
+      "dance song for kids",
+      "friendly monsters",
+      "movement songs for kids",
+      "kids dance party",
+      "colors song",
+      "brain break songs",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#monsterdance",
+      "#sillysongs",
+      "#kidssongs",
+      "#dancesong"
+    ],
+    "playlist": "Dance & Movement Songs"
+  }
+}

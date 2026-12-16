@@ -16,6 +16,26 @@ import farmAnimals from "./farm-animals.json";
 import dinoStomp from "./dino-stomp.json";
 import oceanFriends from "./ocean-friends.json";
 import fruitSquad from "./fruit-squad.json";
+import beepBeep from "./beep-beep.json";
+import jungleJamboree from "./jungle-jamboree.json";
+import busyBugs from "./busy-bugs.json";
+import blastOff from "./blast-off.json";
+import littleBand from "./little-band.json";
+import opposites from "./opposites.json";
+import petFriends from "./pet-friends.json";
+import littleSeed from "./little-seed.json";
+import partyTime from "./party-time.json";
+import freezeDance from "./freeze-dance.json";
+import pancakeBreakfast from "./pancake-breakfast.json";
+import digDigDiggers from "./dig-dig-diggers.json";
+import feelings from "./feelings.json";
+import iceCreamColors from "./ice-cream-colors.json";
+import stopLookListen from "./stop-look-listen.json";
+import magicWords from "./magic-words.json";
+import bundleUp from "./bundle-up.json";
+import fourSeasons from "./four-seasons.json";
+import monsterDance from "./monster-dance.json";
+import abcParade from "./abc-parade.json";
 
 /** Every song made with the engine. Add new specs here. */
 export const SONGS: SongSpec[] = [
@@ -36,4 +56,24 @@ export const SONGS: SongSpec[] = [
   dinoStomp as SongSpec,
   oceanFriends as SongSpec,
   fruitSquad as SongSpec,
+  beepBeep as SongSpec,
+  jungleJamboree as SongSpec,
+  busyBugs as SongSpec,
+  blastOff as SongSpec,
+  littleBand as SongSpec,
+  opposites as SongSpec,
+  petFriends as SongSpec,
+  littleSeed as SongSpec,
+  partyTime as SongSpec,
+  freezeDance as SongSpec,
+  pancakeBreakfast as SongSpec,
+  digDigDiggers as SongSpec,
+  feelings as SongSpec,
+  iceCreamColors as SongSpec,
+  stopLookListen as SongSpec,
+  magicWords as SongSpec,
+  bundleUp as SongSpec,
+  fourSeasons as SongSpec,
+  monsterDance as SongSpec,
+  abcParade as SongSpec,
 ];

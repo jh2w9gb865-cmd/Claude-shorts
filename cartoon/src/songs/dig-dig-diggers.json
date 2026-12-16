@@ -1,0 +1,252 @@
+{
+  "slug": "dig-dig-diggers",
+  "id": "Diggers",
+  "audio": "audio/dig-dig-diggers.mp3",
+  "durationFrames": 4681,
+  "scene": "construction",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "chunky stomping rock beat with truck rumble and beeping sound effects"
+  ],
+  "title": {
+    "portrait": [
+      "Dig, Dig,",
+      "Diggers!"
+    ],
+    "landscape": [
+      "Dig, Dig, Diggers!"
+    ]
+  },
+  "outroText": "DIG DIG!",
+  "cast": [
+    {
+      "kind": "digger",
+      "name": "Dex the Digger",
+      "emoji": "🚜",
+      "about": "scoops up dirt"
+    },
+    {
+      "kind": "dumptruck",
+      "name": "Dumpy Dump Truck",
+      "emoji": "🚚",
+      "about": "carries heavy loads"
+    },
+    {
+      "kind": "bulldozer",
+      "name": "Dozer Dan",
+      "emoji": "🚧",
+      "about": "pushes big piles"
+    },
+    {
+      "kind": "mixer",
+      "name": "Mixie Mixer",
+      "emoji": "🌀",
+      "about": "spins and mixes cement"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Dig, dig, dig goes the digger,",
+        "scoop the dirt and make it bigger!",
+        "Up goes the arm and down it goes,",
+        "scoop, scoop, scoop in tidy rows!"
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        {
+          "word": "DIGGER",
+          "color": "#ffc300"
+        },
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Dig, dig, diggers working all day,",
+        "rumble, rumble, out of the way!",
+        "Push it, dump it, mix it round,",
+        "building something on the ground!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The dump truck rolls with a heavy load,",
+        "rumble, rumble down the road!",
+        "Tip it up and dump, dump, dump,",
+        "the dirt comes down in a great big lump!"
+      ],
+      "focus": [
+        1
+      ],
+      "words": [
+        {
+          "word": "DUMP TRUCK",
+          "color": "#ff8a1f"
+        },
+        null,
+        {
+          "word": "DUMP",
+          "color": "#ff8a1f"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Dig, dig, diggers working all day,",
+        "rumble, rumble, out of the way!",
+        "Push it, dump it, mix it round,",
+        "building something on the ground!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The bulldozer pushes, push, push, push,",
+        "moving rocks with a mighty whoosh!",
+        "The mixer spins round, round, round,",
+        "mixing cement to pour on the ground!"
+      ],
+      "focus": [
+        2,
+        3
+      ],
+      "words": [
+        {
+          "word": "BULLDOZER",
+          "color": "#ffc300"
+        },
+        null,
+        {
+          "word": "MIXER",
+          "color": "#2fa8ff"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Dig, dig, diggers working all day,",
+        "rumble, rumble, out of the way!",
+        "Push it, dump it, mix it round,",
+        "building something on the ground!"
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Beep, beep, backing up! Beep, beep!",
+        "Hard hats on! Click!",
+        "Safety first, everyone!",
+        "Let's build it up! Hooray!"
+      ],
+      "words": [
+        {
+          "word": "BEEP BEEP",
+          "color": "#ff8a1f"
+        },
+        {
+          "word": "HARD HATS",
+          "color": "#ffc300"
+        },
+        {
+          "word": "SAFETY",
+          "color": "#ff3b3b"
+        },
+        {
+          "word": "BUILD!",
+          "color": "#3ec43e"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Dig, dig, diggers working all day,",
+        "rumble, rumble, out of the way!",
+        "Push it, dump it, mix it round,",
+        "building something on the ground!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Dig, dig, diggers working all day,",
+        "rumble, rumble, out of the way!",
+        "Push it, dump it, mix it round,",
+        "building something on the ground!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Dig, dig, hooray!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Dig, Dig, Diggers!",
+    "shortTitle": "Dig, Dig, Diggers! 🚜 Construction Song for Kids",
+    "longTitle": "Dig, Dig, Diggers! 🚜🚚 Construction Trucks Song for Kids | Digger, Dump Truck, Bulldozer | Sunny Sprouts",
+    "hook": "🚜🚚🚧 Dig, dump, push and mix! The construction trucks are building something big!",
+    "about": "Dex the Digger, Dumpy Dump Truck, Dozer Dan and Mixie Mixer work together at the construction site. Kids learn construction vehicle names, what each one does, and that safety comes first!",
+    "learn": [
+      "construction vehicles: digger, dump truck, bulldozer, cement mixer",
+      "what each machine does",
+      "teamwork",
+      "safety first: hard hats"
+    ],
+    "tags": [
+      "construction song for kids",
+      "digger song",
+      "excavator song",
+      "dump truck song",
+      "bulldozer song",
+      "construction trucks for kids",
+      "construction vehicles",
+      "trucks song for kids",
+      "big trucks for kids",
+      "cement mixer",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#digger",
+      "#constructiontrucks",
+      "#kidssongs",
+      "#trucks"
+    ],
+    "playlist": "Vehicle Songs"
+  }
+}

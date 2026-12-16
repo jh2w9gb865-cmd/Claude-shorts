@@ -1,0 +1,266 @@
+{
+  "slug": "blast-off",
+  "id": "BlastOff",
+  "audio": "audio/blast-off.mp3",
+  "durationFrames": 4681,
+  "scene": "space",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "spacey synths and sparkly bells",
+    "exciting countdown energy"
+  ],
+  "title": {
+    "portrait": [
+      "Blast Off to",
+      "the Moon!"
+    ],
+    "landscape": [
+      "Blast Off to the Moon!"
+    ]
+  },
+  "outroText": "BLAST OFF!",
+  "cast": [
+    {
+      "kind": "rocket",
+      "name": "Rory Rocket",
+      "emoji": "🚀",
+      "about": "zooms up into space"
+    },
+    {
+      "kind": "moonbuddy",
+      "name": "Luna Moon",
+      "emoji": "🌕",
+      "about": "glows bright at night"
+    },
+    {
+      "kind": "saturn",
+      "name": "Sami Saturn",
+      "emoji": "🪐",
+      "about": "has a big shiny ring"
+    },
+    {
+      "kind": "alien",
+      "name": "Zip the Alien",
+      "emoji": "👽",
+      "about": "a friendly visitor with three eyes"
+    },
+    {
+      "kind": "star2",
+      "name": "Twinkle Star",
+      "emoji": "⭐",
+      "about": "sparkles in the dark sky"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Ten, nine, eight, the rocket's ready,",
+        "seven, six, now hold it steady!",
+        "Five, four, three, two, one,",
+        "blast off, blast off, here we come!"
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        {
+          "word": "10 · 9 · 8",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "7 · 6",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "5 · 4 · 3 · 2 · 1",
+          "color": "#ff8a1f"
+        },
+        {
+          "word": "BLAST OFF!",
+          "color": "#ff3b3b"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Blast off, blast off, to the moon,",
+        "zoom, zoom, we'll be there soon!",
+        "Stars and planets way up high,",
+        "let's go flying through the sky!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Hello, Moon, so round and bright,",
+        "you light up the sky at night!",
+        "Hello, stars that blink and shine,",
+        "sparkle, sparkle, one at a time!"
+      ],
+      "focus": [
+        1,
+        4
+      ],
+      "words": [
+        {
+          "word": "MOON",
+          "color": "#ffc300"
+        },
+        null,
+        {
+          "word": "STARS",
+          "color": "#ffc300"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Blast off, blast off, to the moon,",
+        "zoom, zoom, we'll be there soon!",
+        "Stars and planets way up high,",
+        "let's go flying through the sky!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Saturn spins with a shiny ring,",
+        "round and round, a funny thing!",
+        "Hello, alien, green and small,",
+        "wave hello, we're friends, after all!"
+      ],
+      "focus": [
+        2,
+        3
+      ],
+      "words": [
+        {
+          "word": "SATURN",
+          "color": "#ff8a1f"
+        },
+        null,
+        {
+          "word": "ALIEN",
+          "color": "#3ec43e"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Blast off, blast off, to the moon,",
+        "zoom, zoom, we'll be there soon!",
+        "Stars and planets way up high,",
+        "let's go flying through the sky!"
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Count with me! Ten, nine, eight, seven, six,",
+        "five, four, three, two, one!",
+        "Blast off!",
+        "Whee, here we go!"
+      ],
+      "words": [
+        {
+          "word": "10 → 6",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "5 → 1",
+          "color": "#ff8a1f"
+        },
+        {
+          "word": "BLAST OFF!",
+          "color": "#ff3b3b"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Blast off, blast off, to the moon,",
+        "zoom, zoom, we'll be there soon!",
+        "Stars and planets way up high,",
+        "let's go flying through the sky!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Blast off, blast off, to the moon,",
+        "zoom, zoom, we'll be there soon!",
+        "Stars and planets way up high,",
+        "let's go flying through the sky!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "To the moon!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Blast Off to the Moon",
+    "shortTitle": "Blast Off to the Moon! 🚀 Countdown Song for Kids",
+    "longTitle": "Blast Off to the Moon 🚀🌕 Space Song for Kids | Count Down from 10 | Planets & Stars | Sunny Sprouts",
+    "hook": "🚀 Ten, nine, eight… BLAST OFF! Fly to the moon with Rory Rocket!",
+    "about": "Count down from 10 to 1 and blast off into space! Rory Rocket visits Luna Moon, Twinkle Star, Sami Saturn and Zip, a friendly alien. Kids practice counting backward and learn about the moon, stars and planets.",
+    "learn": [
+      "counting down from 10 to 1",
+      "space words: rocket, moon, stars, planet",
+      "Saturn and its ring",
+      "being friendly to new friends"
+    ],
+    "tags": [
+      "space song for kids",
+      "countdown song",
+      "count down from 10",
+      "rocket song",
+      "moon song for kids",
+      "planets song for kids",
+      "outer space for kids",
+      "counting song",
+      "solar system for kids",
+      "blast off song",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#spacesong",
+      "#countdown",
+      "#kidssongs",
+      "#rocket"
+    ],
+    "playlist": "Learning Songs"
+  }
+}

@@ -316,6 +316,7 @@ export const HeyBurst: React.FC<{ at: number; x: number; y: number; text?: strin
           fontFamily,
           fontWeight: 900,
           fontSize,
+          whiteSpace: "nowrap",
           color: "#ff3b3b",
           WebkitTextStroke: `6px ${OUTLINE}`,
         }}

@@ -1,0 +1,269 @@
+{
+  "slug": "pet-friends",
+  "id": "PetFriends",
+  "audio": "audio/pet-friends.mp3",
+  "durationFrames": 4681,
+  "scene": "playroom",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "cheerful acoustic guitar and whistling",
+    "cute pet sound effects"
+  ],
+  "title": {
+    "portrait": [
+      "My Pet",
+      "Friends!"
+    ],
+    "landscape": [
+      "My Pet Friends!"
+    ]
+  },
+  "outroText": "WOOF!",
+  "cast": [
+    {
+      "kind": "puppy",
+      "name": "Pepper Puppy",
+      "emoji": "🐶",
+      "about": "wags her tail and loves to fetch"
+    },
+    {
+      "kind": "kitten",
+      "name": "Mittens Kitten",
+      "emoji": "🐱",
+      "about": "purrs and plays with yarn"
+    },
+    {
+      "kind": "hamster",
+      "name": "Hammy Hamster",
+      "emoji": "🐹",
+      "about": "runs and runs on his wheel"
+    },
+    {
+      "kind": "parrot",
+      "name": "Polly Parrot",
+      "emoji": "🦜",
+      "about": "can say hello"
+    },
+    {
+      "kind": "fish",
+      "name": "Goldie Fish",
+      "emoji": "🐟",
+      "about": "swims around her bowl"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "My little puppy says, 'Woof, woof!'",
+        "Wag your tail and fetch the ball!",
+        "My little kitten says, 'Meow, meow!'",
+        "Purr, purr, purr, the best of all!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        {
+          "word": "PUPPY",
+          "color": "#b9773a"
+        },
+        null,
+        {
+          "word": "KITTEN",
+          "color": "#ff8a1f"
+        },
+        null
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Pet friends, pet friends,",
+        "love them every day!",
+        "Feed them, hug them,",
+        "take good care and play!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "My hamster runs around, around,",
+        "on his wheel without a sound!",
+        "He stuffs his cheeks with seeds to eat,",
+        "squeak, squeak, squeak, he's very sweet!"
+      ],
+      "focus": [
+        2
+      ],
+      "words": [
+        {
+          "word": "HAMSTER",
+          "color": "#e0b25a"
+        },
+        null,
+        null,
+        null
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Pet friends, pet friends,",
+        "love them every day!",
+        "Feed them, hug them,",
+        "take good care and play!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "My parrot says, 'Hello, hello!'",
+        "red and green from head to toe!",
+        "My goldfish swims around her bowl,",
+        "blub, blub, blub, a happy soul!"
+      ],
+      "focus": [
+        3,
+        4
+      ],
+      "words": [
+        {
+          "word": "PARROT",
+          "color": "#3ec43e"
+        },
+        null,
+        {
+          "word": "FISH",
+          "color": "#ff8a1f"
+        },
+        null
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Pet friends, pet friends,",
+        "love them every day!",
+        "Feed them, hug them,",
+        "take good care and play!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Give them water, gulp, gulp, gulp!",
+        "Give them food, yum, yum, yum!",
+        "Give them hugs, aww, aww!",
+        "And lots and lots of love!"
+      ],
+      "words": [
+        {
+          "word": "WATER",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "FOOD",
+          "color": "#ff8a1f"
+        },
+        {
+          "word": "HUGS",
+          "color": "#ff4f9a"
+        },
+        {
+          "word": "LOVE",
+          "color": "#ff3b3b"
+        }
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Pet friends, pet friends,",
+        "love them every day!",
+        "Feed them, hug them,",
+        "take good care and play!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Pet friends, pet friends,",
+        "love them every day!",
+        "Feed them, hug them,",
+        "take good care and play!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Woof, meow, hooray!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "My Pet Friends",
+    "shortTitle": "My Pet Friends 🐶🐱 Pet Animals Song for Kids",
+    "longTitle": "My Pet Friends 🐶🐱🐹 Pets Song for Kids | Puppy, Kitten, Hamster, Parrot, Fish | Sunny Sprouts",
+    "hook": "🐶🐱🐹🦜🐟 Woof, meow, squeak, hello and blub! Meet my pet friends!",
+    "about": "Pepper Puppy, Mittens Kitten, Hammy Hamster, Polly Parrot and Goldie Fish sing about the sounds they make and how we take care of our pets: water, food, hugs and lots of love.",
+    "learn": [
+      "pet names: puppy, kitten, hamster, parrot, fish",
+      "pet sounds",
+      "taking care of pets",
+      "kindness to animals"
+    ],
+    "tags": [
+      "pets song for kids",
+      "pet animals for kids",
+      "puppy song",
+      "kitten song",
+      "dog and cat song",
+      "animal sounds for kids",
+      "hamster song",
+      "taking care of pets",
+      "animal song for kids",
+      "learn animals",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#pets",
+      "#puppy",
+      "#kidssongs",
+      "#animalsongs"
+    ],
+    "playlist": "Animal Songs"
+  }
+}

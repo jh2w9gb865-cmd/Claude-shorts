@@ -1,0 +1,271 @@
+{
+  "slug": "little-seed",
+  "id": "LittleSeed",
+  "audio": "audio/little-seed.mp3",
+  "durationFrames": 4681,
+  "scene": "garden",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "warm acoustic folk pop, bright and sunny"
+  ],
+  "title": {
+    "portrait": [
+      "Little Seed,",
+      "Grow, Grow!"
+    ],
+    "landscape": [
+      "Little Seed, Grow, Grow!"
+    ]
+  },
+  "outroText": "GROW!",
+  "cast": [
+    {
+      "kind": "sun",
+      "name": "Sunny Sun",
+      "emoji": "☀️",
+      "about": "gives warm light"
+    },
+    {
+      "kind": "raindrop",
+      "name": "Drippy Raindrop",
+      "emoji": "💧",
+      "about": "gives the seed a drink"
+    },
+    {
+      "kind": "worm",
+      "name": "Wiggly Worm",
+      "emoji": "🪱",
+      "about": "keeps the soil soft"
+    },
+    {
+      "kind": "flower",
+      "name": "Rosie Flower",
+      "emoji": "🌸",
+      "about": "grew from a tiny seed"
+    },
+    {
+      "kind": "bee",
+      "name": "Honey Bee",
+      "emoji": "🐝",
+      "about": "visits the flowers"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Dig a little hole in the ground,",
+        "drop the seed and pat it down!",
+        "Wiggly worm comes wiggling by,",
+        "'Grow, little seed! Give it a try!'"
+      ],
+      "focus": [
+        2
+      ],
+      "words": [
+        {
+          "word": "SEED",
+          "color": "#b9773a"
+        },
+        null,
+        {
+          "word": "WORM",
+          "color": "#ff4f9a"
+        },
+        null
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Grow, grow, little seed,",
+        "sun and water's all you need!",
+        "Up, up, reaching high,",
+        "grow, grow to the sky!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Pitter-patter, drip, drop, drip,",
+        "rain gives the seed a sip, sip, sip!",
+        "Here comes the sun, so warm and bright,",
+        "helping the seed grow day and night!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        {
+          "word": "RAIN",
+          "color": "#2fa8ff"
+        },
+        null,
+        {
+          "word": "SUN",
+          "color": "#ffc300"
+        },
+        null
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Grow, grow, little seed,",
+        "sun and water's all you need!",
+        "Up, up, reaching high,",
+        "grow, grow to the sky!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Look, a sprout, so small and green,",
+        "the tiniest leaves you've ever seen!",
+        "Then a bud, and then, surprise!",
+        "A pretty flower opens its eyes!"
+      ],
+      "focus": [
+        3,
+        4
+      ],
+      "words": [
+        {
+          "word": "SPROUT",
+          "color": "#3ec43e"
+        },
+        null,
+        null,
+        {
+          "word": "FLOWER",
+          "color": "#ff4f9a"
+        }
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Grow, grow, little seed,",
+        "sun and water's all you need!",
+        "Up, up, reaching high,",
+        "grow, grow to the sky!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Be a seed, curl up small,",
+        "now a sprout, pop up, that's all!",
+        "Now a stem, grow tall, tall, tall,",
+        "now a flower! Open up, and smile at all!"
+      ],
+      "words": [
+        {
+          "word": "SEED",
+          "color": "#b9773a"
+        },
+        {
+          "word": "SPROUT",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "STEM",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "FLOWER",
+          "color": "#ff4f9a"
+        }
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Grow, grow, little seed,",
+        "sun and water's all you need!",
+        "Up, up, reaching high,",
+        "grow, grow to the sky!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Grow, grow, little seed,",
+        "sun and water's all you need!",
+        "Up, up, reaching high,",
+        "grow, grow to the sky!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Grow, grow, hooray!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Little Seed, Grow, Grow!",
+    "shortTitle": "Little Seed, Grow! 🌱 How Plants Grow Song for Kids",
+    "longTitle": "Little Seed, Grow, Grow! 🌱🌸 How Plants Grow Song for Kids | Seed to Flower | Sunny Sprouts",
+    "hook": "🌱☀️💧🌸 Plant a little seed and watch it grow, grow, grow into a flower!",
+    "about": "Plant a tiny seed with Wiggly Worm, then Drippy Raindrop and Sunny Sun help it grow: seed, sprout, stem and flower! A gentle science song about how plants grow, with actions kids can do.",
+    "learn": [
+      "how plants grow: seed, sprout, stem, flower",
+      "plants need sun and water",
+      "gardening words",
+      "growing like a plant with actions"
+    ],
+    "tags": [
+      "plant song for kids",
+      "how plants grow",
+      "seed song",
+      "growing song for kids",
+      "flower song for kids",
+      "plant life cycle for kids",
+      "garden song for kids",
+      "science song for kids",
+      "spring song for kids",
+      "nature song",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#plantsong",
+      "#howplantsgrow",
+      "#kidssongs",
+      "#science"
+    ],
+    "playlist": "Learning Songs"
+  }
+}

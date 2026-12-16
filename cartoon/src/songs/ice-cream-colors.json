@@ -1,0 +1,268 @@
+{
+  "slug": "ice-cream-colors",
+  "id": "IceCreamColors",
+  "audio": "audio/ice-cream-colors.mp3",
+  "durationFrames": 4681,
+  "scene": "beach",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "sunny summer reggae-pop with steel drums"
+  ],
+  "title": {
+    "portrait": [
+      "Ice Cream",
+      "Colors!"
+    ],
+    "landscape": [
+      "Ice Cream Colors!"
+    ]
+  },
+  "outroText": "YUM!",
+  "cast": [
+    {
+      "kind": "conestrawberry",
+      "name": "Pinky Scoop",
+      "emoji": "🍓",
+      "about": "strawberry pink with a cherry"
+    },
+    {
+      "kind": "conechocolate",
+      "name": "Choco Scoop",
+      "emoji": "🍫",
+      "about": "chocolate brown with sprinkles"
+    },
+    {
+      "kind": "conevanilla",
+      "name": "Vanilla Vee",
+      "emoji": "🍦",
+      "about": "creamy vanilla white"
+    },
+    {
+      "kind": "conemint",
+      "name": "Minty Scoop",
+      "emoji": "🌿",
+      "about": "minty green with chips"
+    },
+    {
+      "kind": "coneblueberry",
+      "name": "Berry Blue",
+      "emoji": "🫐",
+      "about": "blueberry blue"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Pink, pink, strawberry pink,",
+        "the yummiest ice cream, don't you think?",
+        "Brown, brown, chocolate brown,",
+        "with sprinkles on top, all around!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        {
+          "word": "PINK",
+          "color": "#ff4f9a"
+        },
+        null,
+        {
+          "word": "BROWN",
+          "color": "#b9773a"
+        },
+        null
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Ice cream, ice cream, cold and sweet,",
+        "ice cream colors, what a treat!",
+        "Lick it, lick it, slow, slow, slow,",
+        "before it melts! Oh no, no, no!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "White, white, vanilla white,",
+        "creamy and cold, it's just right!",
+        "Scoop it, stack it, nice and tall,",
+        "don't you let the ice cream fall!"
+      ],
+      "focus": [
+        2
+      ],
+      "words": [
+        {
+          "word": "WHITE",
+          "color": "#e0b25a"
+        },
+        null,
+        null,
+        null
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Ice cream, ice cream, cold and sweet,",
+        "ice cream colors, what a treat!",
+        "Lick it, lick it, slow, slow, slow,",
+        "before it melts! Oh no, no, no!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Green, green, minty green,",
+        "the coolest ice cream you've ever seen!",
+        "Blue, blue, blueberry blue,",
+        "a yummy scoop for me and you!"
+      ],
+      "focus": [
+        3,
+        4
+      ],
+      "words": [
+        {
+          "word": "GREEN",
+          "color": "#3ec43e"
+        },
+        null,
+        {
+          "word": "BLUE",
+          "color": "#2fa8ff"
+        },
+        null
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Ice cream, ice cream, cold and sweet,",
+        "ice cream colors, what a treat!",
+        "Lick it, lick it, slow, slow, slow,",
+        "before it melts! Oh no, no, no!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "One scoop, yum!",
+        "Two scoops, yum, yum!",
+        "Three scoops, wow!",
+        "Oops, it fell! Uh-oh!"
+      ],
+      "words": [
+        {
+          "word": "1 SCOOP",
+          "color": "#ff4f9a"
+        },
+        {
+          "word": "2 SCOOPS",
+          "color": "#b9773a"
+        },
+        {
+          "word": "3 SCOOPS",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "OOPS!",
+          "color": "#ff3b3b"
+        }
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Ice cream, ice cream, cold and sweet,",
+        "ice cream colors, what a treat!",
+        "Lick it, lick it, slow, slow, slow,",
+        "before it melts! Oh no, no, no!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Ice cream, ice cream, cold and sweet,",
+        "ice cream colors, what a treat!",
+        "Lick it, lick it, slow, slow, slow,",
+        "before it melts! Oh no, no, no!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Ice cream, hooray!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Ice Cream Colors",
+    "shortTitle": "Ice Cream Colors 🍦 Colors Song for Kids",
+    "longTitle": "Ice Cream Colors 🍦🍓 Learn Colors Song for Kids | Pink, Brown, White, Green, Blue | Sunny Sprouts",
+    "hook": "🍦🍓🍫🌿🫐 Pink, brown, white, green and blue! Learn colors with yummy ice cream!",
+    "about": "A sweet summer song about ice cream colors and flavors: strawberry pink, chocolate brown, vanilla white, mint green and blueberry blue. Count the scoops, one, two, three, and catch them before they fall!",
+    "learn": [
+      "colors: pink, brown, white, green, blue",
+      "counting scoops: one, two, three",
+      "flavor words",
+      "sharing a treat"
+    ],
+    "tags": [
+      "colors song",
+      "learn colors",
+      "colors for kids",
+      "ice cream song",
+      "ice cream colors",
+      "color song for toddlers",
+      "learning colors for kids",
+      "summer song for kids",
+      "counting song",
+      "food song for kids",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#learncolors",
+      "#icecream",
+      "#kidssongs",
+      "#colors"
+    ],
+    "playlist": "Learning Songs"
+  }
+}

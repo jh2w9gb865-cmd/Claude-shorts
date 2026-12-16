@@ -1,0 +1,268 @@
+{
+  "slug": "little-band",
+  "id": "LittleBand",
+  "audio": "audio/little-band.mp3",
+  "durationFrames": 4681,
+  "scene": "stage",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "live band featuring drums, acoustic guitar, trumpet, piano and maracas"
+  ],
+  "title": {
+    "portrait": [
+      "Our Little",
+      "Band!"
+    ],
+    "landscape": [
+      "Our Little Band!"
+    ]
+  },
+  "outroText": "TA-DA!",
+  "cast": [
+    {
+      "kind": "drum",
+      "name": "Danny Drum",
+      "emoji": "🥁",
+      "about": "goes boom, boom, boom"
+    },
+    {
+      "kind": "guitar",
+      "name": "Gina Guitar",
+      "emoji": "🎸",
+      "about": "goes strum, strum, strum"
+    },
+    {
+      "kind": "trumpet",
+      "name": "Toby Trumpet",
+      "emoji": "🎺",
+      "about": "goes toot, toot, toot"
+    },
+    {
+      "kind": "piano",
+      "name": "Penny Piano",
+      "emoji": "🎹",
+      "about": "goes plink, plink, plink"
+    },
+    {
+      "kind": "maracas",
+      "name": "Max Maracas",
+      "emoji": "🪇",
+      "about": "goes shake, shake, shake"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The drum goes boom, boom, boom,",
+        "bang it loud across the room!",
+        "The guitar goes strum, strum, strum,",
+        "strum along and have some fun!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        {
+          "word": "DRUM",
+          "color": "#ff3b3b"
+        },
+        null,
+        {
+          "word": "GUITAR",
+          "color": "#ff8a1f"
+        },
+        null
+      ],
+      "delayMs": 1500
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "We're a little band, a happy band,",
+        "play along and clap your hands!",
+        "Boom, strum, toot, plink, shake,",
+        "what a happy sound we make!"
+      ],
+      "delayMs": 1500
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The trumpet goes toot, toot, toot,",
+        "shiny gold and oh so cute!",
+        "Blow it loud and blow it high,",
+        "toot, toot, toot up to the sky!"
+      ],
+      "focus": [
+        2
+      ],
+      "words": [
+        {
+          "word": "TRUMPET",
+          "color": "#ffc300"
+        },
+        null,
+        null,
+        null
+      ],
+      "delayMs": 1500
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "We're a little band, a happy band,",
+        "play along and clap your hands!",
+        "Boom, strum, toot, plink, shake,",
+        "what a happy sound we make!"
+      ],
+      "delayMs": 1500
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The piano goes plink, plink, plink,",
+        "black and white keys, what do you think?",
+        "Maracas go shake, shake, shake,",
+        "what a happy noise they make!"
+      ],
+      "focus": [
+        3,
+        4
+      ],
+      "words": [
+        {
+          "word": "PIANO",
+          "color": "#8e5bff"
+        },
+        null,
+        {
+          "word": "MARACAS",
+          "color": "#ff4f9a"
+        },
+        null
+      ],
+      "delayMs": 1500
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "We're a little band, a happy band,",
+        "play along and clap your hands!",
+        "Boom, strum, toot, plink, shake,",
+        "what a happy sound we make!"
+      ],
+      "delayMs": 1500
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Now play it loud! Boom, boom!",
+        "Now play it quiet... shh, shh...",
+        "Now play it fast, fast, fast!",
+        "And now play it slow... and slow..."
+      ],
+      "words": [
+        {
+          "word": "LOUD",
+          "color": "#ff3b3b"
+        },
+        {
+          "word": "QUIET",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "FAST",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "SLOW",
+          "color": "#8e5bff"
+        }
+      ],
+      "delayMs": 1500
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "We're a little band, a happy band,",
+        "play along and clap your hands!",
+        "Boom, strum, toot, plink, shake,",
+        "what a happy sound we make!"
+      ],
+      "delayMs": 1500
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "We're a little band, a happy band,",
+        "play along and clap your hands!",
+        "Boom, strum, toot, plink, shake,",
+        "what a happy sound we make!"
+      ],
+      "delayMs": 1500
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Take a bow!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Our Little Band",
+    "shortTitle": "Our Little Band 🥁 Musical Instruments Song for Kids",
+    "longTitle": "Our Little Band 🥁🎸🎺 Musical Instruments Song for Kids | Loud & Quiet, Fast & Slow | Sunny Sprouts",
+    "hook": "🥁🎸🎺🎹 Boom, strum, toot, plink, shake! Play along with our little band!",
+    "about": "Meet the instruments of our little band: Danny Drum, Gina Guitar, Toby Trumpet, Penny Piano and Max Maracas. Kids hear what each instrument sounds like and play along loud, quiet, fast and slow.",
+    "learn": [
+      "instrument names: drum, guitar, trumpet, piano, maracas",
+      "instrument sounds",
+      "loud and quiet, fast and slow",
+      "keeping the beat"
+    ],
+    "tags": [
+      "musical instruments song",
+      "instruments for kids",
+      "music song for kids",
+      "drum song",
+      "guitar song for kids",
+      "band song for kids",
+      "loud and quiet song",
+      "fast and slow song",
+      "music class songs",
+      "learn instruments",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#musicforkids",
+      "#instruments",
+      "#kidssongs",
+      "#band"
+    ],
+    "playlist": "Music & Party Songs"
+  }
+}

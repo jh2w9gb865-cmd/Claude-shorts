@@ -1,0 +1,257 @@
+{
+  "slug": "beep-beep",
+  "id": "BeepBeep",
+  "audio": "audio/beep-beep.mp3",
+  "durationFrames": 4681,
+  "scene": "city",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "playful pop with car horn, siren and train whistle sound effects"
+  ],
+  "title": {
+    "portrait": [
+      "Beep Beep,",
+      "Here We Go!"
+    ],
+    "landscape": [
+      "Beep Beep, Here We Go!"
+    ]
+  },
+  "outroText": "BEEP BEEP!",
+  "cast": [
+    {
+      "kind": "car",
+      "name": "Carly Car",
+      "emoji": "🚗",
+      "about": "zooms down the street"
+    },
+    {
+      "kind": "bus",
+      "name": "Billy Bus",
+      "emoji": "🚌",
+      "about": "takes the kids to school"
+    },
+    {
+      "kind": "firetruck",
+      "name": "Freddie Fire Truck",
+      "emoji": "🚒",
+      "about": "rushes to help with his ladder"
+    },
+    {
+      "kind": "train",
+      "name": "Tina Train",
+      "emoji": "🚂",
+      "about": "chugs along the track"
+    },
+    {
+      "kind": "airplane",
+      "name": "Avery Airplane",
+      "emoji": "✈️",
+      "about": "flies high in the sky"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The little red car goes beep, beep, beep,",
+        "zooming, zooming down the street!",
+        "The big yellow bus goes honk, honk, honk,",
+        "all aboard and ride along!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        {
+          "word": "CAR",
+          "color": "#ff3b3b"
+        },
+        null,
+        {
+          "word": "BUS",
+          "color": "#ffc300"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Beep, beep, here we go,",
+        "fast and slow, on the road!",
+        "Wheels and wings and whistles too,",
+        "let's go riding, me and you!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The fire truck goes nee-naw, nee-naw,",
+        "red and shiny, hear it roar!",
+        "Ladder up and water spray,",
+        "firefighters save the day!"
+      ],
+      "focus": [
+        2
+      ],
+      "words": [
+        {
+          "word": "FIRE TRUCK",
+          "color": "#ff3b3b"
+        },
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Beep, beep, here we go,",
+        "fast and slow, on the road!",
+        "Wheels and wings and whistles too,",
+        "let's go riding, me and you!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The choo-choo train goes choo, choo, choo,",
+        "chugging down the track for you!",
+        "The airplane flies up, up so high,",
+        "zoom, zoom, zoom across the sky!"
+      ],
+      "focus": [
+        3,
+        4
+      ],
+      "words": [
+        {
+          "word": "TRAIN",
+          "color": "#2fa8ff"
+        },
+        null,
+        {
+          "word": "AIRPLANE",
+          "color": "#8e5bff"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Beep, beep, here we go,",
+        "fast and slow, on the road!",
+        "Wheels and wings and whistles too,",
+        "let's go riding, me and you!"
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Red light, stop! Green light, go!",
+        "Yellow light means take it slow!",
+        "Buckle up and hold on tight,",
+        "everybody ready? Alright!"
+      ],
+      "words": [
+        {
+          "word": "STOP",
+          "color": "#ff3b3b"
+        },
+        {
+          "word": "SLOW",
+          "color": "#ffc300"
+        },
+        {
+          "word": "BUCKLE UP",
+          "color": "#2fa8ff"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Beep, beep, here we go,",
+        "fast and slow, on the road!",
+        "Wheels and wings and whistles too,",
+        "let's go riding, me and you!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Beep, beep, here we go,",
+        "fast and slow, on the road!",
+        "Wheels and wings and whistles too,",
+        "let's go riding, me and you!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Beep, beep, hooray!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Beep Beep, Here We Go!",
+    "shortTitle": "Beep Beep, Here We Go! 🚗 Vehicle Song for Kids",
+    "longTitle": "Beep Beep, Here We Go! 🚗🚌🚒 Vehicles Song for Kids | Cars, Trucks & Trains | Sunny Sprouts",
+    "hook": "🚗🚌🚒🚂✈️ Beep, beep, here we go! Ride along with the car, the bus, the fire truck, the train and the airplane!",
+    "about": "A zooming sing-along about vehicles and the sounds they make: beep, honk, nee-naw, choo-choo and zoom. Kids learn vehicle names and traffic lights: red means stop, green means go!",
+    "learn": [
+      "vehicle names: car, bus, fire truck, train, airplane",
+      "vehicle sounds",
+      "red light stop, green light go",
+      "buckling up for safety"
+    ],
+    "tags": [
+      "vehicles song",
+      "vehicle song for kids",
+      "cars song for kids",
+      "car song",
+      "bus song",
+      "fire truck song",
+      "train song for kids",
+      "airplane song",
+      "transportation song",
+      "vehicle sounds for kids",
+      "learn vehicles",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#vehiclesong",
+      "#carsforkids",
+      "#kidssongs",
+      "#firetruck"
+    ],
+    "playlist": "Vehicle Songs"
+  }
+}

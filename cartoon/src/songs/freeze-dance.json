@@ -1,0 +1,343 @@
+{
+  "slug": "freeze-dance",
+  "id": "FreezeDance",
+  "audio": "audio/freeze-dance.mp3",
+  "durationFrames": 4681,
+  "scene": "disco",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "funky disco dance groove",
+    "the music stops suddenly on every FREEZE, then starts again"
+  ],
+  "title": {
+    "portrait": [
+      "Dance and",
+      "FREEZE!"
+    ],
+    "landscape": [
+      "Dance and FREEZE!"
+    ]
+  },
+  "outroText": "FREEZE!",
+  "cast": [
+    {
+      "kind": "fox",
+      "name": "Felix Fox",
+      "emoji": "🦊",
+      "about": "has the fanciest moves"
+    },
+    {
+      "kind": "frog",
+      "name": "Hopper Frog",
+      "emoji": "🐸",
+      "about": "jumps the highest"
+    },
+    {
+      "kind": "penguin",
+      "name": "Pip Penguin",
+      "emoji": "🐧",
+      "about": "waddles to the beat"
+    },
+    {
+      "kind": "bunny",
+      "name": "Bonnie Bunny",
+      "emoji": "🐰",
+      "about": "spins and hops"
+    },
+    {
+      "kind": "bear",
+      "name": "Bruno Bear",
+      "emoji": "🐻",
+      "about": "stomps his big feet"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Wiggle your arms and wiggle your toes,",
+        "wiggle your tummy, wiggle your nose!",
+        "When the music stops, you stand so still...",
+        "FREEZE!"
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        null,
+        null,
+        null,
+        {
+          "word": "FREEZE!",
+          "color": "#2fa8ff"
+        }
+      ],
+      "freeze": [
+        3
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Dance, dance, everybody dance,",
+        "wiggle, jiggle, jump and prance!",
+        "Move your body all around,",
+        "and FREEZE! Don't make a sound!"
+      ],
+      "words": [
+        null,
+        null,
+        null,
+        {
+          "word": "FREEZE!",
+          "color": "#2fa8ff"
+        }
+      ],
+      "freeze": [
+        3
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Jump, jump, jump like a frog,",
+        "hop, hop, hop over a log!",
+        "When the music stops, don't move at all...",
+        "FREEZE!"
+      ],
+      "focus": [
+        1
+      ],
+      "words": [
+        {
+          "word": "JUMP",
+          "color": "#3ec43e"
+        },
+        null,
+        null,
+        {
+          "word": "FREEZE!",
+          "color": "#2fa8ff"
+        }
+      ],
+      "freeze": [
+        3
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Dance, dance, everybody dance,",
+        "wiggle, jiggle, jump and prance!",
+        "Move your body all around,",
+        "and FREEZE! Don't make a sound!"
+      ],
+      "words": [
+        null,
+        null,
+        null,
+        {
+          "word": "FREEZE!",
+          "color": "#2fa8ff"
+        }
+      ],
+      "freeze": [
+        3
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Waddle, waddle like a penguin,",
+        "side to side, now keep on goin'!",
+        "When the music stops, be a statue tall...",
+        "FREEZE!"
+      ],
+      "focus": [
+        2
+      ],
+      "words": [
+        {
+          "word": "WADDLE",
+          "color": "#3a2a4f"
+        },
+        null,
+        null,
+        {
+          "word": "FREEZE!",
+          "color": "#2fa8ff"
+        }
+      ],
+      "freeze": [
+        3
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Dance, dance, everybody dance,",
+        "wiggle, jiggle, jump and prance!",
+        "Move your body all around,",
+        "and FREEZE! Don't make a sound!"
+      ],
+      "words": [
+        null,
+        null,
+        null,
+        {
+          "word": "FREEZE!",
+          "color": "#2fa8ff"
+        }
+      ],
+      "freeze": [
+        3
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Bunny hops and spins around,",
+        "bear goes stomping on the ground!",
+        "Now in slow motion, slow, slow, slow...",
+        "FREEZE!"
+      ],
+      "focus": [
+        3,
+        4
+      ],
+      "words": [
+        {
+          "word": "SPIN",
+          "color": "#ff4f9a"
+        },
+        {
+          "word": "STOMP",
+          "color": "#b9773a"
+        },
+        {
+          "word": "SLOW...",
+          "color": "#8e5bff"
+        },
+        {
+          "word": "FREEZE!",
+          "color": "#2fa8ff"
+        }
+      ],
+      "freeze": [
+        3
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Dance, dance, everybody dance,",
+        "wiggle, jiggle, jump and prance!",
+        "Move your body all around,",
+        "and FREEZE! Don't make a sound!"
+      ],
+      "words": [
+        null,
+        null,
+        null,
+        {
+          "word": "FREEZE!",
+          "color": "#2fa8ff"
+        }
+      ],
+      "freeze": [
+        3
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Dance, dance, everybody dance,",
+        "wiggle, jiggle, jump and prance!",
+        "Move your body all around,",
+        "and FREEZE! Don't make a sound!"
+      ],
+      "words": [
+        null,
+        null,
+        null,
+        {
+          "word": "FREEZE!",
+          "color": "#2fa8ff"
+        }
+      ],
+      "freeze": [
+        3
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "And FREEZE! Hooray!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Dance and FREEZE!",
+    "shortTitle": "Dance and FREEZE! 🧊 Freeze Dance Song for Kids",
+    "longTitle": "Dance and FREEZE! 🧊💃 Freeze Dance Song for Kids | Movement Game Song | Sunny Sprouts",
+    "hook": "💃🕺 Dance, dance, dance… and FREEZE! Can you stand still like a statue?",
+    "about": "A freeze dance game song! Wiggle with Felix Fox, jump with Hopper Frog, waddle with Pip Penguin, spin with Bonnie Bunny and stomp with Bruno Bear. When the music says FREEZE, everybody stops! Great for brain breaks and listening skills.",
+    "learn": [
+      "listening and self-control",
+      "freeze dance game",
+      "big body movements",
+      "following directions"
+    ],
+    "tags": [
+      "freeze dance",
+      "freeze dance song",
+      "freeze dance for kids",
+      "dance song for kids",
+      "movement songs for kids",
+      "brain break songs",
+      "action songs for kids",
+      "kids dance party",
+      "listening game for kids",
+      "gross motor song",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#freezedance",
+      "#dancesong",
+      "#kidssongs",
+      "#brainbreak"
+    ],
+    "playlist": "Dance & Movement Songs"
+  }
+}

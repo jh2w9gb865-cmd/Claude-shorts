@@ -1,0 +1,271 @@
+{
+  "slug": "pancake-breakfast",
+  "id": "PancakeBreakfast",
+  "audio": "audio/pancake-breakfast.mp3",
+  "durationFrames": 4681,
+  "scene": "kitchen",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "playful breakfast swing with bouncy piano and kitchen sound effects"
+  ],
+  "title": {
+    "portrait": [
+      "Pancake",
+      "Breakfast!"
+    ],
+    "landscape": [
+      "Pancake Breakfast!"
+    ]
+  },
+  "outroText": "YUM!",
+  "cast": [
+    {
+      "kind": "egg",
+      "name": "Eggy Egg",
+      "emoji": "🥚",
+      "about": "cracks into the bowl"
+    },
+    {
+      "kind": "milk",
+      "name": "Molly Milk",
+      "emoji": "🥛",
+      "about": "pours in with a splash"
+    },
+    {
+      "kind": "butter",
+      "name": "Buttercup Butter",
+      "emoji": "🧈",
+      "about": "sizzles in the pan"
+    },
+    {
+      "kind": "pancake",
+      "name": "Patty Pancake",
+      "emoji": "🥞",
+      "about": "flips up high"
+    },
+    {
+      "kind": "strawberry",
+      "name": "Stella Strawberry",
+      "emoji": "🍓",
+      "about": "sweet on top"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "First crack an egg, crack, crack, crack,",
+        "into the bowl and don't look back!",
+        "Pour the milk, splash, splash, splash,",
+        "stir it, stir it in a flash!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        {
+          "word": "EGG",
+          "color": "#e0b25a"
+        },
+        null,
+        {
+          "word": "MILK",
+          "color": "#2fa8ff"
+        },
+        null
+      ],
+      "delayMs": 2500
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Pancakes, pancakes, flip them high,",
+        "up, up, up into the sky!",
+        "Catch them, stack them, one, two, three,",
+        "pancakes for you and pancakes for me!"
+      ],
+      "delayMs": 2500
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Butter in the pan goes sizzle, sizzle,",
+        "pour the batter, drip and drizzle!",
+        "Wait for bubbles, pop, pop, pop,",
+        "now it's ready, flip! Don't stop!"
+      ],
+      "focus": [
+        2
+      ],
+      "words": [
+        {
+          "word": "BUTTER",
+          "color": "#ffc300"
+        },
+        null,
+        {
+          "word": "BUBBLES",
+          "color": "#2fa8ff"
+        },
+        null
+      ],
+      "delayMs": 2500
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Pancakes, pancakes, flip them high,",
+        "up, up, up into the sky!",
+        "Catch them, stack them, one, two, three,",
+        "pancakes for you and pancakes for me!"
+      ],
+      "delayMs": 2500
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Add some strawberries, red and sweet,",
+        "a drizzle of syrup, what a treat!",
+        "Grab a fork and take a bite,",
+        "pancake breakfast, what a delight!"
+      ],
+      "focus": [
+        3,
+        4
+      ],
+      "words": [
+        {
+          "word": "STRAWBERRIES",
+          "color": "#ff3b3b"
+        },
+        {
+          "word": "SYRUP",
+          "color": "#b9773a"
+        },
+        null,
+        null
+      ],
+      "delayMs": 2500
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Pancakes, pancakes, flip them high,",
+        "up, up, up into the sky!",
+        "Catch them, stack them, one, two, three,",
+        "pancakes for you and pancakes for me!"
+      ],
+      "delayMs": 2500
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Crack! Crack, crack!",
+        "Pour! Splash, splash!",
+        "Stir! Round and round!",
+        "Flip! Wheee!"
+      ],
+      "words": [
+        {
+          "word": "CRACK",
+          "color": "#e0b25a"
+        },
+        {
+          "word": "POUR",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "STIR",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "FLIP!",
+          "color": "#ff8a1f"
+        }
+      ],
+      "delayMs": 2500
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Pancakes, pancakes, flip them high,",
+        "up, up, up into the sky!",
+        "Catch them, stack them, one, two, three,",
+        "pancakes for you and pancakes for me!"
+      ],
+      "delayMs": 2500
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Pancakes, pancakes, flip them high,",
+        "up, up, up into the sky!",
+        "Catch them, stack them, one, two, three,",
+        "pancakes for you and pancakes for me!"
+      ],
+      "delayMs": 2500
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Yum, yum, hooray!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Pancake Breakfast",
+    "shortTitle": "Pancake Breakfast 🥞 Cooking Song for Kids",
+    "longTitle": "Pancake Breakfast 🥞🍓 Cooking Song for Kids | Let's Make Pancakes! | Sunny Sprouts",
+    "hook": "🥚🥛🧈🥞🍓 Crack, pour, stir and FLIP! Let's make pancakes together!",
+    "about": "Let's cook breakfast! Eggy Egg, Molly Milk and Buttercup Butter help make Patty Pancake, and Stella Strawberry goes on top. Kids learn the steps of a recipe in order: crack, pour, stir, cook and flip!",
+    "learn": [
+      "the order of steps in a recipe",
+      "kitchen words: crack, pour, stir, flip",
+      "breakfast foods",
+      "counting to three"
+    ],
+    "tags": [
+      "pancake song",
+      "cooking song for kids",
+      "breakfast song for kids",
+      "food song for kids",
+      "making pancakes",
+      "kitchen song for kids",
+      "pretend play cooking",
+      "recipe song for kids",
+      "morning song for kids",
+      "pancakes for kids",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#pancakes",
+      "#cookingforkids",
+      "#kidssongs",
+      "#breakfast"
+    ],
+    "playlist": "Healthy Habits Songs"
+  }
+}

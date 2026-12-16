@@ -1,0 +1,269 @@
+{
+  "slug": "opposites",
+  "id": "Opposites",
+  "audio": "audio/opposites.mp3",
+  "durationFrames": 4681,
+  "scene": "meadow",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "bouncy piano and claps",
+    "playful"
+  ],
+  "title": {
+    "portrait": [
+      "Big and Small",
+      "Opposites!"
+    ],
+    "landscape": [
+      "Big and Small, Opposites!"
+    ]
+  },
+  "outroText": "HOORAY!",
+  "cast": [
+    {
+      "kind": "elephant",
+      "name": "Ella Elephant",
+      "emoji": "🐘",
+      "about": "is very, very big"
+    },
+    {
+      "kind": "mouse",
+      "name": "Mimi Mouse",
+      "emoji": "🐭",
+      "about": "is tiny and quick"
+    },
+    {
+      "kind": "bunny",
+      "name": "Bounce Bunny",
+      "emoji": "🐰",
+      "about": "hops super fast"
+    },
+    {
+      "kind": "turtle",
+      "name": "Tucker Turtle",
+      "emoji": "🐢",
+      "about": "walks slow and steady"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The elephant is big, big, big!",
+        "The mouse is small, so small and quick!",
+        "Big and small, small and big,",
+        "let's all dance a happy jig!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        {
+          "word": "BIG",
+          "color": "#8e5bff"
+        },
+        {
+          "word": "SMALL",
+          "color": "#ff4f9a"
+        },
+        null,
+        null
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Opposites, opposites,",
+        "up and down and in and out!",
+        "Opposites, opposites,",
+        "whisper soft and shout it out!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The bunny hops so fast, fast, fast!",
+        "The turtle's slow, but he gets there at last!",
+        "Fast and slow, slow and fast,",
+        "everybody has a blast!"
+      ],
+      "focus": [
+        2,
+        3
+      ],
+      "words": [
+        {
+          "word": "FAST",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "SLOW",
+          "color": "#2fa8ff"
+        },
+        null,
+        null
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Opposites, opposites,",
+        "up and down and in and out!",
+        "Opposites, opposites,",
+        "whisper soft and shout it out!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Hands go up, now hands go down,",
+        "turn a smile into a frown!",
+        "Open your eyes, now close them tight,",
+        "say good morning, say good night!"
+      ],
+      "words": [
+        {
+          "word": "UP · DOWN",
+          "color": "#ff8a1f"
+        },
+        {
+          "word": "HAPPY · SAD",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "OPEN · CLOSED",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "DAY · NIGHT",
+          "color": "#8e5bff"
+        }
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Opposites, opposites,",
+        "up and down and in and out!",
+        "Opposites, opposites,",
+        "whisper soft and shout it out!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Hot like the sun! Ouch!",
+        "Cold like the snow! Brrr!",
+        "Wet like the rain! Splash!",
+        "Dry like the sand! Ahh!"
+      ],
+      "words": [
+        {
+          "word": "HOT",
+          "color": "#ff8a1f"
+        },
+        {
+          "word": "COLD",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "WET",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "DRY",
+          "color": "#ffc300"
+        }
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Opposites, opposites,",
+        "up and down and in and out!",
+        "Opposites, opposites,",
+        "whisper soft and shout it out!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Opposites, opposites,",
+        "up and down and in and out!",
+        "Opposites, opposites,",
+        "whisper soft and shout it out!"
+      ],
+      "delayMs": 2000
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Opposites, hooray!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Big and Small, Opposites!",
+    "shortTitle": "Big and Small 🐘🐭 Opposites Song for Kids",
+    "longTitle": "Big and Small 🐘🐭 Opposites Song for Kids | Fast & Slow, Up & Down, Hot & Cold | Sunny Sprouts",
+    "hook": "🐘🐭🐰🐢 Big and small, fast and slow, up and down! Let's learn opposites!",
+    "about": "Ella Elephant is big, Mimi Mouse is small, Bounce Bunny is fast and Tucker Turtle is slow. A playful action song that teaches opposites: big and small, fast and slow, up and down, open and closed, hot and cold, wet and dry.",
+    "learn": [
+      "opposites: big and small, fast and slow",
+      "up and down, open and closed, day and night",
+      "hot and cold, wet and dry",
+      "describing words"
+    ],
+    "tags": [
+      "opposites song",
+      "opposites for kids",
+      "big and small song",
+      "fast and slow song",
+      "learn opposites",
+      "opposite words for kids",
+      "preschool learning",
+      "vocabulary for kids",
+      "toddler learning song",
+      "action song for kids",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#opposites",
+      "#learningsongs",
+      "#kidssongs",
+      "#preschool"
+    ],
+    "playlist": "Learning Songs"
+  }
+}
