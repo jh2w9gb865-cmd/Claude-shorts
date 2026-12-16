@@ -10,8 +10,10 @@ gen)
     [ -f "songs/$s.mp3" ] && continue
     for try in 1 2; do python3 -I tools/song.py generate "$s" && break; sleep 20; done
   done ;;
-render)
+render|some)
+  left="${2:-99}"
   for s in $SLUGS; do
+    [ "$left" -le 0 ] && break
     P="publishing/$s"
     [ -f "$P/$s-16x9-phone.mp4" ] && continue
     while [ ! -f "songs/$s.mp3" ]; do sleep 30; done
@@ -19,6 +21,7 @@ render)
     bash tools/render_song.sh "$s" || { echo "FAIL $s"; continue; }
     ffmpeg -v error -y -i "$P/$s-short.mp4" -c:v libx264 -preset slow -crf 24 -maxrate 3M -bufsize 6M -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "$P/$s-short-phone.mp4"
     ffmpeg -v error -y -i "$P/$s-16x9.mp4" -vf scale=1280:720 -c:v libx264 -preset slow -crf 24 -maxrate 2M -bufsize 4M -profile:v high -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart "$P/$s-16x9-phone.mp4"
+    left=$((left - 1))
     echo "READY $s $(date +%H:%M) $(du -h "$P/$s-short-phone.mp4" "$P/$s-16x9-phone.mp4" | awk '{print $1}' | tr '\n' ' ')"
   done ;;
 esac

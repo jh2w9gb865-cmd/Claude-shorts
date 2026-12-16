@@ -38,7 +38,7 @@ export type SongSpec = {
   sky?: SkyTheme;
   mood?: "party" | "calm";
   title: { portrait: string[]; landscape: string[] };
-  cast: { kind: string; name: string; about: string }[];
+  cast: { kind: string; name: string; about: string; scale?: number }[];
   sections: Section[];
   outroText?: string;
 };
@@ -81,12 +81,12 @@ const spots = (spec: SongSpec, wide: boolean): Spot[] => {
   const n = spec.cast.length;
   const sizeFor = (kind: string, target: number, slot = 1e9) => {
     const e = CHARACTERS[kind];
-    return Math.min(1.5, target / (e?.height ?? 350), (slot * 0.98) / (e?.width ?? 1e9));
+    return Math.min(1.5, target / (e?.height ?? 350), e?.width ? (slot * 0.98) / e.width : 1.5);
   };
   if (wide) {
     const target = n <= 3 ? 430 : n === 4 ? 410 : n === 5 ? 380 : n === 6 ? 340 : 300;
     const span = n <= 3 ? 1200 : 1680;
-    return spec.cast.map((c, i) => ({ x: 960 - span / 2 + (i + 0.5) * (span / n), y: 1010, size: sizeFor(c.kind, target, span / n) }));
+    return spec.cast.map((c, i) => ({ x: 960 - span / 2 + (i + 0.5) * (span / n), y: 1010, size: sizeFor(c.kind, target, span / n) * (c.scale ?? 1) }));
   }
   if (n <= 3) {
     return spec.cast.map((c, i) => ({ x: (i + 0.5) * (1080 / n), y: 1740, size: sizeFor(c.kind, 500, 1080 / n) }));
@@ -97,7 +97,7 @@ const spots = (spec: SongSpec, wide: boolean): Spot[] => {
     const k = isBack ? back : n - back;
     const j = isBack ? i : i - back;
     const target = k >= 4 ? 330 : isBack ? 400 : 430;
-    return { x: (j + 0.5) * (1080 / k), y: isBack ? 1330 : 1770, size: sizeFor(c.kind, target, 1080 / k) };
+    return { x: (j + 0.5) * (1080 / k), y: isBack ? 1330 : 1770, size: sizeFor(c.kind, target, 1080 / k) * (c.scale ?? 1) };
   });
 };
 

@@ -25,13 +25,15 @@
       "kind": "elephant",
       "name": "Ella Elephant",
       "emoji": "🐘",
-      "about": "is very, very big"
+      "about": "is very, very big",
+      "scale": 1.3
     },
     {
       "kind": "mouse",
       "name": "Mimi Mouse",
       "emoji": "🐭",
-      "about": "is tiny and quick"
+      "about": "is tiny and quick",
+      "scale": 0.55
     },
     {
       "kind": "bunny",
