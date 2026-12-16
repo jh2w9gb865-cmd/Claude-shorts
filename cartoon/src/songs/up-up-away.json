@@ -1,0 +1,265 @@
+{
+  "slug": "up-up-away",
+  "id": "UpUpAway",
+  "audio": "audio/up-up-away.mp3",
+  "durationFrames": 4681,
+  "scene": "city",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "soaring upbeat pop with whooshing wind and airplane sound effects",
+    "light and airy"
+  ],
+  "title": {
+    "portrait": [
+      "Up, Up",
+      "and Away!"
+    ],
+    "landscape": [
+      "Up, Up and Away!"
+    ]
+  },
+  "outroText": "WHEEE!",
+  "cast": [
+    {
+      "kind": "airplane",
+      "name": "Avery Airplane",
+      "emoji": "✈️",
+      "about": "zooms above the clouds"
+    },
+    {
+      "kind": "balloon",
+      "name": "Bobby Balloon",
+      "emoji": "🎈",
+      "about": "floats wherever the wind blows"
+    },
+    {
+      "kind": "butterfly",
+      "name": "Flutter Butterfly",
+      "emoji": "🦋",
+      "about": "flaps her rainbow wings"
+    },
+    {
+      "kind": "parrot",
+      "name": "Polly Parrot",
+      "emoji": "🦜",
+      "about": "flies and talks in bright colors"
+    },
+    {
+      "kind": "rocket",
+      "name": "Rory Rocket",
+      "emoji": "🚀",
+      "about": "blasts all the way to space"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The airplane zooms above the town,",
+        "up, up high and round and round!",
+        "The red balloon floats light and free,",
+        "wave hello and fly with me!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        {
+          "word": "AIRPLANE",
+          "color": "#2fa8ff"
+        },
+        null,
+        {
+          "word": "BALLOON",
+          "color": "#ff3b3b"
+        },
+        null
+      ],
+      "scene": "city"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Up, up and away we go,",
+        "flying high and flying low!",
+        "Spread your wings and touch the sky,",
+        "everybody, let's go fly!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The butterfly goes flap, flap, flap,",
+        "over flowers, then she naps!",
+        "The parrot flies from tree to tree,",
+        "squawk, squawk, hello! Copy me!"
+      ],
+      "focus": [
+        2,
+        3
+      ],
+      "words": [
+        {
+          "word": "FLAP",
+          "color": "#ff4f9a"
+        },
+        null,
+        {
+          "word": "PARROT",
+          "color": "#3ec43e"
+        },
+        null
+      ],
+      "scene": "garden"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Up, up and away we go,",
+        "flying high and flying low!",
+        "Spread your wings and touch the sky,",
+        "everybody, let's go fly!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Here comes the rocket, big and loud,",
+        "zooming past the fluffy clouds!",
+        "Five, four, three, two, one, go!",
+        "Wave goodbye to the world below!"
+      ],
+      "focus": [
+        4
+      ],
+      "words": [
+        {
+          "word": "ROCKET",
+          "color": "#ff8a1f"
+        },
+        null,
+        {
+          "word": "GO!",
+          "color": "#3ec43e"
+        },
+        null
+      ],
+      "scene": "space",
+      "sky": "night"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Up, up and away we go,",
+        "flying high and flying low!",
+        "Spread your wings and touch the sky,",
+        "everybody, let's go fly!"
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Arms out wide, like airplane wings!",
+        "Float so soft like balloon strings!",
+        "Flap, flap, flap, now flutter by,",
+        "jump up high and touch the sky!"
+      ],
+      "words": [
+        {
+          "word": "WINGS",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "FLOAT",
+          "color": "#ff3b3b"
+        },
+        {
+          "word": "FLAP",
+          "color": "#ff4f9a"
+        },
+        {
+          "word": "JUMP",
+          "color": "#ffc300"
+        }
+      ],
+      "scene": "city"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Up, up and away we go,",
+        "flying high and flying low!",
+        "Spread your wings and touch the sky,",
+        "everybody, let's go fly!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Up, up and away we go,",
+        "flying high and flying low!",
+        "Spread your wings and touch the sky,",
+        "everybody, let's go fly!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Up, up and away!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Up, Up and Away!",
+    "shortTitle": "Up, Up and Away! ✈️ Things That Fly Song for Kids",
+    "longTitle": "Up, Up and Away! ✈️🎈🦋 Things That Fly Song for Kids | Airplane, Balloon, Rocket | Sunny Sprouts",
+    "hook": "✈️🎈🦋🦜🚀 Zoom, float, flap and blast off! What can fly up in the sky?",
+    "about": "Fly up high with Avery Airplane, Bobby Balloon, Flutter Butterfly, Polly Parrot and Rory Rocket.",
+    "learn": [
+      "things that fly: airplane, balloon, butterfly, parrot, rocket",
+      "high and low",
+      "counting down from five",
+      "moving arms like wings"
+    ],
+    "tags": [
+      "things that fly song",
+      "flying song for kids",
+      "airplane song",
+      "balloon song",
+      "rocket song for kids",
+      "sky song for kids",
+      "butterfly song",
+      "high and low for kids",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#thingsthatfly",
+      "#airplanesong",
+      "#kidssongs"
+    ],
+    "playlist": "Vehicle Songs"
+  }
+}

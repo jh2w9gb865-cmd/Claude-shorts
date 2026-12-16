@@ -1,0 +1,262 @@
+{
+  "slug": "sharing-is-caring",
+  "id": "SharingIsCaring",
+  "audio": "audio/sharing-is-caring.mp3",
+  "durationFrames": 4681,
+  "scene": "playroom",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "sweet bouncy pop with ukulele, glockenspiel and hand claps",
+    "warm and friendly"
+  ],
+  "title": {
+    "portrait": [
+      "Sharing Is",
+      "Caring!"
+    ],
+    "landscape": [
+      "Sharing Is Caring!"
+    ]
+  },
+  "outroText": "SHARE!",
+  "cast": [
+    {
+      "kind": "bunny",
+      "name": "Bonnie Bunny",
+      "emoji": "🐰",
+      "about": "shares her yummy carrots"
+    },
+    {
+      "kind": "bear",
+      "name": "Benji Bear",
+      "emoji": "🐻",
+      "about": "learns to take turns with his ball"
+    },
+    {
+      "kind": "puppy",
+      "name": "Pepper Puppy",
+      "emoji": "🐶",
+      "about": "shares his favorite toy"
+    },
+    {
+      "kind": "kitten",
+      "name": "Mittens Kitten",
+      "emoji": "🐱",
+      "about": "loves to share her crayons"
+    },
+    {
+      "kind": "hamster",
+      "name": "Hammy Hamster",
+      "emoji": "🐹",
+      "about": "shares his snacks with friends"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 6000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Bonnie has a carrot, crunchy and sweet,",
+        "she breaks it in two for a friend to eat!",
+        "One for you and one for me,",
+        "sharing makes us happy, see?"
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        {
+          "word": "SHARE",
+          "color": "#ff8a1f"
+        },
+        null,
+        {
+          "word": "ONE FOR YOU",
+          "color": "#ff4f9a"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Sharing is caring, sharing is fun,",
+        "there's enough for everyone!",
+        "Take a turn and give a turn,",
+        "sharing is the thing we learn!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Benji has a ball, he wants to play,",
+        "but Pepper wants a turn today!",
+        "You go first and then it's mine,",
+        "taking turns works out just fine!"
+      ],
+      "focus": [
+        1,
+        2
+      ],
+      "words": [
+        {
+          "word": "BALL",
+          "color": "#ff3b3b"
+        },
+        null,
+        {
+          "word": "TAKE TURNS",
+          "color": "#2fa8ff"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Sharing is caring, sharing is fun,",
+        "there's enough for everyone!",
+        "Take a turn and give a turn,",
+        "sharing is the thing we learn!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Mittens has crayons, red and blue,",
+        "she says, here, you can draw too!",
+        "Hammy shares his snacks around,",
+        "the happiest friends in all the town!"
+      ],
+      "focus": [
+        3,
+        4
+      ],
+      "words": [
+        {
+          "word": "CRAYONS",
+          "color": "#8e5bff"
+        },
+        null,
+        {
+          "word": "SNACKS",
+          "color": "#ffc300"
+        },
+        null
+      ],
+      "scene": "party"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Sharing is caring, sharing is fun,",
+        "there's enough for everyone!",
+        "Take a turn and give a turn,",
+        "sharing is the thing we learn!"
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "My turn! Your turn!",
+        "Let's play together, yes we can!",
+        "Give a hug and hold a hand,",
+        "we're the best friends in the land!"
+      ],
+      "words": [
+        {
+          "word": "MY TURN",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "YOUR TURN",
+          "color": "#ff4f9a"
+        },
+        {
+          "word": "HUG",
+          "color": "#ff3b3b"
+        },
+        {
+          "word": "FRIENDS",
+          "color": "#3ec43e"
+        }
+      ],
+      "scene": "playroom"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Sharing is caring, sharing is fun,",
+        "there's enough for everyone!",
+        "Take a turn and give a turn,",
+        "sharing is the thing we learn!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Sharing is caring, sharing is fun,",
+        "there's enough for everyone!",
+        "Take a turn and give a turn,",
+        "sharing is the thing we learn!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Sharing is caring!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Sharing Is Caring",
+    "shortTitle": "Sharing Is Caring 🤝 Sharing Song for Kids",
+    "longTitle": "Sharing Is Caring 🤝🐰🐻 Sharing & Taking Turns Song for Kids | Kindness Song | Sunny Sprouts",
+    "hook": "🐰🐻🐶🐱🐹 One for you and one for me! Sharing makes us happy!",
+    "about": "Bonnie Bunny, Benji Bear, Pepper Puppy, Mittens Kitten and Hammy Hamster learn to share and take turns.",
+    "learn": [
+      "sharing with friends",
+      "taking turns",
+      "saying 'your turn' and 'my turn'",
+      "kindness and friendship"
+    ],
+    "tags": [
+      "sharing song for kids",
+      "sharing is caring",
+      "taking turns song",
+      "kindness song for kids",
+      "friendship song for kids",
+      "good manners for kids",
+      "social skills for kids",
+      "preschool social emotional",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#sharingiscaring",
+      "#kindness",
+      "#kidssongs"
+    ],
+    "playlist": "Good Manners & Feelings"
+  }
+}

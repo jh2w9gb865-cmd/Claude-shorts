@@ -36,6 +36,8 @@ import bundleUp from "./bundle-up.json";
 import fourSeasons from "./four-seasons.json";
 import monsterDance from "./monster-dance.json";
 import abcParade from "./abc-parade.json";
+import upUpAway from "./up-up-away.json";
+import sharingIsCaring from "./sharing-is-caring.json";
 
 /** Every song made with the engine. Add new specs here. */
 export const SONGS: SongSpec[] = [
@@ -76,4 +78,6 @@ export const SONGS: SongSpec[] = [
   fourSeasons as SongSpec,
   monsterDance as SongSpec,
   abcParade as SongSpec,
+  upUpAway as SongSpec,
+  sharingIsCaring as SongSpec,
 ];

@@ -2,7 +2,7 @@
 # Second song batch. gen: make missing songs (one ElevenLabs request each). render: full package + phone copies.
 set -uo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-SLUGS="beep-beep jungle-jamboree busy-bugs blast-off little-band opposites pet-friends little-seed party-time freeze-dance pancake-breakfast dig-dig-diggers feelings ice-cream-colors stop-look-listen magic-words bundle-up four-seasons monster-dance abc-parade"
+SLUGS="${SLUGS:-beep-beep jungle-jamboree busy-bugs blast-off little-band opposites pet-friends little-seed party-time freeze-dance pancake-breakfast dig-dig-diggers feelings ice-cream-colors stop-look-listen magic-words bundle-up four-seasons monster-dance abc-parade}"
 cd "$ROOT"
 case "$1" in
 gen)
