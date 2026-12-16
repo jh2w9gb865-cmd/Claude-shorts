@@ -22,6 +22,11 @@ export type Section = {
   weather?: "rain" | "snow" | "wind" | "sun";
   /** the vocals of this section start this many ms late (lines are spread over the rest) */
   delayMs?: number;
+  /** switch the background for this section (e.g. seasons) */
+  scene?: SceneKind;
+  sky?: SkyTheme;
+  /** line indices during which everybody freezes (freeze-dance game) */
+  freeze?: number[];
 };
 
 export type SongSpec = {
@@ -74,14 +79,17 @@ type Spot = { x: number; y: number; size: number };
 
 const spots = (spec: SongSpec, wide: boolean): Spot[] => {
   const n = spec.cast.length;
-  const sizeFor = (kind: string, target: number) => Math.min(1.5, target / (CHARACTERS[kind]?.height ?? 350));
+  const sizeFor = (kind: string, target: number, slot = 1e9) => {
+    const e = CHARACTERS[kind];
+    return Math.min(1.5, target / (e?.height ?? 350), (slot * 0.98) / (e?.width ?? 1e9));
+  };
   if (wide) {
     const target = n <= 3 ? 430 : n === 4 ? 410 : n === 5 ? 380 : n === 6 ? 340 : 300;
     const span = n <= 3 ? 1200 : 1680;
-    return spec.cast.map((c, i) => ({ x: 960 - span / 2 + (i + 0.5) * (span / n), y: 1010, size: sizeFor(c.kind, target) }));
+    return spec.cast.map((c, i) => ({ x: 960 - span / 2 + (i + 0.5) * (span / n), y: 1010, size: sizeFor(c.kind, target, span / n) }));
   }
   if (n <= 3) {
-    return spec.cast.map((c, i) => ({ x: (i + 0.5) * (1080 / n), y: 1740, size: sizeFor(c.kind, 500) }));
+    return spec.cast.map((c, i) => ({ x: (i + 0.5) * (1080 / n), y: 1740, size: sizeFor(c.kind, 500, 1080 / n) }));
   }
   const back = Math.ceil(n / 2);
   return spec.cast.map((c, i) => {
@@ -89,11 +97,38 @@ const spots = (spec: SongSpec, wide: boolean): Spot[] => {
     const k = isBack ? back : n - back;
     const j = isBack ? i : i - back;
     const target = k >= 4 ? 330 : isBack ? 400 : 430;
-    return { x: (j + 0.5) * (1080 / k), y: isBack ? 1330 : 1770, size: sizeFor(c.kind, target) };
+    return { x: (j + 0.5) * (1080 / k), y: isBack ? 1330 : 1770, size: sizeFor(c.kind, target, 1080 / k) };
   });
 };
 
 /* ---------- characters ---------- */
+
+/** During a "freeze" line everybody holds the pose of the line's first frame. */
+const frozenFrame = (tl: Timed[], frame: number) => {
+  for (const s of tl) {
+    if (!s.freeze || frame < s.from || frame >= s.to) continue;
+    for (const i of s.freeze) {
+      const l = s.lineTimes[i];
+      if (l && frame >= l.from + 6 && frame < l.to) return l.from + 6;
+    }
+  }
+  return frame;
+};
+
+const Ice: React.FC<{ x: number; y: number; h: number }> = ({ x, y, h }) => {
+  const frame = useCurrentFrame();
+  return (
+    <g opacity={0.9}>
+      {[0, 1, 2, 3].map((i) => {
+        const a = i * 1.7 + frame * 0.05;
+        const px = x + Math.cos(a) * h * 0.45;
+        const py = y - h * 0.55 + Math.sin(a * 1.3) * h * 0.45;
+        const s = 0.6 + 0.4 * Math.abs(Math.sin(frame * 0.2 + i));
+        return <path key={i} d={`M ${px} ${py - 22 * s} L ${px + 6 * s} ${py - 6 * s} L ${px + 22 * s} ${py} L ${px + 6 * s} ${py + 6 * s} L ${px} ${py + 22 * s} L ${px - 6 * s} ${py + 6 * s} L ${px - 22 * s} ${py} L ${px - 6 * s} ${py - 6 * s} Z`} fill="#e6f8ff" stroke="#5ac8fa" strokeWidth={3} />;
+      })}
+    </g>
+  );
+};
 
 const Singer: React.FC<{ kind: string; spot: Spot; enterAt: number; phase: number; tl: Timed[]; idx: number; calm: boolean; heyAt: number }> = ({
   kind,
@@ -105,8 +140,10 @@ const Singer: React.FC<{ kind: string; spot: Spot; enterAt: number; phase: numbe
   calm,
   heyAt,
 }) => {
-  const frame = useCurrentFrame();
+  const real = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const frame = frozenFrame(tl, real);
+  const iced = frame !== real;
   if (frame < enterAt) return null;
   const entry = CHARACTERS[kind];
   if (!entry) return null;
@@ -121,6 +158,8 @@ const Singer: React.FC<{ kind: string; spot: Spot; enterAt: number; phase: numbe
     if (!sec) return 0;
     return on ? Math.min(interpolate(frame, [sec.from, sec.from + 6], [0, 1], clamp), interpolate(frame, [sec.to - 6, sec.to], [1, 0], clamp)) : 0;
   };
+  const spotOn = !!sec && !!sec.focus && sec.kind !== "chorus" && sec.focus.includes(idx);
+  const wSpot = ramp(spotOn);
   const wTalk = ramp(singing);
   const wDance = ramp(dancing);
 
@@ -151,9 +190,10 @@ const Singer: React.FC<{ kind: string; spot: Spot; enterAt: number; phase: numbe
 
   return (
     <>
-      <g transform={`translate(${spot.x} ${spot.y + hop + jump}) rotate(${rot}) scale(${sx * pop * spot.size} ${sy * pop * spot.size})`}>
-        <C blink={blink} mouth={mouth} armL={armL} armR={armR} t={t} />
+      <g transform={`translate(${spot.x} ${spot.y + hop + jump}) rotate(${rot}) scale(${sx * pop * spot.size * (1 + 0.1 * wSpot)} ${sy * pop * spot.size * (1 + 0.1 * wSpot)})`}>
+        <C blink={blink} mouth={iced ? 0.15 : mouth} armL={armL} armR={armR} t={t} />
       </g>
+      {iced ? <Ice x={spot.x} y={spot.y} h={height * spot.size} /> : null}
       <Burst x={spot.x} y={spot.y - (height * spot.size) / 2} local={local - 4} />
     </>
   );
@@ -242,6 +282,43 @@ const WeatherLayer: React.FC<{ tl: Timed[] }> = ({ tl }) => (
   </>
 );
 
+/** Backgrounds that replace the main scene for single sections (with a short cross-fade). */
+const SectionScenes: React.FC<{ tl: Timed[] }> = ({ tl }) => {
+  const frame = useCurrentFrame();
+  return (
+    <>
+      {tl.map((s, i) => {
+        if (!s.scene) return null;
+        const prev = tl[i - 1]?.scene === s.scene;
+        const next = tl[i + 1]?.scene === s.scene;
+        const op = Math.min(prev ? 1 : interpolate(frame, [s.from - 6, s.from + 10], [0, 1], clamp), next ? 1 : interpolate(frame, [s.to - 10, s.to + 6], [1, 0], clamp));
+        if (frame < s.from - 6 || frame > s.to + 6) return null;
+        return (
+          <AbsoluteFill key={i} style={{ opacity: op }}>
+            <SkyContext.Provider value={s.sky ?? "day"}>
+              <SceneBack kind={s.scene} />
+            </SkyContext.Provider>
+          </AbsoluteFill>
+        );
+      })}
+    </>
+  );
+};
+
+/** Gentle push-in toward the characters who sing a verse; wide pull-back in the chorus. */
+const camera = (tl: Timed[], where: Spot[], frame: number, wide: boolean): React.CSSProperties => {
+  const sec = tl.find((s) => frame >= s.from && frame < s.to);
+  if (!sec || !sec.focus || sec.kind === "chorus" || sec.kind === "intro" || sec.kind === "outro" || sec.freeze) return {};
+  const pts = sec.focus.map((i) => where[i]).filter(Boolean);
+  if (!pts.length) return {};
+  const w = Math.min(interpolate(frame, [sec.from, sec.from + 24], [0, 1], clamp), interpolate(frame, [sec.to - 18, sec.to], [1, 0], clamp));
+  const e = w * w * (3 - 2 * w);
+  const cx = pts.reduce((a, p) => a + p.x, 0) / pts.length;
+  const cy = wide ? 760 : Math.max(...pts.map((p) => p.y)) - 260;
+  const z = 1 + 0.09 * e;
+  return { transformOrigin: `${cx}px ${cy}px`, transform: `scale(${z})` };
+};
+
 /* ---------- composition ---------- */
 
 export const SongVideo: React.FC<{ spec: SongSpec; short?: boolean }> = ({ spec, short }) => {
@@ -255,6 +332,8 @@ export const SongVideo: React.FC<{ spec: SongSpec; short?: boolean }> = ({ spec,
   const heyAt = outro ? outro.from : 1e9;
   const back = spec.cast.map((_, i) => i).sort((a, b) => where[a].y - where[b].y);
   const intro = tl[0].kind === "intro" ? tl[0] : null;
+  const frame = useCurrentFrame();
+  const cam = camera(tl, where, frame, wide);
   const enterAt = (i: number) => (intro ? Math.min(intro.to - 20, 50 + i * Math.min(20, (intro.to - 70) / spec.cast.length)) : 10 + i * 8);
 
   return (
@@ -264,7 +343,9 @@ export const SongVideo: React.FC<{ spec: SongSpec; short?: boolean }> = ({ spec,
           src={staticFile(spec.audio)}
           volume={(fr: number) => (short ? interpolate(fr, [durationInFrames - 20, durationInFrames], [1, 0], clamp) : 1)}
         />
+        <AbsoluteFill style={cam}>
         <SceneBack kind={spec.scene} rainbowAt={(spec.scene === "meadow" || spec.scene === "farm") && firstChorus ? firstChorus.from : undefined} />
+        <SectionScenes tl={tl} />
         <WeatherLayer tl={tl} />
         <svg width={width} height={height} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
           {back.map((i) => (
@@ -274,6 +355,7 @@ export const SongVideo: React.FC<{ spec: SongSpec; short?: boolean }> = ({ spec,
             </React.Fragment>
           ))}
         </svg>
+        </AbsoluteFill>
         {!calm
           ? tl.map((s, i) =>
               s.kind === "chorus" || s.kind === "outro" ? (

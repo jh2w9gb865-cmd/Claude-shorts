@@ -1,8 +1,12 @@
+import React from "react";
 import { Composition, Folder } from "remotion";
 import { VeggieCartoon } from "./cartoon/VeggieCartoon";
 import { ChannelAvatar, ChannelBanner } from "./channel/ChannelArt";
 import { ColorsCartoon } from "./colors/ColorsCartoon";
 import { CharacterSheet } from "./engine/Sheet";
+import { SceneBack, SceneKind } from "./engine/scenes";
+
+const DevScene: React.FC<{ kind: SceneKind }> = ({ kind }) => <SceneBack kind={kind} />;
 import { SongVideo, shortEnd } from "./engine/SongVideo";
 import { SONGS } from "./songs";
 import { STORIES } from "./stories";
@@ -55,6 +59,9 @@ export const RemotionRoot: React.FC = () => {
         );
       })}
       <Composition id="DevCharacterSheet" component={CharacterSheet} durationInFrames={30} fps={30} width={2700} height={1800} />
+      <Composition id="DevCharacterSheetNew" component={CharacterSheet} durationInFrames={30} fps={30} width={2700} height={2400} defaultProps={{ from: "car" }} />
+      <Composition id="DevSceneWide" component={DevScene} durationInFrames={300} fps={30} width={1920} height={1080} defaultProps={{ kind: "city" as const }} />
+      <Composition id="DevScenePortrait" component={DevScene} durationInFrames={300} fps={30} width={1080} height={1920} defaultProps={{ kind: "city" as const }} />
     </>
   );
 };

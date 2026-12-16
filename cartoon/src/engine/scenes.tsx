@@ -3,8 +3,9 @@ import { AbsoluteFill, random, useCurrentFrame, useVideoConfig } from "remotion"
 import { LANDSCAPE, PORTRAIT } from "../cartoon/layout";
 import { Butterflies, Clouds, Hills, HillColors, Rainbow, SKIES, SkyContext, Sun } from "../cartoon/Scenery";
 import { OUTLINE as O, SW, starPath } from "../cartoon/shared";
+import { SCENES2, Scene2, Scene2Kind } from "./scenes2";
 
-export type SceneKind = "meadow" | "snow" | "night" | "ocean" | "farm" | "bathroom" | "playroom" | "snownight";
+export type SceneKind = "meadow" | "snow" | "night" | "ocean" | "farm" | "bathroom" | "playroom" | "snownight" | Scene2Kind;
 
 const useBase = () => {
   const { width, height } = useVideoConfig();
@@ -282,6 +283,7 @@ export const SceneBack: React.FC<{ kind: SceneKind; rainbowAt?: number; noSun?: 
   const rainbow = wide ? { cx: 960, cy: 1010, r: 740 } : { cx: 540, cy: 1330, r: 520 };
   const sun: [number, number] = wide ? [1750, 215] : [920, 880];
 
+  if ((SCENES2 as string[]).includes(kind)) return <Scene2 kind={kind as Scene2Kind} />;
   if (kind === "bathroom" || kind === "playroom") return <Indoor kind={kind} />;
 
   if (kind === "ocean") {
