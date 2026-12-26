@@ -1,0 +1,48 @@
+1
+00:00:00,400 --> 00:00:04,400
+♪ Goodnight, sleepy stars, ♪
+
+2
+00:00:04,400 --> 00:00:08,400
+♪ twinkle soft and slow, ♪
+
+3
+00:00:08,400 --> 00:00:12,400
+♪ close your little eyes, ♪
+
+4
+00:00:12,400 --> 00:00:16,000
+♪ dream and grow, grow, grow. ♪
+
+5
+00:00:16,400 --> 00:00:20,400
+♪ Bubbles, bubbles, pop, pop, pop, ♪
+
+6
+00:00:20,400 --> 00:00:24,400
+♪ bath time fun, we'll never stop! ♪
+
+7
+00:00:24,400 --> 00:00:28,400
+♪ Bubbles, bubbles, float up high, ♪
+
+8
+00:00:28,400 --> 00:00:32,000
+♪ wave the bubbles bye-bye-bye! ♪
+
+9
+00:00:32,400 --> 00:00:36,400
+♪ Brush, brush, brush your teeth, ♪
+
+10
+00:00:36,400 --> 00:00:40,400
+♪ top and bottom, round and round! ♪
+
+11
+00:00:40,400 --> 00:00:44,400
+♪ Brush, brush, brush your teeth, ♪
+
+12
+00:00:44,400 --> 00:00:48,000
+♪ sparkly smiles all around! ♪
+
