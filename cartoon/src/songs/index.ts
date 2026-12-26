@@ -38,6 +38,15 @@ import monsterDance from "./monster-dance.json";
 import abcParade from "./abc-parade.json";
 import upUpAway from "./up-up-away.json";
 import sharingIsCaring from "./sharing-is-caring.json";
+import twinkleLittleStar from "./twinkle-little-star.json";
+import countingSheep from "./counting-sheep.json";
+import goodnightFarm from "./goodnight-farm.json";
+import sleepyAnimals from "./sleepy-animals.json";
+import teddyBear from "./teddy-bear.json";
+import oldMacdonald from "./old-macdonald.json";
+import fiveLittleDucks from "./five-little-ducks.json";
+import animalMoves from "./animal-moves.json";
+import guessTheAnimal from "./guess-the-animal.json";
 
 /** Every song made with the engine. Add new specs here. */
 export const SONGS: SongSpec[] = [
@@ -80,4 +89,13 @@ export const SONGS: SongSpec[] = [
   abcParade as SongSpec,
   upUpAway as SongSpec,
   sharingIsCaring as SongSpec,
+  twinkleLittleStar as SongSpec,
+  countingSheep as SongSpec,
+  goodnightFarm as SongSpec,
+  sleepyAnimals as SongSpec,
+  teddyBear as SongSpec,
+  oldMacdonald as SongSpec,
+  fiveLittleDucks as SongSpec,
+  animalMoves as SongSpec,
+  guessTheAnimal as SongSpec,
 ];

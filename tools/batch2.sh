@@ -16,7 +16,7 @@ render|some)
     [ "$left" -le 0 ] && break
     P="publishing/$s"
     [ -f "$P/$s-16x9-phone.mp4" ] && continue
-    while [ ! -f "songs/$s.mp3" ]; do sleep 30; done
+    while [ ! -f "songs/$s.mp3" ] || { [ -n "${ALIGN_MARK:-}" ] && [ ! -f "songs/.$s.aligned" ]; }; do sleep 30; done
     sleep 5
     bash tools/render_song.sh "$s" || { echo "FAIL $s"; continue; }
     ffmpeg -v error -y -i "$P/$s-short.mp4" -c:v libx264 -preset slow -crf 24 -maxrate 3M -bufsize 6M -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "$P/$s-short-phone.mp4"

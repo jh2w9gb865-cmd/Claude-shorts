@@ -1,0 +1,97 @@
+{
+  "bedtime-songs-stories": {
+    "title": "Bedtime Songs & Stories",
+    "artTitle": [
+      "Bedtime Songs",
+      "& Stories"
+    ],
+    "longTitle": "Bedtime Songs & Stories for Kids 🌙 20+ Minutes | Lullaby, Bath Time & Sleepy Stories | Sunny Sprouts",
+    "shortTitle": "Bedtime Songs & Stories 🌙⭐ for Kids",
+    "hook": "🌙⭐🛁 Bath, teeth, a sleepy story and a soft lullaby: over 20 minutes of calm bedtime songs and stories!",
+    "about": "A whole bedtime routine: bath time, brushing teeth, Polo's bedtime story, the Goodnight Sleepy Stars lullaby, Pippa's lost star and the little rain cloud.",
+    "tags": [
+      "bedtime songs for kids",
+      "bedtime stories for kids",
+      "lullabies for babies",
+      "bedtime songs compilation",
+      "lullaby for toddlers",
+      "sleep music for kids",
+      "bedtime routine songs",
+      "baby sleep songs",
+      "kids stories"
+    ],
+    "hashtags": [
+      "#lullaby",
+      "#bedtimesongs"
+    ],
+    "playlist": "Bedtime Lullabies",
+    "bg": "#1d2160",
+    "parts": [
+      "bath-time",
+      "brush-teeth",
+      "polo-cant-sleep",
+      "goodnight-stars",
+      "lost-star",
+      "little-rain-cloud"
+    ],
+    "artFrom": [
+      "goodnight-stars",
+      "polo-cant-sleep",
+      "lost-star",
+      "bath-time"
+    ],
+    "shortFrom": [
+      "goodnight-stars",
+      "bath-time",
+      "brush-teeth"
+    ]
+  },
+  "animal-songs-compilation": {
+    "title": "Animal Songs for Kids",
+    "artTitle": [
+      "Animal Songs",
+      "for Kids!"
+    ],
+    "longTitle": "Animal Songs for Kids 🐄🐒🐠 20 Minutes | Farm, Jungle, Pets, Bugs, Ocean & Dinosaurs | Sunny Sprouts",
+    "shortTitle": "Animal Songs for Kids 🐄🐒 Moo, Ooh-Ooh, Roar!",
+    "hook": "🐄🐒🐶🐞🐠🦖 Moo, ooh-ooh-ah-ah and ROAR! 20 minutes of animal songs and an ocean story!",
+    "about": "Farm animals, jungle friends, pets, busy bugs, ocean friends and dinosaurs, plus the Secret Sea Treasure story. Sing the animal sounds and dance along.",
+    "tags": [
+      "animal songs for kids",
+      "animal sounds song",
+      "farm animals song",
+      "jungle animals song",
+      "kids songs compilation",
+      "animal songs for toddlers",
+      "learn animals",
+      "dinosaur song for kids",
+      "ocean animals for kids"
+    ],
+    "hashtags": [
+      "#animalsongs",
+      "#nurseryrhymes"
+    ],
+    "playlist": "Animal Songs",
+    "bg": "#2a8a3a",
+    "parts": [
+      "farm-animals",
+      "jungle-jamboree",
+      "pet-friends",
+      "sea-treasure",
+      "busy-bugs",
+      "ocean-friends",
+      "dino-stomp"
+    ],
+    "artFrom": [
+      "farm-animals",
+      "jungle-jamboree",
+      "ocean-friends",
+      "dino-stomp"
+    ],
+    "shortFrom": [
+      "farm-animals",
+      "jungle-jamboree",
+      "dino-stomp"
+    ]
+  }
+}

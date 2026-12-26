@@ -1,0 +1,248 @@
+{
+  "slug": "goodnight-farm",
+  "id": "GoodnightFarm",
+  "audio": "audio/goodnight-farm.mp3",
+  "durationFrames": 4560,
+  "scene": "nightfarm",
+  "sky": "night",
+  "mood": "calm",
+  "styles": [
+    "gentle country lullaby with soft acoustic guitar and harmonica",
+    "soft whispered animal sounds"
+  ],
+  "title": {
+    "portrait": [
+      "Goodnight,",
+      "Farm Animals"
+    ],
+    "landscape": [
+      "Goodnight, Farm Animals"
+    ]
+  },
+  "outroText": "GOODNIGHT",
+  "cast": [
+    {
+      "kind": "cow",
+      "name": "Daisy Cow",
+      "emoji": "🐄",
+      "about": "says moo, goodnight"
+    },
+    {
+      "kind": "pig",
+      "name": "Pinky Pig",
+      "emoji": "🐷",
+      "about": "snuggles in the hay"
+    },
+    {
+      "kind": "duck",
+      "name": "Ducky",
+      "emoji": "🦆",
+      "about": "tucks her head under her wing"
+    },
+    {
+      "kind": "horse",
+      "name": "Henry Horse",
+      "emoji": "🐴",
+      "about": "whispers a soft neigh"
+    },
+    {
+      "kind": "sheep",
+      "name": "Woolly Sheep",
+      "emoji": "🐑",
+      "about": "says baa so slow"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "The sun goes down behind the barn,",
+        "it's quiet now upon the farm.",
+        "Daisy Cow says, 'Moo, goodnight,'",
+        "and lies down in the soft moonlight."
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        null,
+        null,
+        {
+          "word": "MOO",
+          "color": "#b9773a"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Goodnight, goodnight, farm animals,",
+        "the stars are shining bright.",
+        "Goodnight, goodnight, farm animals,",
+        "sleep tight, sleep tight, goodnight."
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Pinky Pig says, 'Oink, sleep tight,'",
+        "snuggled in the hay tonight.",
+        "Ducky tucks her head away,",
+        "'Quack, goodnight, I'm done with play.'"
+      ],
+      "focus": [
+        1,
+        2
+      ],
+      "words": [
+        {
+          "word": "OINK",
+          "color": "#ff4f9a"
+        },
+        null,
+        null,
+        {
+          "word": "QUACK",
+          "color": "#ffc300"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Goodnight, goodnight, farm animals,",
+        "the stars are shining bright.",
+        "Goodnight, goodnight, farm animals,",
+        "sleep tight, sleep tight, goodnight."
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Henry Horse says, 'Neigh,' so low,",
+        "Woolly Sheep says, 'Baa,' so slow.",
+        "All the farm is fast asleep,",
+        "not a moo and not a peep."
+      ],
+      "focus": [
+        3,
+        4
+      ],
+      "words": [
+        {
+          "word": "NEIGH",
+          "color": "#b9773a"
+        },
+        {
+          "word": "BAA",
+          "color": "#8e5bff"
+        },
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Goodnight, goodnight, farm animals,",
+        "the stars are shining bright.",
+        "Goodnight, goodnight, farm animals,",
+        "sleep tight, sleep tight, goodnight."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Moo… oink… quack… neigh… baa…",
+        "whisper softly, far away.",
+        "Now it's your turn, close your eyes,",
+        "dream until the sun will rise."
+      ],
+      "words": [
+        {
+          "word": "SHHH",
+          "color": "#8e5bff"
+        },
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Goodnight, goodnight, farm animals,",
+        "the stars are shining bright.",
+        "Goodnight, goodnight, farm animals,",
+        "sleep tight, sleep tight, goodnight."
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Goodnight, goodnight, farm animals,",
+        "the stars are shining bright.",
+        "Goodnight, goodnight, farm animals,",
+        "sleep tight, sleep tight, goodnight."
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Goodnight, farm."
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Goodnight, Farm Animals",
+    "shortTitle": "Goodnight, Farm Animals 🐄🌙 Bedtime Song for Kids",
+    "longTitle": "Goodnight, Farm Animals 🐄🐷🌙 Bedtime Song for Toddlers | Animal Sounds Lullaby | Sunny Sprouts",
+    "hook": "🐄🐷🦆🐴🐑 The sun goes down on the farm… let's say goodnight to all the animals!",
+    "about": "Daisy Cow, Pinky Pig, Ducky, Henry Horse and Woolly Sheep whisper their sounds and fall asleep one by one.",
+    "learn": [
+      "farm animals and their sounds",
+      "a calm bedtime routine",
+      "quiet, whispering voices",
+      "saying goodnight"
+    ],
+    "tags": [
+      "goodnight song",
+      "bedtime songs for kids",
+      "farm animals lullaby",
+      "lullaby for toddlers",
+      "animal sounds lullaby",
+      "sleep song for kids",
+      "farm animal sounds",
+      "baby sleep song",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#goodnight",
+      "#farmanimals",
+      "#kidssongs"
+    ],
+    "playlist": "Bedtime Lullabies"
+  }
+}

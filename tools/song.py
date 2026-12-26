@@ -52,7 +52,14 @@ def plan(spec):
     calm = spec.get("mood") == "calm"
     base = (CALM_STYLES if calm else BASE_STYLES) + spec.get("styles", [])
     chunks = []
-    for i, s in enumerate(spec["sections"]):
+    secs = spec["sections"]
+    # ElevenLabs needs chunks of 3 s or more: a short intro (the "song starts at once" form)
+    # is folded into the first sung chunk as a one-bar pickup.
+    pickup = 0
+    if secs and secs[0]["kind"] == "intro" and secs[0]["ms"] < 3000:
+        pickup = secs[0]["ms"]
+        secs = secs[1:]
+    for i, s in enumerate(secs):
         name = {"intro": "Intro", "verse": "Verse", "chorus": "Chorus", "bridge": "Bridge", "outro": "Outro"}[s["kind"]]
         lines = s.get("lines", [])
         text = f"[{name}]" + ("\n" + "\n".join(lines) if lines else "")
@@ -63,13 +70,15 @@ def plan(spec):
         elif s["kind"] == "chorus":
             pos += ["catchy sing-along chorus", "kids choir backing vocals", "energetic" if not calm else "soft and dreamy"]
         elif s["kind"] == "verse":
-            pos += ["playful verse", "same lead vocal"]
+            pos += ["playful verse" if not calm else "gentle verse", "same lead vocal"]
         elif s["kind"] == "bridge":
             pos += ["fun bridge", "same lead vocal"]
         elif s["kind"] == "outro":
             pos += ["short happy ending, big final shout" if not calm else "soft fade-out ending"]
+        if pickup and i == 0:
+            pos += ["very short one-bar instrumental pickup, the singing starts right away, within 2 seconds"]
         chunks.append(
-            {"text": text, "duration_ms": s["ms"], "positive_styles": pos, "negative_styles": neg, "context_adherence": "high" if i else "medium"}
+            {"text": text, "duration_ms": s["ms"] + (pickup if i == 0 else 0), "positive_styles": pos, "negative_styles": neg, "context_adherence": "high" if i else "medium"}
         )
     return {"model_id": "music_v2_5", "composition_plan": {"chunks": chunks}}
 

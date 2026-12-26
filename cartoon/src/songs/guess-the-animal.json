@@ -1,0 +1,269 @@
+{
+  "slug": "guess-the-animal",
+  "id": "GuessAnimal",
+  "audio": "audio/guess-the-animal.mp3",
+  "durationFrames": 4560,
+  "scene": "jungle",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "playful quiz-show kids pop with marimba and a ticking clock before each answer"
+  ],
+  "title": {
+    "portrait": [
+      "Guess the",
+      "Animal!"
+    ],
+    "landscape": [
+      "Guess the Animal!"
+    ]
+  },
+  "outroText": "YAY!",
+  "cast": [
+    {
+      "kind": "giraffe",
+      "name": "Gigi Giraffe",
+      "emoji": "🦒",
+      "about": "has a long, long neck"
+    },
+    {
+      "kind": "elephant",
+      "name": "Ellie Elephant",
+      "emoji": "🐘",
+      "about": "has a long trunk and big ears"
+    },
+    {
+      "kind": "penguin",
+      "name": "Pip Penguin",
+      "emoji": "🐧",
+      "about": "waddles in the snow"
+    },
+    {
+      "kind": "zebra",
+      "name": "Ziggy Zebra",
+      "emoji": "🦓",
+      "about": "has black and white stripes"
+    },
+    {
+      "kind": "lion",
+      "name": "Leo Lion",
+      "emoji": "🦁",
+      "about": "has a fluffy mane and a big roar"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "I'm tall and spotty with a long, long neck,",
+        "who am I? A GIRAFFE! Let's check!",
+        "I'm big and gray with a long, long nose,",
+        "I'm an ELEPHANT, everybody knows!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        null,
+        {
+          "word": "GIRAFFE",
+          "color": "#ffc300"
+        },
+        null,
+        {
+          "word": "ELEPHANT",
+          "color": "#8e5bff"
+        }
+      ],
+      "scene": "jungle"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Guess the animal, who can it be?",
+        "Listen to the clues and sing with me!",
+        "Guess the animal, one, two, three,",
+        "who's that animal? Let's see!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "I'm black and white and I waddle in the snow,",
+        "I'm a PENGUIN, off I go!",
+        "I've got black and white stripes from head to hoof,",
+        "I'm a ZEBRA, here's the proof!"
+      ],
+      "focus": [
+        2,
+        3
+      ],
+      "words": [
+        null,
+        {
+          "word": "PENGUIN",
+          "color": "#2fa8ff"
+        },
+        null,
+        {
+          "word": "ZEBRA",
+          "color": "#3a2a4f"
+        }
+      ],
+      "scene": "snow"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Guess the animal, who can it be?",
+        "Listen to the clues and sing with me!",
+        "Guess the animal, one, two, three,",
+        "who's that animal? Let's see!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "I've got a fluffy mane and I say, 'ROAR!'",
+        "I'm a LION, hear me roar!",
+        "Now you know us, every one,",
+        "guessing animals is so much fun!"
+      ],
+      "focus": [
+        4
+      ],
+      "words": [
+        {
+          "word": "ROAR",
+          "color": "#ff8a1f"
+        },
+        {
+          "word": "LION",
+          "color": "#ff8a1f"
+        },
+        null,
+        null
+      ],
+      "scene": "jungle"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Guess the animal, who can it be?",
+        "Listen to the clues and sing with me!",
+        "Guess the animal, one, two, three,",
+        "who's that animal? Let's see!"
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Who says roar? LION!",
+        "Who has stripes? ZEBRA!",
+        "Who has a trunk? ELEPHANT!",
+        "Who's the tallest? GIRAFFE!"
+      ],
+      "focus": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "words": [
+        {
+          "word": "LION",
+          "color": "#ff8a1f"
+        },
+        {
+          "word": "ZEBRA",
+          "color": "#3a2a4f"
+        },
+        {
+          "word": "ELEPHANT",
+          "color": "#8e5bff"
+        },
+        {
+          "word": "GIRAFFE",
+          "color": "#ffc300"
+        }
+      ],
+      "scene": "jungle"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Guess the animal, who can it be?",
+        "Listen to the clues and sing with me!",
+        "Guess the animal, one, two, three,",
+        "who's that animal? Let's see!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Guess the animal, who can it be?",
+        "Listen to the clues and sing with me!",
+        "Guess the animal, one, two, three,",
+        "who's that animal? Let's see!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "You guessed them all!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Guess the Animal!",
+    "shortTitle": "Guess the Animal! 🦒 Animal Riddle Song for Kids",
+    "longTitle": "Guess the Animal! 🦒🐘🐧 Animal Riddle Song for Kids | Can You Guess? | Sunny Sprouts",
+    "hook": "🦒🐘🐧🦓🦁 Listen to the clues… can you guess the animal before we sing it?",
+    "about": "A riddle song: Gigi Giraffe, Ellie Elephant, Pip Penguin, Ziggy Zebra and Leo Lion give clues, and kids guess who it is.",
+    "learn": [
+      "animal names",
+      "describing animals: tall, stripes, trunk, mane",
+      "listening to clues and guessing",
+      "jungle and snow animals"
+    ],
+    "tags": [
+      "guess the animal",
+      "animal riddles for kids",
+      "animal song for kids",
+      "guessing game for kids",
+      "jungle animals song",
+      "learn animals",
+      "animal names for kids",
+      "who am i song",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#guesstheanimal",
+      "#animalsongs",
+      "#kidssongs"
+    ],
+    "playlist": "Animal Songs"
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "slug": "twinkle-little-star",
+  "id": "TwinkleLittleStar",
+  "audio": "audio/twinkle-little-star.mp3",
+  "durationFrames": 4560,
+  "scene": "night",
+  "sky": "day",
+  "mood": "calm",
+  "styles": [
+    "the traditional Twinkle Twinkle Little Star melody",
+    "music box, celesta and soft strings"
+  ],
+  "title": {
+    "portrait": [
+      "Twinkle, Twinkle,",
+      "Little Star"
+    ],
+    "landscape": [
+      "Twinkle, Twinkle, Little Star"
+    ]
+  },
+  "outroText": "GOODNIGHT",
+  "cast": [
+    {
+      "kind": "star2",
+      "name": "Twinkle Star",
+      "emoji": "⭐",
+      "about": "shines all night long"
+    },
+    {
+      "kind": "moonbuddy",
+      "name": "Luna Moon",
+      "emoji": "🌙",
+      "about": "smiles down at sleepy friends"
+    },
+    {
+      "kind": "bunny",
+      "name": "Bella Bunny",
+      "emoji": "🐰",
+      "about": "yawns a big bunny yawn"
+    },
+    {
+      "kind": "bear",
+      "name": "Teddy Bear",
+      "emoji": "🧸",
+      "about": "loves a goodnight hug"
+    },
+    {
+      "kind": "sheep",
+      "name": "Woolly Sheep",
+      "emoji": "🐑",
+      "about": "is soft and fluffy like a cloud"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "When the blazing sun is gone,",
+        "when he nothing shines upon,",
+        "then you show your little light,",
+        "twinkle, twinkle, all the night."
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        null,
+        null,
+        {
+          "word": "LIGHT",
+          "color": "#ffc300"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Twinkle, twinkle, little star,",
+        "how I wonder what you are!",
+        "Up above the world so high,",
+        "like a diamond in the sky."
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Then the traveller in the dark",
+        "thanks you for your tiny spark;",
+        "he could not see which way to go,",
+        "if you did not twinkle so."
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        null,
+        {
+          "word": "SPARK",
+          "color": "#ffc300"
+        },
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Twinkle, twinkle, little star,",
+        "how I wonder what you are!",
+        "Up above the world so high,",
+        "like a diamond in the sky."
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "In the dark blue sky you keep,",
+        "and often through my curtains peep,",
+        "for you never shut your eye",
+        "till the sun is in the sky."
+      ],
+      "focus": [
+        1,
+        0
+      ],
+      "words": [
+        null,
+        {
+          "word": "PEEP",
+          "color": "#2fa8ff"
+        },
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Twinkle, twinkle, little star,",
+        "how I wonder what you are!",
+        "Up above the world so high,",
+        "like a diamond in the sky."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Bunny yawns and Teddy too,",
+        "Woolly Sheep says, 'Night to you!'",
+        "Moon is smiling, soft and bright,",
+        "close your eyes and say goodnight."
+      ],
+      "focus": [
+        2,
+        3,
+        4
+      ],
+      "words": [
+        {
+          "word": "YAWN",
+          "color": "#8e5bff"
+        },
+        null,
+        null,
+        {
+          "word": "GOODNIGHT",
+          "color": "#2fa8ff"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Twinkle, twinkle, little star,",
+        "how I wonder what you are!",
+        "Up above the world so high,",
+        "like a diamond in the sky."
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Twinkle, twinkle, little star,",
+        "how I wonder what you are!",
+        "Up above the world so high,",
+        "like a diamond in the sky."
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Goodnight, little star."
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Twinkle, Twinkle, Little Star",
+    "shortTitle": "Twinkle, Twinkle, Little Star ⭐ Lullaby for Babies",
+    "longTitle": "Twinkle Twinkle Little Star ⭐🌙 Lullaby for Babies & Toddlers | Bedtime Song | Sunny Sprouts",
+    "hook": "⭐🌙 Twinkle, twinkle, little star… a soft bedtime lullaby to help little ones fall asleep.",
+    "about": "The classic nursery rhyme as a gentle lullaby with Twinkle Star, Luna Moon, Bella Bunny, Teddy Bear and Woolly Sheep.",
+    "learn": [
+      "a calm bedtime routine",
+      "the classic Twinkle Twinkle nursery rhyme",
+      "night words: star, moon, sky",
+      "winding down before sleep"
+    ],
+    "tags": [
+      "twinkle twinkle little star",
+      "lullaby for babies",
+      "bedtime songs for kids",
+      "lullaby for toddlers",
+      "baby sleep song",
+      "nursery rhymes lullaby",
+      "twinkle twinkle lullaby",
+      "sleep music for babies",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#twinkletwinkle",
+      "#lullaby",
+      "#kidssongs"
+    ],
+    "playlist": "Bedtime Lullabies"
+  }
+}

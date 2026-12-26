@@ -1,0 +1,258 @@
+{
+  "slug": "sleepy-animals",
+  "id": "SleepyAnimals",
+  "audio": "audio/sleepy-animals.mp3",
+  "durationFrames": 4560,
+  "scene": "night",
+  "sky": "day",
+  "mood": "calm",
+  "styles": [
+    "dreamy lullaby with harp, soft piano and gentle humming"
+  ],
+  "title": {
+    "portrait": [
+      "Sleepy Little",
+      "Animals"
+    ],
+    "landscape": [
+      "Sleepy Little Animals"
+    ]
+  },
+  "outroText": "SWEET DREAMS",
+  "cast": [
+    {
+      "kind": "bunny",
+      "name": "Bella Bunny",
+      "emoji": "🐰",
+      "about": "yawns so wide"
+    },
+    {
+      "kind": "kitten",
+      "name": "Mittens Kitten",
+      "emoji": "🐱",
+      "about": "curls up and purrs"
+    },
+    {
+      "kind": "puppy",
+      "name": "Pepper Puppy",
+      "emoji": "🐶",
+      "about": "turns around and finds his bed"
+    },
+    {
+      "kind": "chick",
+      "name": "Pip the Chick",
+      "emoji": "🐥",
+      "about": "tucks her little wings"
+    },
+    {
+      "kind": "bear",
+      "name": "Teddy Bear",
+      "emoji": "🧸",
+      "about": "gives one more hug"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Little Bunny yawns so wide,",
+        "her floppy ears flop side to side.",
+        "Mittens Kitten curls up small,",
+        "purr, purr, purr, the softest of all."
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        {
+          "word": "YAWN",
+          "color": "#8e5bff"
+        },
+        null,
+        null,
+        {
+          "word": "PURR",
+          "color": "#ff8a1f"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Sleepy little animals,",
+        "yawning one by one.",
+        "Sleepy little animals,",
+        "the busy day is done."
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Pepper Puppy finds his bed,",
+        "turns around and lays his head.",
+        "Pip the Chick says, 'Peep, peep, peep,'",
+        "tucks her wings and falls asleep."
+      ],
+      "focus": [
+        2,
+        3
+      ],
+      "words": [
+        null,
+        null,
+        {
+          "word": "PEEP",
+          "color": "#ffc300"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Sleepy little animals,",
+        "yawning one by one.",
+        "Sleepy little animals,",
+        "the busy day is done."
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Teddy Bear gives one more hug,",
+        "snuggled in his cozy rug.",
+        "All the animals, one, two, three,",
+        "close their eyes, just like me."
+      ],
+      "focus": [
+        4
+      ],
+      "words": [
+        {
+          "word": "HUG",
+          "color": "#ff3b3b"
+        },
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Sleepy little animals,",
+        "yawning one by one.",
+        "Sleepy little animals,",
+        "the busy day is done."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Can you yawn like Bunny? Yawn…",
+        "Can you stretch like Kitten? Mmm…",
+        "Can you curl up like Puppy?",
+        "Now close your eyes… goodnight."
+      ],
+      "focus": [
+        0,
+        1,
+        2
+      ],
+      "words": [
+        {
+          "word": "YAWN",
+          "color": "#8e5bff"
+        },
+        {
+          "word": "STRETCH",
+          "color": "#ff8a1f"
+        },
+        {
+          "word": "CURL UP",
+          "color": "#b9773a"
+        },
+        {
+          "word": "GOODNIGHT",
+          "color": "#2fa8ff"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Sleepy little animals,",
+        "yawning one by one.",
+        "Sleepy little animals,",
+        "the busy day is done."
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Sleepy little animals,",
+        "yawning one by one.",
+        "Sleepy little animals,",
+        "the busy day is done."
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Sweet dreams."
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Sleepy Little Animals",
+    "shortTitle": "Sleepy Little Animals 🐰💤 Bedtime Song for Kids",
+    "longTitle": "Sleepy Little Animals 🐰🐱🐶💤 Bedtime Song for Toddlers | Yawn, Stretch & Sleep | Sunny Sprouts",
+    "hook": "🐰🐱🐶🐥🧸 Yawn like Bunny, stretch like Kitten… all the little animals are getting sleepy!",
+    "about": "Bella Bunny, Mittens Kitten, Pepper Puppy, Pip the Chick and Teddy Bear get ready for bed, and kids yawn and stretch along.",
+    "learn": [
+      "a calm wind-down routine",
+      "yawning and stretching before sleep",
+      "animal names",
+      "saying goodnight"
+    ],
+    "tags": [
+      "bedtime songs for kids",
+      "sleepy song for toddlers",
+      "lullaby for toddlers",
+      "baby sleep song",
+      "animal lullaby",
+      "calm down song for kids",
+      "goodnight song",
+      "sleep music for kids",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#bedtime",
+      "#lullaby",
+      "#kidssongs"
+    ],
+    "playlist": "Bedtime Lullabies"
+  }
+}

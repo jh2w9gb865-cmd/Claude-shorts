@@ -5,7 +5,7 @@ import { Butterflies, Clouds, Hills, HillColors, Rainbow, SKIES, SkyContext, Sun
 import { OUTLINE as O, SW, starPath } from "../cartoon/shared";
 import { SCENES2, Scene2, Scene2Kind } from "./scenes2";
 
-export type SceneKind = "meadow" | "snow" | "night" | "ocean" | "farm" | "bathroom" | "playroom" | "snownight" | Scene2Kind;
+export type SceneKind = "meadow" | "snow" | "night" | "ocean" | "farm" | "bathroom" | "playroom" | "snownight" | "nightfarm" | Scene2Kind;
 
 const useBase = () => {
   const { width, height } = useVideoConfig();
@@ -307,6 +307,19 @@ export const SceneBack: React.FC<{ kind: SceneKind; rainbowAt?: number; noSun?: 
         <Twinkles />
         <Moon x={wide ? 1700 : 860} y={wide ? 200 : 880} />
         <Hills back={L.backHill} front={L.frontHill} colors={NIGHT_HILLS} flowers={false} />
+        <Fireflies />
+      </AbsoluteFill>
+    );
+  }
+
+  if (kind === "nightfarm") {
+    return (
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, #141a52 0%, #2c2a7a 50%, #5b3f9e 100%)" }}>
+        <Twinkles />
+        <Moon x={wide ? 1700 : 860} y={wide ? 200 : 880} />
+        <Barn x={wide ? 1650 : 900} y={wide ? 700 : 1240} s={wide ? 0.9 : 0.8} />
+        <Hills back={L.backHill} front={L.frontHill} colors={NIGHT_HILLS} flowers={false} />
+        <Fence y={wide ? 760 : 1290} />
         <Fireflies />
       </AbsoluteFill>
     );

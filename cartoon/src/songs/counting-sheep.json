@@ -1,0 +1,262 @@
+{
+  "slug": "counting-sheep",
+  "id": "CountingSheep",
+  "audio": "audio/counting-sheep.mp3",
+  "durationFrames": 4560,
+  "scene": "nightfarm",
+  "sky": "night",
+  "mood": "calm",
+  "styles": [
+    "soft lullaby with gentle ukulele and music box",
+    "gentle sheep baa sounds"
+  ],
+  "title": {
+    "portrait": [
+      "Counting",
+      "Sheep"
+    ],
+    "landscape": [
+      "Counting Sheep"
+    ]
+  },
+  "outroText": "BAA!",
+  "cast": [
+    {
+      "kind": "sheep",
+      "name": "Woolly Sheep",
+      "emoji": "🐑",
+      "about": "jumps over the fence first"
+    },
+    {
+      "kind": "moonbuddy",
+      "name": "Luna Moon",
+      "emoji": "🌙",
+      "about": "counts along from the sky"
+    },
+    {
+      "kind": "sheep",
+      "name": "Fluffy Sheep",
+      "emoji": "🐑",
+      "about": "is the softest jumper",
+      "scale": 0.85
+    },
+    {
+      "kind": "bunny",
+      "name": "Sleepy Bunny",
+      "emoji": "🐰",
+      "about": "is counting sheep to fall asleep"
+    },
+    {
+      "kind": "sheep",
+      "name": "Little Lamb",
+      "emoji": "🐑",
+      "about": "jumps last, number ten",
+      "scale": 0.65
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "One little sheep jumps over the gate,",
+        "hop, it's getting very late!",
+        "Two little sheep jump soft and slow,",
+        "over the fence and off they go."
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        {
+          "word": "1",
+          "color": "#ff3b3b"
+        },
+        null,
+        {
+          "word": "2",
+          "color": "#ff8a1f"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Counting sheep, counting sheep,",
+        "one by one, we fall asleep.",
+        "Over the fence, baa, baa, baa,",
+        "goodnight, sheep, wherever you are."
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Three little sheep and four in a row,",
+        "fluffy and white as winter snow.",
+        "Five little sheep, they jump so high,",
+        "under the moon in the sleepy sky."
+      ],
+      "focus": [
+        2,
+        1
+      ],
+      "words": [
+        {
+          "word": "3 4",
+          "color": "#ffc300"
+        },
+        null,
+        {
+          "word": "5",
+          "color": "#3ec43e"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Counting sheep, counting sheep,",
+        "one by one, we fall asleep.",
+        "Over the fence, baa, baa, baa,",
+        "goodnight, sheep, wherever you are."
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Six and seven, eight and nine,",
+        "sleepy sheep all in a line.",
+        "Number ten jumps last of all,",
+        "yawn, yawn, yawn, goodnight to all."
+      ],
+      "focus": [
+        4,
+        3
+      ],
+      "words": [
+        {
+          "word": "6 7 8 9",
+          "color": "#2fa8ff"
+        },
+        null,
+        {
+          "word": "10",
+          "color": "#8e5bff"
+        },
+        {
+          "word": "YAWN",
+          "color": "#ff4f9a"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Counting sheep, counting sheep,",
+        "one by one, we fall asleep.",
+        "Over the fence, baa, baa, baa,",
+        "goodnight, sheep, wherever you are."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Little lamb, it's time for bed,",
+        "rest your fluffy, sleepy head.",
+        "One to ten, now we're done,",
+        "goodnight, sheep, and everyone!"
+      ],
+      "focus": [
+        4
+      ],
+      "words": [
+        null,
+        null,
+        {
+          "word": "1 to 10",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "GOODNIGHT",
+          "color": "#2fa8ff"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Counting sheep, counting sheep,",
+        "one by one, we fall asleep.",
+        "Over the fence, baa, baa, baa,",
+        "goodnight, sheep, wherever you are."
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Counting sheep, counting sheep,",
+        "one by one, we fall asleep.",
+        "Over the fence, baa, baa, baa,",
+        "goodnight, sheep, wherever you are."
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Goodnight, sheep."
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Counting Sheep",
+    "shortTitle": "Counting Sheep 🐑 Sleepy Counting Song for Kids",
+    "longTitle": "Counting Sheep 🐑🌙 Bedtime Counting Song 1 to 10 | Lullaby for Toddlers | Sunny Sprouts",
+    "hook": "🐑🌙 One little sheep, two little sheep… count to ten and drift off to sleep!",
+    "about": "A gentle bedtime counting song: the sheep jump over the fence one by one under the moon until number ten.",
+    "learn": [
+      "counting from 1 to 10",
+      "a calm bedtime routine",
+      "slowing down before sleep",
+      "farm animals at night"
+    ],
+    "tags": [
+      "counting sheep song",
+      "bedtime songs for kids",
+      "lullaby for toddlers",
+      "counting song 1 to 10",
+      "sleep song for kids",
+      "sheep song for kids",
+      "baby sleep song",
+      "calm songs for kids",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#countingsheep",
+      "#bedtime",
+      "#kidssongs"
+    ],
+    "playlist": "Bedtime Lullabies"
+  }
+}

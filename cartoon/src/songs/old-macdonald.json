@@ -1,0 +1,260 @@
+{
+  "slug": "old-macdonald",
+  "id": "OldMacdonald",
+  "audio": "audio/old-macdonald.mp3",
+  "durationFrames": 4560,
+  "scene": "farm",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "the traditional Old MacDonald Had a Farm melody",
+    "bouncy country hoedown with banjo and fiddle",
+    "playful animal sound effects"
+  ],
+  "title": {
+    "portrait": [
+      "Old MacDonald",
+      "Had a Farm"
+    ],
+    "landscape": [
+      "Old MacDonald Had a Farm"
+    ]
+  },
+  "outroText": "E-I-E-I-O!",
+  "cast": [
+    {
+      "kind": "cow",
+      "name": "Daisy Cow",
+      "emoji": "🐄",
+      "about": "says moo, moo"
+    },
+    {
+      "kind": "pig",
+      "name": "Pinky Pig",
+      "emoji": "🐷",
+      "about": "says oink, oink"
+    },
+    {
+      "kind": "duck",
+      "name": "Ducky",
+      "emoji": "🦆",
+      "about": "says quack, quack"
+    },
+    {
+      "kind": "sheep",
+      "name": "Woolly Sheep",
+      "emoji": "🐑",
+      "about": "says baa, baa"
+    },
+    {
+      "kind": "horse",
+      "name": "Henry Horse",
+      "emoji": "🐴",
+      "about": "says neigh, neigh"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "And on his farm he had a cow, E-I-E-I-O!",
+        "With a moo, moo here and a moo, moo there,",
+        "here a moo, there a moo, everywhere a moo, moo!",
+        "Old MacDonald had a farm, E-I-E-I-O!"
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        {
+          "word": "COW",
+          "color": "#b9773a"
+        },
+        {
+          "word": "MOO",
+          "color": "#b9773a"
+        },
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Old MacDonald had a farm,",
+        "E-I-E-I-O!",
+        "And on his farm he had some friends,",
+        "E-I-E-I-O!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "And on his farm he had a pig, E-I-E-I-O!",
+        "With an oink, oink here and an oink, oink there,",
+        "here an oink, there an oink, everywhere an oink, oink!",
+        "Old MacDonald had a farm, E-I-E-I-O!"
+      ],
+      "focus": [
+        1
+      ],
+      "words": [
+        {
+          "word": "PIG",
+          "color": "#ff4f9a"
+        },
+        {
+          "word": "OINK",
+          "color": "#ff4f9a"
+        },
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Old MacDonald had a farm,",
+        "E-I-E-I-O!",
+        "And on his farm he had some friends,",
+        "E-I-E-I-O!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "And on his farm he had a duck, E-I-E-I-O!",
+        "With a quack, quack here and a quack, quack there,",
+        "here a quack, there a quack, everywhere a quack, quack!",
+        "Old MacDonald had a farm, E-I-E-I-O!"
+      ],
+      "focus": [
+        2
+      ],
+      "words": [
+        {
+          "word": "DUCK",
+          "color": "#ffc300"
+        },
+        {
+          "word": "QUACK",
+          "color": "#ffc300"
+        },
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Old MacDonald had a farm,",
+        "E-I-E-I-O!",
+        "And on his farm he had some friends,",
+        "E-I-E-I-O!"
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "And on his farm he had a sheep and a horse, E-I-E-I-O!",
+        "With a baa, baa here and a neigh, neigh there,",
+        "here a baa, there a neigh, everywhere a baa, neigh!",
+        "Old MacDonald had a farm, E-I-E-I-O!"
+      ],
+      "focus": [
+        3,
+        4
+      ],
+      "words": [
+        {
+          "word": "SHEEP",
+          "color": "#8e5bff"
+        },
+        {
+          "word": "BAA",
+          "color": "#8e5bff"
+        },
+        {
+          "word": "NEIGH",
+          "color": "#b9773a"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Old MacDonald had a farm,",
+        "E-I-E-I-O!",
+        "And on his farm he had some friends,",
+        "E-I-E-I-O!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Old MacDonald had a farm,",
+        "E-I-E-I-O!",
+        "And on his farm he had some friends,",
+        "E-I-E-I-O!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "E-I-E-I-O!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Old MacDonald Had a Farm",
+    "shortTitle": "Old MacDonald Had a Farm 🐄 Animal Sounds Song",
+    "longTitle": "Old MacDonald Had a Farm 🐄🐷🦆 Animal Sounds Song for Kids | Nursery Rhymes | Sunny Sprouts",
+    "hook": "🐄🐷🦆🐑🐴 E-I-E-I-O! Moo, oink, quack, baa and neigh on Old MacDonald's farm!",
+    "about": "The classic farm song with Daisy Cow, Pinky Pig, Ducky, Woolly Sheep and Henry Horse. Sing the animal sounds along!",
+    "learn": [
+      "farm animals: cow, pig, duck, sheep, horse",
+      "animal sounds",
+      "the classic Old MacDonald nursery rhyme",
+      "singing along with repetition"
+    ],
+    "tags": [
+      "old macdonald had a farm",
+      "old macdonald",
+      "farm animals song",
+      "animal sounds song",
+      "nursery rhymes",
+      "farm song for kids",
+      "e i e i o",
+      "animal songs for toddlers",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#oldmacdonald",
+      "#farmanimals",
+      "#kidssongs"
+    ],
+    "playlist": "Animal Songs"
+  }
+}

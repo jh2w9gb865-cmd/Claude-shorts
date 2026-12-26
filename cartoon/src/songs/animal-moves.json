@@ -1,0 +1,263 @@
+{
+  "slug": "animal-moves",
+  "id": "AnimalMoves",
+  "audio": "audio/animal-moves.mp3",
+  "durationFrames": 4560,
+  "scene": "meadow",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "bouncy jungle pop with marimba, drums and playful animal sound effects"
+  ],
+  "title": {
+    "portrait": [
+      "Move Like",
+      "the Animals!"
+    ],
+    "landscape": [
+      "Move Like the Animals!"
+    ]
+  },
+  "outroText": "HOORAY!",
+  "cast": [
+    {
+      "kind": "frog",
+      "name": "Hopper Frog",
+      "emoji": "🐸",
+      "about": "hops high"
+    },
+    {
+      "kind": "penguin",
+      "name": "Pip Penguin",
+      "emoji": "🐧",
+      "about": "waddles side to side"
+    },
+    {
+      "kind": "elephant",
+      "name": "Ellie Elephant",
+      "emoji": "🐘",
+      "about": "stomps her big feet"
+    },
+    {
+      "kind": "monkey",
+      "name": "Milo Monkey",
+      "emoji": "🐒",
+      "about": "swings his arms"
+    },
+    {
+      "kind": "bluebird",
+      "name": "Bobby Bluebird",
+      "emoji": "🐦",
+      "about": "flaps his wings"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Can you hop like a frog? Hop, hop, hop!",
+        "Jump up high and never stop!",
+        "Can you waddle like a penguin? Waddle, waddle,",
+        "side to side, a wibble-wobble!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        {
+          "word": "HOP",
+          "color": "#3ec43e"
+        },
+        null,
+        {
+          "word": "WADDLE",
+          "color": "#2fa8ff"
+        },
+        null
+      ],
+      "scene": "garden"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Move like the animals, move, move, move!",
+        "Get up now and find your groove!",
+        "Hop and stomp and flap and sway,",
+        "move like the animals every day!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Can you stomp like an elephant? Stomp, stomp, stomp!",
+        "Big, big feet go romp, romp, romp!",
+        "Can you swing like a monkey? Ooh, ooh, ah!",
+        "Swing your arms, hooray, hurrah!"
+      ],
+      "focus": [
+        2,
+        3
+      ],
+      "words": [
+        {
+          "word": "STOMP",
+          "color": "#8e5bff"
+        },
+        null,
+        {
+          "word": "SWING",
+          "color": "#b9773a"
+        },
+        null
+      ],
+      "scene": "jungle"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Move like the animals, move, move, move!",
+        "Get up now and find your groove!",
+        "Hop and stomp and flap and sway,",
+        "move like the animals every day!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Can you flap like a bird? Flap, flap, flap!",
+        "Fly around, then give a clap!",
+        "Now let's do them all, one, two, three,",
+        "move like the animals, follow me!"
+      ],
+      "focus": [
+        4
+      ],
+      "words": [
+        {
+          "word": "FLAP",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "CLAP",
+          "color": "#ff3b3b"
+        },
+        null,
+        null
+      ],
+      "scene": "meadow"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Move like the animals, move, move, move!",
+        "Get up now and find your groove!",
+        "Hop and stomp and flap and sway,",
+        "move like the animals every day!"
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Hop, hop, hop like a frog!",
+        "Waddle, waddle like a penguin!",
+        "Stomp, stomp like an elephant!",
+        "Swing and flap and… FREEZE!"
+      ],
+      "words": [
+        {
+          "word": "HOP",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "WADDLE",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "STOMP",
+          "color": "#8e5bff"
+        },
+        {
+          "word": "FREEZE",
+          "color": "#ff3b3b"
+        }
+      ],
+      "scene": "meadow"
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Move like the animals, move, move, move!",
+        "Get up now and find your groove!",
+        "Hop and stomp and flap and sway,",
+        "move like the animals every day!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Move like the animals, move, move, move!",
+        "Get up now and find your groove!",
+        "Hop and stomp and flap and sway,",
+        "move like the animals every day!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Move, move, hooray!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Move Like the Animals",
+    "shortTitle": "Move Like the Animals! 🐸 Animal Action Song",
+    "longTitle": "Move Like the Animals! 🐸🐧🐘 Animal Action Song for Kids | Hop, Waddle, Stomp | Sunny Sprouts",
+    "hook": "🐸🐧🐘🐒🐦 Hop like a frog, waddle like a penguin, stomp like an elephant! Get up and move!",
+    "about": "An action song with Hopper Frog, Pip Penguin, Ellie Elephant, Milo Monkey and Bobby Bluebird. Kids copy each animal's move.",
+    "learn": [
+      "animal names and how they move",
+      "big body movements: hop, waddle, stomp, swing, flap",
+      "listening and copying",
+      "an active brain break"
+    ],
+    "tags": [
+      "animal action song",
+      "move like the animals",
+      "movement songs for kids",
+      "action songs for toddlers",
+      "animal songs for kids",
+      "brain break songs",
+      "dance song for kids",
+      "animal moves for kids",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#animalsongs",
+      "#actionsongs",
+      "#kidssongs"
+    ],
+    "playlist": "Animal Songs"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "slug": "teddy-bear",
+  "id": "TeddyBearTurn",
+  "audio": "audio/teddy-bear.mp3",
+  "durationFrames": 4560,
+  "scene": "playroom",
+  "sky": "night",
+  "mood": "calm",
+  "styles": [
+    "gentle bouncy nursery rhyme with ukulele and glockenspiel",
+    "softer and sleepier toward the end"
+  ],
+  "title": {
+    "portrait": [
+      "Teddy Bear,",
+      "Teddy Bear"
+    ],
+    "landscape": [
+      "Teddy Bear, Teddy Bear"
+    ]
+  },
+  "outroText": "GOODNIGHT",
+  "cast": [
+    {
+      "kind": "bear",
+      "name": "Teddy Bear",
+      "emoji": "🧸",
+      "about": "turns around and touches the ground"
+    },
+    {
+      "kind": "bunny",
+      "name": "Bella Bunny",
+      "emoji": "🐰",
+      "about": "copies everything Teddy does"
+    },
+    {
+      "kind": "star2",
+      "name": "Twinkle Star",
+      "emoji": "⭐",
+      "about": "lights the way to bed"
+    },
+    {
+      "kind": "moonbuddy",
+      "name": "Luna Moon",
+      "emoji": "🌙",
+      "about": "says it's time to sleep"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Teddy bear, teddy bear, turn around,",
+        "teddy bear, teddy bear, touch the ground.",
+        "Teddy bear, teddy bear, show your shoe,",
+        "teddy bear, teddy bear, that will do!"
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        {
+          "word": "TURN",
+          "color": "#ff3b3b"
+        },
+        {
+          "word": "TOUCH",
+          "color": "#ff8a1f"
+        },
+        {
+          "word": "SHOE",
+          "color": "#2fa8ff"
+        },
+        null
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Teddy bear, teddy bear, play with me,",
+        "teddy bear, teddy bear, one, two, three!",
+        "Teddy bear, teddy bear, soft and slow,",
+        "time for bed, and off we go."
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Teddy bear, teddy bear, reach up high,",
+        "teddy bear, teddy bear, touch the sky.",
+        "Teddy bear, teddy bear, bend down low,",
+        "teddy bear, teddy bear, touch your toe!"
+      ],
+      "focus": [
+        0,
+        1
+      ],
+      "words": [
+        {
+          "word": "REACH",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "SKY",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "BEND",
+          "color": "#8e5bff"
+        },
+        {
+          "word": "TOES",
+          "color": "#ff4f9a"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Teddy bear, teddy bear, play with me,",
+        "teddy bear, teddy bear, one, two, three!",
+        "Teddy bear, teddy bear, soft and slow,",
+        "time for bed, and off we go."
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Teddy bear, teddy bear, climb the stairs,",
+        "teddy bear, teddy bear, brush your hair.",
+        "Teddy bear, teddy bear, turn out the light,",
+        "teddy bear, teddy bear, say goodnight!"
+      ],
+      "focus": [
+        0,
+        3
+      ],
+      "words": [
+        null,
+        null,
+        {
+          "word": "LIGHTS OFF",
+          "color": "#8e5bff"
+        },
+        {
+          "word": "GOODNIGHT",
+          "color": "#2fa8ff"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Teddy bear, teddy bear, play with me,",
+        "teddy bear, teddy bear, one, two, three!",
+        "Teddy bear, teddy bear, soft and slow,",
+        "time for bed, and off we go."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ms": 16000,
+      "lines": [
+        "Pajamas on? Yes!",
+        "Teeth all clean? Yes!",
+        "A big warm hug? Yes!",
+        "Now let's sleep… shhh."
+      ],
+      "focus": [
+        1,
+        2,
+        3
+      ],
+      "words": [
+        {
+          "word": "PAJAMAS",
+          "color": "#2fa8ff"
+        },
+        {
+          "word": "TEETH",
+          "color": "#3ec43e"
+        },
+        {
+          "word": "HUG",
+          "color": "#ff3b3b"
+        },
+        {
+          "word": "SHHH",
+          "color": "#8e5bff"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Teddy bear, teddy bear, play with me,",
+        "teddy bear, teddy bear, one, two, three!",
+        "Teddy bear, teddy bear, soft and slow,",
+        "time for bed, and off we go."
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Teddy bear, teddy bear, play with me,",
+        "teddy bear, teddy bear, one, two, three!",
+        "Teddy bear, teddy bear, soft and slow,",
+        "time for bed, and off we go."
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Goodnight, Teddy."
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Teddy Bear, Teddy Bear",
+    "shortTitle": "Teddy Bear, Teddy Bear 🧸 Turn Around! Bedtime Rhyme",
+    "longTitle": "Teddy Bear, Teddy Bear, Turn Around 🧸🌙 Bedtime Action Song for Toddlers | Sunny Sprouts",
+    "hook": "🧸 Teddy bear, teddy bear, turn around… touch the ground… and say goodnight!",
+    "about": "The classic action rhyme: turn around, touch the ground, reach up high, then lights off and goodnight with Teddy Bear and Bella Bunny.",
+    "learn": [
+      "following simple actions",
+      "body words: shoe, toes, hair",
+      "a bedtime routine: pajamas, teeth, hug, lights off",
+      "calming down after play"
+    ],
+    "tags": [
+      "teddy bear teddy bear turn around",
+      "teddy bear song",
+      "bedtime songs for kids",
+      "action songs for toddlers",
+      "nursery rhymes",
+      "bedtime routine song",
+      "lullaby for toddlers",
+      "goodnight song",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#teddybear",
+      "#bedtime",
+      "#kidssongs"
+    ],
+    "playlist": "Bedtime Lullabies"
+  }
+}

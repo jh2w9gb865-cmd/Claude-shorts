@@ -1,0 +1,60 @@
+1
+00:00:00,000 --> 00:00:00,400
+♪ He rolls around and gives a wink! ♪
+
+2
+00:00:00,400 --> 00:00:04,400
+♪ On the farm, on the farm, ♪
+
+3
+00:00:04,400 --> 00:00:08,400
+♪ hear the animals by the barn! ♪
+
+4
+00:00:08,400 --> 00:00:12,400
+♪ Moo, oink, quack and baa, ♪
+
+5
+00:00:12,400 --> 00:00:16,000
+♪ neigh, neigh, ha, ha, ha! ♪
+
+6
+00:00:16,000 --> 00:00:16,400
+♪ toot, toot, trumpet to the sky! ♪
+
+7
+00:00:16,400 --> 00:00:20,400
+♪ Jungle, jungle jamboree, ♪
+
+8
+00:00:20,400 --> 00:00:24,400
+♪ dance with all your friends and me! ♪
+
+9
+00:00:24,400 --> 00:00:28,400
+♪ Swing and sway and jump around, ♪
+
+10
+00:00:28,400 --> 00:00:32,000
+♪ hear the happy jungle sound! ♪
+
+11
+00:00:32,000 --> 00:00:32,400
+♪ and a roar you just can't miss: ROAR! ♪
+
+12
+00:00:32,400 --> 00:00:36,400
+♪ Dino stomp, dino stomp, ♪
+
+13
+00:00:36,400 --> 00:00:40,400
+♪ stomp, stomp, stomp around! ♪
+
+14
+00:00:40,400 --> 00:00:44,400
+♪ Dino stomp, dino stomp, ♪
+
+15
+00:00:44,400 --> 00:00:48,000
+♪ make a dino sound: ROAR! ♪
+

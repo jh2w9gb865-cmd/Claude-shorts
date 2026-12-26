@@ -1,0 +1,311 @@
+{
+  "slug": "five-little-ducks",
+  "id": "FiveLittleDucks",
+  "audio": "audio/five-little-ducks.mp3",
+  "durationFrames": 5040,
+  "scene": "meadow",
+  "sky": "day",
+  "mood": "party",
+  "styles": [
+    "the traditional Five Little Ducks melody",
+    "warm acoustic guitar and xylophone",
+    "cute duck quack sound effects"
+  ],
+  "title": {
+    "portrait": [
+      "Five Little",
+      "Ducks"
+    ],
+    "landscape": [
+      "Five Little Ducks"
+    ]
+  },
+  "outroText": "QUACK!",
+  "cast": [
+    {
+      "kind": "duck",
+      "name": "Mother Duck",
+      "emoji": "🦆",
+      "about": "calls her ducklings home",
+      "scale": 1.25
+    },
+    {
+      "kind": "duck",
+      "name": "Dibble",
+      "emoji": "🐤",
+      "about": "the first little duck",
+      "scale": 0.7
+    },
+    {
+      "kind": "duck",
+      "name": "Dabble",
+      "emoji": "🐤",
+      "about": "the second little duck",
+      "scale": 0.7
+    },
+    {
+      "kind": "duck",
+      "name": "Dot",
+      "emoji": "🐤",
+      "about": "the third little duck",
+      "scale": 0.7
+    },
+    {
+      "kind": "duck",
+      "name": "Daisy",
+      "emoji": "🐤",
+      "about": "the fourth little duck",
+      "scale": 0.7
+    },
+    {
+      "kind": "duck",
+      "name": "Dash",
+      "emoji": "🐤",
+      "about": "the fifth little duck",
+      "scale": 0.7
+    }
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "ms": 2000
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Five little ducks went out one day,",
+        "over the hill and far away.",
+        "Mother Duck said, 'Quack, quack, quack, quack,'",
+        "but only four little ducks came back."
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        {
+          "word": "5",
+          "color": "#ff3b3b"
+        },
+        null,
+        {
+          "word": "QUACK",
+          "color": "#ffc300"
+        },
+        {
+          "word": "4",
+          "color": "#ff8a1f"
+        }
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Four little ducks went out one day,",
+        "over the hill and far away.",
+        "Mother Duck said, 'Quack, quack, quack, quack,'",
+        "but only three little ducks came back."
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        {
+          "word": "4",
+          "color": "#ff8a1f"
+        },
+        null,
+        null,
+        {
+          "word": "3",
+          "color": "#ffc300"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Quack, quack, quack, quack,",
+        "little ducks, come back!",
+        "Over the hill and far away,",
+        "come home, little ducks, today!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Three little ducks went out one day,",
+        "over the hill and far away.",
+        "Mother Duck said, 'Quack, quack, quack, quack,'",
+        "but only two little ducks came back."
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        {
+          "word": "3",
+          "color": "#ffc300"
+        },
+        null,
+        null,
+        {
+          "word": "2",
+          "color": "#3ec43e"
+        }
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Two little ducks went out one day,",
+        "over the hill and far away.",
+        "Mother Duck said, 'Quack, quack, quack, quack,'",
+        "but only one little duck came back."
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        {
+          "word": "2",
+          "color": "#3ec43e"
+        },
+        null,
+        null,
+        {
+          "word": "1",
+          "color": "#2fa8ff"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Quack, quack, quack, quack,",
+        "little ducks, come back!",
+        "Over the hill and far away,",
+        "come home, little ducks, today!"
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "One little duck went out one day,",
+        "over the hill and far away.",
+        "Mother Duck said, 'Quack, quack, quack, quack,'",
+        "but none of the five little ducks came back."
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        {
+          "word": "1",
+          "color": "#2fa8ff"
+        },
+        null,
+        null,
+        {
+          "word": "0",
+          "color": "#8e5bff"
+        }
+      ]
+    },
+    {
+      "kind": "verse",
+      "ms": 16000,
+      "lines": [
+        "Mother Duck went out one day,",
+        "over the hill and far away.",
+        "She said, 'QUACK, QUACK, QUACK, QUACK!'",
+        "and all of the five little ducks came back!"
+      ],
+      "focus": [
+        0
+      ],
+      "words": [
+        null,
+        null,
+        {
+          "word": "QUACK!",
+          "color": "#ffc300"
+        },
+        {
+          "word": "5!",
+          "color": "#ff3b3b"
+        }
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Quack, quack, quack, quack,",
+        "little ducks, come back!",
+        "Over the hill and far away,",
+        "come home, little ducks, today!"
+      ]
+    },
+    {
+      "kind": "chorus",
+      "ms": 16000,
+      "lines": [
+        "Quack, quack, quack, quack,",
+        "little ducks, come back!",
+        "Over the hill and far away,",
+        "come home, little ducks, today!"
+      ]
+    },
+    {
+      "kind": "outro",
+      "ms": 6000,
+      "lines": [
+        "Quack, quack, hooray!"
+      ]
+    }
+  ],
+  "meta": {
+    "song": "Five Little Ducks",
+    "shortTitle": "Five Little Ducks 🦆 Counting Song for Kids",
+    "longTitle": "Five Little Ducks 🦆🐤 Counting Song for Kids | Count Down from 5 | Nursery Rhymes | Sunny Sprouts",
+    "hook": "🦆🐤 Five little ducks went out one day… how many will come back? Let's count!",
+    "about": "The classic counting rhyme: Mother Duck's five ducklings wander over the hill, and kids count down from five until everyone comes home.",
+    "learn": [
+      "counting down from 5 to 0",
+      "the classic Five Little Ducks nursery rhyme",
+      "duck sounds",
+      "coming home to Mom"
+    ],
+    "tags": [
+      "five little ducks",
+      "5 little ducks",
+      "counting song for kids",
+      "duck song for kids",
+      "nursery rhymes",
+      "counting down song",
+      "animal songs for toddlers",
+      "number song",
+      "kids songs",
+      "songs for kids",
+      "toddler songs",
+      "preschool songs",
+      "nursery rhymes",
+      "sing along songs for kids",
+      "children's songs",
+      "sunny sprouts"
+    ],
+    "hashtags": [
+      "#fivelittleducks",
+      "#countingsong",
+      "#kidssongs"
+    ],
+    "playlist": "Animal Songs"
+  }
+}
