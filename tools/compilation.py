@@ -138,7 +138,7 @@ def read_srt(path):
 def title_of(p):
     kind, s = part_spec(p)
     t = s.get("meta", {}).get("song") if kind == "songs" else None
-    return t or s["title"]["landscape"][0]
+    return t or " ".join(s["title"]["landscape"])
 
 
 def package(slug):
