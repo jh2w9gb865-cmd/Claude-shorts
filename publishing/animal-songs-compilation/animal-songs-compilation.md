@@ -6,12 +6,12 @@ Length: 18:52 · 7 parts · made from finished Sunny Sprouts songs and stories.
 
 **Title**
 ```
-Animal Songs for Kids 🐄🐒🐠 20 Minutes | Farm, Jungle, Pets, Bugs, Ocean & Dinosaurs | Sunny Sprouts
+Animal Songs for Kids 🐄🐒🐠 19 Minutes | Farm, Jungle, Pets, Bugs, Ocean & Dinosaurs | Sunny Sprouts
 ```
 
 **Description**
 ```
-🐄🐒🐶🐞🐠🦖 Moo, ooh-ooh-ah-ah and ROAR! 20 minutes of animal songs and an ocean story!
+🐄🐒🐶🐞🐠🦖 Moo, ooh-ooh-ah-ah and ROAR! 19 minutes of animal songs and an ocean story!
 Farm animals, jungle friends, pets, busy bugs, ocean friends and dinosaurs, plus the Secret Sea Treasure story. Sing the animal sounds and dance along. Ages 2–6.
 
 ⏱ CHAPTERS
@@ -43,8 +43,8 @@ Animal Songs for Kids 🐄🐒 Moo, Ooh-Ooh, Roar! #shorts
 
 **Description**
 ```
-🐄🐒🐶🐞🐠🦖 Moo, ooh-ooh-ah-ah and ROAR! 20 minutes of animal songs and an ocean story!
-▶ Watch the full 18-minute video on our channel!
+🐄🐒🐶🐞🐠🦖 Moo, ooh-ooh-ah-ah and ROAR! 19 minutes of animal songs and an ocean story!
+▶ Watch the full 19-minute video on our channel!
 
 👍 Subscribe to Sunny Sprouts for new songs every week!
 #animalsongs #nurseryrhymes #shorts

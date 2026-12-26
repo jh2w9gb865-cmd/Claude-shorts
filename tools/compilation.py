@@ -200,7 +200,7 @@ Length: {mmss(total)} · {len(ps)} parts · made from finished Sunny Sprouts son
 **Description**
 ```
 {c['hook']}
-▶ Watch the full {int(total // 60)}-minute video on our channel!
+▶ Watch the full {round(total / 60)}-minute video on our channel!
 
 👍 Subscribe to Sunny Sprouts for new songs every week!
 {' '.join(c['hashtags'] + ['#shorts'])}
