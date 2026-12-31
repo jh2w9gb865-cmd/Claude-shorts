@@ -221,6 +221,9 @@ Length: {mmss(total)} · {len(ps)} parts · made from finished Sunny Sprouts son
 def chorus_at(p):
     """Seconds into the part where its first chorus is sung (the best bit for a Short)."""
     kind, s = part_spec(p)
+    if "sections" not in s:  # a story: start at its 3rd spoken line, after the title card
+        lines = read_srt(os.path.join(ROOT, "publishing", p, f"{p}.en.srt"))
+        return max(0.0, lines[min(2, len(lines) - 1)][0] - 0.3)
     t = 0.0
     for x in s["sections"]:
         if x["kind"] == "chorus":
