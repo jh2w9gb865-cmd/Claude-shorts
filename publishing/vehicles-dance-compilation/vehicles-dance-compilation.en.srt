@@ -1,0 +1,1096 @@
+1
+00:00:00,000 --> 00:00:01,200
+♪ [Upbeat music] ♪
+
+2
+00:00:01,200 --> 00:00:05,200
+♪ The little red car goes beep, beep, beep, ♪
+
+3
+00:00:05,200 --> 00:00:09,200
+♪ zooming, zooming down the street! ♪
+
+4
+00:00:09,200 --> 00:00:13,200
+♪ The big yellow bus goes honk, honk, honk, ♪
+
+5
+00:00:13,200 --> 00:00:17,200
+♪ all aboard and ride along! ♪
+
+6
+00:00:17,200 --> 00:00:21,200
+♪ Beep, beep, here we go, ♪
+
+7
+00:00:21,200 --> 00:00:25,200
+♪ fast and slow, on the road! ♪
+
+8
+00:00:25,200 --> 00:00:29,200
+♪ Wheels and wings and whistles too, ♪
+
+9
+00:00:29,200 --> 00:00:33,200
+♪ let's go riding, me and you! ♪
+
+10
+00:00:33,200 --> 00:00:37,200
+♪ The fire truck goes nee-naw, nee-naw, ♪
+
+11
+00:00:37,200 --> 00:00:41,200
+♪ red and shiny, hear it roar! ♪
+
+12
+00:00:41,200 --> 00:00:45,200
+♪ Ladder up and water spray, ♪
+
+13
+00:00:45,200 --> 00:00:49,200
+♪ firefighters save the day! ♪
+
+14
+00:00:49,200 --> 00:00:53,200
+♪ Beep, beep, here we go, ♪
+
+15
+00:00:53,200 --> 00:00:57,200
+♪ fast and slow, on the road! ♪
+
+16
+00:00:57,200 --> 00:01:01,200
+♪ Wheels and wings and whistles too, ♪
+
+17
+00:01:01,200 --> 00:01:05,200
+♪ let's go riding, me and you! ♪
+
+18
+00:01:05,200 --> 00:01:09,200
+♪ The choo-choo train goes choo, choo, choo, ♪
+
+19
+00:01:09,200 --> 00:01:13,200
+♪ chugging down the track for you! ♪
+
+20
+00:01:13,200 --> 00:01:17,200
+♪ The airplane flies up, up so high, ♪
+
+21
+00:01:17,200 --> 00:01:21,200
+♪ zoom, zoom, zoom across the sky! ♪
+
+22
+00:01:21,200 --> 00:01:25,200
+♪ Beep, beep, here we go, ♪
+
+23
+00:01:25,200 --> 00:01:29,200
+♪ fast and slow, on the road! ♪
+
+24
+00:01:29,200 --> 00:01:33,200
+♪ Wheels and wings and whistles too, ♪
+
+25
+00:01:33,200 --> 00:01:37,200
+♪ let's go riding, me and you! ♪
+
+26
+00:01:37,200 --> 00:01:41,200
+♪ Red light, stop! Green light, go! ♪
+
+27
+00:01:41,200 --> 00:01:45,200
+♪ Yellow light means take it slow! ♪
+
+28
+00:01:45,200 --> 00:01:49,200
+♪ Buckle up and hold on tight, ♪
+
+29
+00:01:49,200 --> 00:01:53,200
+♪ everybody ready? Alright! ♪
+
+30
+00:01:53,200 --> 00:01:57,200
+♪ Beep, beep, here we go, ♪
+
+31
+00:01:57,200 --> 00:02:01,200
+♪ fast and slow, on the road! ♪
+
+32
+00:02:01,200 --> 00:02:05,200
+♪ Wheels and wings and whistles too, ♪
+
+33
+00:02:05,200 --> 00:02:09,200
+♪ let's go riding, me and you! ♪
+
+34
+00:02:09,200 --> 00:02:13,200
+♪ Beep, beep, here we go, ♪
+
+35
+00:02:13,200 --> 00:02:17,200
+♪ fast and slow, on the road! ♪
+
+36
+00:02:17,200 --> 00:02:21,200
+♪ Wheels and wings and whistles too, ♪
+
+37
+00:02:21,200 --> 00:02:25,200
+♪ let's go riding, me and you! ♪
+
+38
+00:02:25,200 --> 00:02:31,200
+♪ Beep, beep, hooray! ♪
+
+39
+00:02:31,253 --> 00:02:32,453
+♪ [Upbeat music] ♪
+
+40
+00:02:32,453 --> 00:02:36,453
+♪ Dig, dig, dig goes the digger, ♪
+
+41
+00:02:36,453 --> 00:02:40,453
+♪ scoop the dirt and make it bigger! ♪
+
+42
+00:02:40,453 --> 00:02:44,453
+♪ Up goes the arm and down it goes, ♪
+
+43
+00:02:44,453 --> 00:02:48,453
+♪ scoop, scoop, scoop in tidy rows! ♪
+
+44
+00:02:48,453 --> 00:02:52,453
+♪ Dig, dig, diggers working all day, ♪
+
+45
+00:02:52,453 --> 00:02:56,453
+♪ rumble, rumble, out of the way! ♪
+
+46
+00:02:56,453 --> 00:03:00,453
+♪ Push it, dump it, mix it round, ♪
+
+47
+00:03:00,453 --> 00:03:04,453
+♪ building something on the ground! ♪
+
+48
+00:03:04,453 --> 00:03:08,453
+♪ The dump truck rolls with a heavy load, ♪
+
+49
+00:03:08,453 --> 00:03:12,453
+♪ rumble, rumble down the road! ♪
+
+50
+00:03:12,453 --> 00:03:16,453
+♪ Tip it up and dump, dump, dump, ♪
+
+51
+00:03:16,453 --> 00:03:20,453
+♪ the dirt comes down in a great big lump! ♪
+
+52
+00:03:20,453 --> 00:03:24,453
+♪ Dig, dig, diggers working all day, ♪
+
+53
+00:03:24,453 --> 00:03:28,453
+♪ rumble, rumble, out of the way! ♪
+
+54
+00:03:28,453 --> 00:03:32,453
+♪ Push it, dump it, mix it round, ♪
+
+55
+00:03:32,453 --> 00:03:36,453
+♪ building something on the ground! ♪
+
+56
+00:03:36,453 --> 00:03:40,453
+♪ The bulldozer pushes, push, push, push, ♪
+
+57
+00:03:40,453 --> 00:03:44,453
+♪ moving rocks with a mighty whoosh! ♪
+
+58
+00:03:44,453 --> 00:03:48,453
+♪ The mixer spins round, round, round, ♪
+
+59
+00:03:48,453 --> 00:03:52,453
+♪ mixing cement to pour on the ground! ♪
+
+60
+00:03:52,453 --> 00:03:56,453
+♪ Dig, dig, diggers working all day, ♪
+
+61
+00:03:56,453 --> 00:04:00,453
+♪ rumble, rumble, out of the way! ♪
+
+62
+00:04:00,453 --> 00:04:04,453
+♪ Push it, dump it, mix it round, ♪
+
+63
+00:04:04,453 --> 00:04:08,453
+♪ building something on the ground! ♪
+
+64
+00:04:08,453 --> 00:04:12,453
+♪ Beep, beep, backing up! Beep, beep! ♪
+
+65
+00:04:12,453 --> 00:04:16,453
+♪ Hard hats on! Click! ♪
+
+66
+00:04:16,453 --> 00:04:20,453
+♪ Safety first, everyone! ♪
+
+67
+00:04:20,453 --> 00:04:24,453
+♪ Let's build it up! Hooray! ♪
+
+68
+00:04:24,453 --> 00:04:28,453
+♪ Dig, dig, diggers working all day, ♪
+
+69
+00:04:28,453 --> 00:04:32,453
+♪ rumble, rumble, out of the way! ♪
+
+70
+00:04:32,453 --> 00:04:36,453
+♪ Push it, dump it, mix it round, ♪
+
+71
+00:04:36,453 --> 00:04:40,453
+♪ building something on the ground! ♪
+
+72
+00:04:40,453 --> 00:04:44,453
+♪ Dig, dig, diggers working all day, ♪
+
+73
+00:04:44,453 --> 00:04:48,453
+♪ rumble, rumble, out of the way! ♪
+
+74
+00:04:48,453 --> 00:04:52,453
+♪ Push it, dump it, mix it round, ♪
+
+75
+00:04:52,453 --> 00:04:56,453
+♪ building something on the ground! ♪
+
+76
+00:04:56,453 --> 00:05:02,453
+♪ Dig, dig, hooray! ♪
+
+77
+00:05:02,506 --> 00:05:03,706
+♪ [Upbeat music] ♪
+
+78
+00:05:03,706 --> 00:05:07,706
+♪ The airplane zooms above the town, ♪
+
+79
+00:05:07,706 --> 00:05:11,706
+♪ up, up high and round and round! ♪
+
+80
+00:05:11,706 --> 00:05:15,706
+♪ The red balloon floats light and free, ♪
+
+81
+00:05:15,706 --> 00:05:19,706
+♪ wave hello and fly with me! ♪
+
+82
+00:05:19,706 --> 00:05:23,706
+♪ Up, up and away we go, ♪
+
+83
+00:05:23,706 --> 00:05:27,706
+♪ flying high and flying low! ♪
+
+84
+00:05:27,706 --> 00:05:31,706
+♪ Spread your wings and touch the sky, ♪
+
+85
+00:05:31,706 --> 00:05:35,706
+♪ everybody, let's go fly! ♪
+
+86
+00:05:35,706 --> 00:05:39,706
+♪ The butterfly goes flap, flap, flap, ♪
+
+87
+00:05:39,706 --> 00:05:43,706
+♪ over flowers, then she naps! ♪
+
+88
+00:05:43,706 --> 00:05:47,706
+♪ The parrot flies from tree to tree, ♪
+
+89
+00:05:47,706 --> 00:05:51,706
+♪ squawk, squawk, hello! Copy me! ♪
+
+90
+00:05:51,706 --> 00:05:55,706
+♪ Up, up and away we go, ♪
+
+91
+00:05:55,706 --> 00:05:59,706
+♪ flying high and flying low! ♪
+
+92
+00:05:59,706 --> 00:06:03,706
+♪ Spread your wings and touch the sky, ♪
+
+93
+00:06:03,706 --> 00:06:07,706
+♪ everybody, let's go fly! ♪
+
+94
+00:06:07,706 --> 00:06:11,706
+♪ Here comes the rocket, big and loud, ♪
+
+95
+00:06:11,706 --> 00:06:15,706
+♪ zooming past the fluffy clouds! ♪
+
+96
+00:06:15,706 --> 00:06:19,706
+♪ Five, four, three, two, one, go! ♪
+
+97
+00:06:19,706 --> 00:06:23,706
+♪ Wave goodbye to the world below! ♪
+
+98
+00:06:23,706 --> 00:06:27,706
+♪ Up, up and away we go, ♪
+
+99
+00:06:27,706 --> 00:06:31,706
+♪ flying high and flying low! ♪
+
+100
+00:06:31,706 --> 00:06:35,706
+♪ Spread your wings and touch the sky, ♪
+
+101
+00:06:35,706 --> 00:06:39,706
+♪ everybody, let's go fly! ♪
+
+102
+00:06:39,706 --> 00:06:43,706
+♪ Arms out wide, like airplane wings! ♪
+
+103
+00:06:43,706 --> 00:06:47,706
+♪ Float so soft like balloon strings! ♪
+
+104
+00:06:47,706 --> 00:06:51,706
+♪ Flap, flap, flap, now flutter by, ♪
+
+105
+00:06:51,706 --> 00:06:55,706
+♪ jump up high and touch the sky! ♪
+
+106
+00:06:55,706 --> 00:06:59,706
+♪ Up, up and away we go, ♪
+
+107
+00:06:59,706 --> 00:07:03,706
+♪ flying high and flying low! ♪
+
+108
+00:07:03,706 --> 00:07:07,706
+♪ Spread your wings and touch the sky, ♪
+
+109
+00:07:07,706 --> 00:07:11,706
+♪ everybody, let's go fly! ♪
+
+110
+00:07:11,706 --> 00:07:15,706
+♪ Up, up and away we go, ♪
+
+111
+00:07:15,706 --> 00:07:19,706
+♪ flying high and flying low! ♪
+
+112
+00:07:19,706 --> 00:07:23,706
+♪ Spread your wings and touch the sky, ♪
+
+113
+00:07:23,706 --> 00:07:27,706
+♪ everybody, let's go fly! ♪
+
+114
+00:07:27,706 --> 00:07:33,706
+♪ Up, up and away! ♪
+
+115
+00:07:33,759 --> 00:07:34,959
+♪ [Upbeat music] ♪
+
+116
+00:07:34,959 --> 00:07:38,959
+♪ Red means stop, stop, stop! ♪
+
+117
+00:07:38,959 --> 00:07:42,959
+♪ Yellow means wait, don't hop! ♪
+
+118
+00:07:42,959 --> 00:07:46,959
+♪ Green means go, go, go! ♪
+
+119
+00:07:46,959 --> 00:07:50,959
+♪ Now you know, now you know! ♪
+
+120
+00:07:50,959 --> 00:07:54,959
+♪ Stop, look and listen ♪
+
+121
+00:07:54,959 --> 00:07:58,959
+♪ before you cross the street! ♪
+
+122
+00:07:58,959 --> 00:08:02,959
+♪ Hold a grown-up's hand ♪
+
+123
+00:08:02,959 --> 00:08:06,959
+♪ and walk with careful feet! ♪
+
+124
+00:08:06,959 --> 00:08:10,959
+♪ Look to the left, look to the right, ♪
+
+125
+00:08:10,959 --> 00:08:14,959
+♪ look again! Is a car in sight? ♪
+
+126
+00:08:14,959 --> 00:08:18,959
+♪ Listen, listen, what do you hear? ♪
+
+127
+00:08:18,959 --> 00:08:22,959
+♪ Vroom, vroom! Wait till it's clear! ♪
+
+128
+00:08:22,959 --> 00:08:26,959
+♪ Stop, look and listen ♪
+
+129
+00:08:26,959 --> 00:08:30,959
+♪ before you cross the street! ♪
+
+130
+00:08:30,959 --> 00:08:34,959
+♪ Hold a grown-up's hand ♪
+
+131
+00:08:34,959 --> 00:08:38,959
+♪ and walk with careful feet! ♪
+
+132
+00:08:38,959 --> 00:08:42,959
+♪ Buckle up when you ride in the car, ♪
+
+133
+00:08:42,959 --> 00:08:46,959
+♪ click, click, safe, near or far! ♪
+
+134
+00:08:46,959 --> 00:08:50,959
+♪ Sit in your seat and hold on tight, ♪
+
+135
+00:08:50,959 --> 00:08:54,959
+♪ be a safety star, that's right! ♪
+
+136
+00:08:54,959 --> 00:08:58,959
+♪ Stop, look and listen ♪
+
+137
+00:08:58,959 --> 00:09:02,959
+♪ before you cross the street! ♪
+
+138
+00:09:02,959 --> 00:09:06,959
+♪ Hold a grown-up's hand ♪
+
+139
+00:09:06,959 --> 00:09:10,959
+♪ and walk with careful feet! ♪
+
+140
+00:09:10,959 --> 00:09:14,959
+♪ Stop! Stop, stop! ♪
+
+141
+00:09:14,959 --> 00:09:18,959
+♪ Look! Look left, look right! ♪
+
+142
+00:09:18,959 --> 00:09:22,959
+♪ Listen! Shh, listen! ♪
+
+143
+00:09:22,959 --> 00:09:26,959
+♪ Now cross with a grown-up! ♪
+
+144
+00:09:26,959 --> 00:09:30,959
+♪ Stop, look and listen ♪
+
+145
+00:09:30,959 --> 00:09:34,959
+♪ before you cross the street! ♪
+
+146
+00:09:34,959 --> 00:09:38,959
+♪ Hold a grown-up's hand ♪
+
+147
+00:09:38,959 --> 00:09:42,959
+♪ and walk with careful feet! ♪
+
+148
+00:09:42,959 --> 00:09:46,959
+♪ Stop, look and listen ♪
+
+149
+00:09:46,959 --> 00:09:50,959
+♪ before you cross the street! ♪
+
+150
+00:09:50,959 --> 00:09:54,959
+♪ Hold a grown-up's hand ♪
+
+151
+00:09:54,959 --> 00:09:58,959
+♪ and walk with careful feet! ♪
+
+152
+00:09:58,959 --> 00:10:04,959
+♪ Safety star! ♪
+
+153
+00:10:05,012 --> 00:10:06,212
+♪ [Music] ♪
+
+154
+00:10:06,212 --> 00:10:09,712
+♪ Wiggle your arms and wiggle your toes, ♪
+
+155
+00:10:09,712 --> 00:10:13,212
+♪ wiggle your tummy, wiggle your nose! ♪
+
+156
+00:10:13,212 --> 00:10:16,712
+♪ When the music stops, you stand so still... ♪
+
+157
+00:10:16,712 --> 00:10:20,212
+♪ FREEZE! ♪
+
+158
+00:10:20,212 --> 00:10:22,212
+♪ [Music] ♪
+
+159
+00:10:22,212 --> 00:10:25,712
+♪ Dance, dance, everybody dance, ♪
+
+160
+00:10:25,712 --> 00:10:29,212
+♪ wiggle, jiggle, jump and prance! ♪
+
+161
+00:10:29,212 --> 00:10:32,712
+♪ Move your body all around, ♪
+
+162
+00:10:32,712 --> 00:10:36,212
+♪ and FREEZE! Don't make a sound! ♪
+
+163
+00:10:36,212 --> 00:10:38,212
+♪ [Music] ♪
+
+164
+00:10:38,212 --> 00:10:41,712
+♪ Jump, jump, jump like a frog, ♪
+
+165
+00:10:41,712 --> 00:10:45,212
+♪ hop, hop, hop over a log! ♪
+
+166
+00:10:45,212 --> 00:10:48,712
+♪ When the music stops, don't move at all... ♪
+
+167
+00:10:48,712 --> 00:10:52,212
+♪ FREEZE! ♪
+
+168
+00:10:52,212 --> 00:10:54,212
+♪ [Music] ♪
+
+169
+00:10:54,212 --> 00:10:57,712
+♪ Dance, dance, everybody dance, ♪
+
+170
+00:10:57,712 --> 00:11:01,212
+♪ wiggle, jiggle, jump and prance! ♪
+
+171
+00:11:01,212 --> 00:11:04,712
+♪ Move your body all around, ♪
+
+172
+00:11:04,712 --> 00:11:08,212
+♪ and FREEZE! Don't make a sound! ♪
+
+173
+00:11:08,212 --> 00:11:10,212
+♪ [Music] ♪
+
+174
+00:11:10,212 --> 00:11:13,712
+♪ Waddle, waddle like a penguin, ♪
+
+175
+00:11:13,712 --> 00:11:17,212
+♪ side to side, now keep on goin'! ♪
+
+176
+00:11:17,212 --> 00:11:20,712
+♪ When the music stops, be a statue tall... ♪
+
+177
+00:11:20,712 --> 00:11:24,212
+♪ FREEZE! ♪
+
+178
+00:11:24,212 --> 00:11:26,212
+♪ [Music] ♪
+
+179
+00:11:26,212 --> 00:11:29,712
+♪ Dance, dance, everybody dance, ♪
+
+180
+00:11:29,712 --> 00:11:33,212
+♪ wiggle, jiggle, jump and prance! ♪
+
+181
+00:11:33,212 --> 00:11:36,712
+♪ Move your body all around, ♪
+
+182
+00:11:36,712 --> 00:11:40,212
+♪ and FREEZE! Don't make a sound! ♪
+
+183
+00:11:40,212 --> 00:11:42,212
+♪ [Music] ♪
+
+184
+00:11:42,212 --> 00:11:45,712
+♪ Bunny hops and spins around, ♪
+
+185
+00:11:45,712 --> 00:11:49,212
+♪ bear goes stomping on the ground! ♪
+
+186
+00:11:49,212 --> 00:11:52,712
+♪ Now in slow motion, slow, slow, slow... ♪
+
+187
+00:11:52,712 --> 00:11:56,212
+♪ FREEZE! ♪
+
+188
+00:11:56,212 --> 00:11:58,212
+♪ [Music] ♪
+
+189
+00:11:58,212 --> 00:12:01,712
+♪ Dance, dance, everybody dance, ♪
+
+190
+00:12:01,712 --> 00:12:05,212
+♪ wiggle, jiggle, jump and prance! ♪
+
+191
+00:12:05,212 --> 00:12:08,712
+♪ Move your body all around, ♪
+
+192
+00:12:08,712 --> 00:12:12,212
+♪ and FREEZE! Don't make a sound! ♪
+
+193
+00:12:12,212 --> 00:12:14,212
+♪ [Music] ♪
+
+194
+00:12:14,212 --> 00:12:17,712
+♪ Dance, dance, everybody dance, ♪
+
+195
+00:12:17,712 --> 00:12:21,212
+♪ wiggle, jiggle, jump and prance! ♪
+
+196
+00:12:21,212 --> 00:12:24,712
+♪ Move your body all around, ♪
+
+197
+00:12:24,712 --> 00:12:28,212
+♪ and FREEZE! Don't make a sound! ♪
+
+198
+00:12:28,212 --> 00:12:34,212
+♪ And FREEZE! Hooray! ♪
+
+199
+00:12:34,265 --> 00:12:35,465
+♪ [Upbeat music] ♪
+
+200
+00:12:35,465 --> 00:12:39,465
+♪ I'm a little monster, purple and round, ♪
+
+201
+00:12:39,465 --> 00:12:43,465
+♪ with one big eye, I look around! ♪
+
+202
+00:12:43,465 --> 00:12:47,465
+♪ I'm a fuzzy monster, green as a pea, ♪
+
+203
+00:12:47,465 --> 00:12:51,465
+♪ with three big eyes, I see, see, see! ♪
+
+204
+00:12:51,465 --> 00:12:55,465
+♪ Do the silly monster dance, ♪
+
+205
+00:12:55,465 --> 00:12:59,465
+♪ stomp, stomp, wiggle and prance! ♪
+
+206
+00:12:59,465 --> 00:13:03,465
+♪ Make a funny monster face ♪
+
+207
+00:13:03,465 --> 00:13:07,465
+♪ and dance all over the place! ♪
+
+208
+00:13:07,465 --> 00:13:11,465
+♪ I'm a blue monster, fuzzy and tall, ♪
+
+209
+00:13:11,465 --> 00:13:15,465
+♪ I give the biggest hugs of all! ♪
+
+210
+00:13:15,465 --> 00:13:19,465
+♪ Stomp, stomp, stomp my feet, ♪
+
+211
+00:13:19,465 --> 00:13:23,465
+♪ monster dancing to the beat! ♪
+
+212
+00:13:23,465 --> 00:13:27,465
+♪ Do the silly monster dance, ♪
+
+213
+00:13:27,465 --> 00:13:31,465
+♪ stomp, stomp, wiggle and prance! ♪
+
+214
+00:13:31,465 --> 00:13:35,465
+♪ Make a funny monster face ♪
+
+215
+00:13:35,465 --> 00:13:39,465
+♪ and dance all over the place! ♪
+
+216
+00:13:39,465 --> 00:13:43,465
+♪ I'm an orange monster, I love to spin, ♪
+
+217
+00:13:43,465 --> 00:13:47,465
+♪ round and round with a great big grin! ♪
+
+218
+00:13:47,465 --> 00:13:51,465
+♪ I'm a pink monster, I love to clap, ♪
+
+219
+00:13:51,465 --> 00:13:55,465
+♪ clap, clap, clap, and snap, snap, snap! ♪
+
+220
+00:13:55,465 --> 00:13:59,465
+♪ Do the silly monster dance, ♪
+
+221
+00:13:59,465 --> 00:14:03,465
+♪ stomp, stomp, wiggle and prance! ♪
+
+222
+00:14:03,465 --> 00:14:07,465
+♪ Make a funny monster face ♪
+
+223
+00:14:07,465 --> 00:14:11,465
+♪ and dance all over the place! ♪
+
+224
+00:14:11,465 --> 00:14:15,465
+♪ Monsters, make a growly face! Rawr! ♪
+
+225
+00:14:15,465 --> 00:14:19,465
+♪ Now a silly face! Bleh! ♪
+
+226
+00:14:19,465 --> 00:14:23,465
+♪ Now a happy face! Hee, hee! ♪
+
+227
+00:14:23,465 --> 00:14:27,465
+♪ Monsters are our friends! Yay! ♪
+
+228
+00:14:27,465 --> 00:14:31,465
+♪ Do the silly monster dance, ♪
+
+229
+00:14:31,465 --> 00:14:35,465
+♪ stomp, stomp, wiggle and prance! ♪
+
+230
+00:14:35,465 --> 00:14:39,465
+♪ Make a funny monster face ♪
+
+231
+00:14:39,465 --> 00:14:43,465
+♪ and dance all over the place! ♪
+
+232
+00:14:43,465 --> 00:14:47,465
+♪ Do the silly monster dance, ♪
+
+233
+00:14:47,465 --> 00:14:51,465
+♪ stomp, stomp, wiggle and prance! ♪
+
+234
+00:14:51,465 --> 00:14:55,465
+♪ Make a funny monster face ♪
+
+235
+00:14:55,465 --> 00:14:59,465
+♪ and dance all over the place! ♪
+
+236
+00:14:59,465 --> 00:15:05,465
+♪ Monster dance, hooray! ♪
+
+237
+00:15:05,518 --> 00:15:06,718
+♪ [Upbeat music] ♪
+
+238
+00:15:06,718 --> 00:15:10,718
+♪ Here's the cake with candles, one, two, three, ♪
+
+239
+00:15:10,718 --> 00:15:14,718
+♪ make a wish and count with me! ♪
+
+240
+00:15:14,718 --> 00:15:18,718
+♪ Balloons go up, up, up so high, ♪
+
+241
+00:15:18,718 --> 00:15:22,718
+♪ red and blue up in the sky! ♪
+
+242
+00:15:22,718 --> 00:15:26,718
+♪ It's party time, it's party time, ♪
+
+243
+00:15:26,718 --> 00:15:30,718
+♪ hip, hip, hooray, let's dance in line! ♪
+
+244
+00:15:30,718 --> 00:15:34,718
+♪ Hats and cake and games to play, ♪
+
+245
+00:15:34,718 --> 00:15:38,718
+♪ it's a happy, happy, happy day! ♪
+
+246
+00:15:38,718 --> 00:15:42,718
+♪ What's inside this present box? ♪
+
+247
+00:15:42,718 --> 00:15:46,718
+♪ Shake it, shake it! Is it socks? ♪
+
+248
+00:15:46,718 --> 00:15:50,718
+♪ Pull the ribbon, open wide, ♪
+
+249
+00:15:50,718 --> 00:15:54,718
+♪ look, a teddy bear inside! ♪
+
+250
+00:15:54,718 --> 00:15:58,718
+♪ It's party time, it's party time, ♪
+
+251
+00:15:58,718 --> 00:16:02,718
+♪ hip, hip, hooray, let's dance in line! ♪
+
+252
+00:16:02,718 --> 00:16:06,718
+♪ Hats and cake and games to play, ♪
+
+253
+00:16:06,718 --> 00:16:10,718
+♪ it's a happy, happy, happy day! ♪
+
+254
+00:16:10,718 --> 00:16:14,718
+♪ Bunny hops to the party, hop, hop, hop! ♪
+
+255
+00:16:14,718 --> 00:16:18,718
+♪ Bear does a dance and doesn't stop! ♪
+
+256
+00:16:18,718 --> 00:16:22,718
+♪ Pass the cake and share a slice, ♪
+
+257
+00:16:22,718 --> 00:16:26,718
+♪ sharing with friends is extra nice! ♪
+
+258
+00:16:26,718 --> 00:16:30,718
+♪ It's party time, it's party time, ♪
+
+259
+00:16:30,718 --> 00:16:34,718
+♪ hip, hip, hooray, let's dance in line! ♪
+
+260
+00:16:34,718 --> 00:16:38,718
+♪ Hats and cake and games to play, ♪
+
+261
+00:16:38,718 --> 00:16:42,718
+♪ it's a happy, happy, happy day! ♪
+
+262
+00:16:42,718 --> 00:16:46,718
+♪ Blow the candles, one, two, three! Whoosh! ♪
+
+263
+00:16:46,718 --> 00:16:50,718
+♪ Everybody, clap with me! ♪
+
+264
+00:16:50,718 --> 00:16:54,718
+♪ Jump up high and touch the sky, ♪
+
+265
+00:16:54,718 --> 00:16:58,718
+♪ wave your party hats up high! ♪
+
+266
+00:16:58,718 --> 00:17:02,718
+♪ It's party time, it's party time, ♪
+
+267
+00:17:02,718 --> 00:17:06,718
+♪ hip, hip, hooray, let's dance in line! ♪
+
+268
+00:17:06,718 --> 00:17:10,718
+♪ Hats and cake and games to play, ♪
+
+269
+00:17:10,718 --> 00:17:14,718
+♪ it's a happy, happy, happy day! ♪
+
+270
+00:17:14,718 --> 00:17:18,718
+♪ It's party time, it's party time, ♪
+
+271
+00:17:18,718 --> 00:17:22,718
+♪ hip, hip, hooray, let's dance in line! ♪
+
+272
+00:17:22,718 --> 00:17:26,718
+♪ Hats and cake and games to play, ♪
+
+273
+00:17:26,718 --> 00:17:30,718
+♪ it's a happy, happy, happy day! ♪
+
+274
+00:17:30,718 --> 00:17:36,718
+♪ Party time, hooray! ♪
+

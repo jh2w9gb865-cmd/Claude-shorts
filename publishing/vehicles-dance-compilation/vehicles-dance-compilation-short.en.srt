@@ -1,0 +1,48 @@
+1
+00:00:00,400 --> 00:00:04,400
+♪ Beep, beep, here we go, ♪
+
+2
+00:00:04,400 --> 00:00:08,400
+♪ fast and slow, on the road! ♪
+
+3
+00:00:08,400 --> 00:00:12,400
+♪ Wheels and wings and whistles too, ♪
+
+4
+00:00:12,400 --> 00:00:16,000
+♪ let's go riding, me and you! ♪
+
+5
+00:00:16,400 --> 00:00:20,400
+♪ Dig, dig, diggers working all day, ♪
+
+6
+00:00:20,400 --> 00:00:24,400
+♪ rumble, rumble, out of the way! ♪
+
+7
+00:00:24,400 --> 00:00:28,400
+♪ Push it, dump it, mix it round, ♪
+
+8
+00:00:28,400 --> 00:00:32,000
+♪ building something on the ground! ♪
+
+9
+00:00:32,400 --> 00:00:36,400
+♪ Do the silly monster dance, ♪
+
+10
+00:00:36,400 --> 00:00:40,400
+♪ stomp, stomp, wiggle and prance! ♪
+
+11
+00:00:40,400 --> 00:00:44,400
+♪ Make a funny monster face ♪
+
+12
+00:00:44,400 --> 00:00:48,000
+♪ and dance all over the place! ♪
+
