@@ -157,6 +157,7 @@ def package(slug):
         for i, (a, b, txt) in enumerate(lines, 1):
             fh.write(f"{i}\n{ts(a)} --> {ts(b)}\n{txt}\n\n")
     total = ps[-1]["start"] + ps[-1]["dur"]
+    c = {k: (v.replace("{MIN}", str(round(total / 60))) if isinstance(v, str) else v) for k, v in c.items()}
     chapters = "\n".join(f"{mmss(x['start'])} {title_of(x['slug'])}" for x in ps)
     tags_r = ", ".join(c["tags"] + ["sunny sprouts"])
     tags_s = ", ".join(c["tags"] + ["shorts"])

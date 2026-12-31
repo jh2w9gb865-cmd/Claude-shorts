@@ -5,9 +5,9 @@
       "Bedtime Songs",
       "& Stories"
     ],
-    "longTitle": "Bedtime Songs & Stories for Kids 🌙 21 Minutes | Lullaby, Bath Time & Sleepy Stories | Sunny Sprouts",
+    "longTitle": "Bedtime Songs & Stories for Kids 🌙 {MIN} Minutes | Lullaby, Bath Time & Sleepy Stories | Sunny Sprouts",
     "shortTitle": "Bedtime Songs & Stories 🌙⭐ for Kids",
-    "hook": "🌙⭐🛁 Bath, teeth, a sleepy story and a soft lullaby: 21 minutes of calm bedtime songs and stories!",
+    "hook": "🌙⭐🛁 Bath, teeth, a sleepy story and a soft lullaby: {MIN} minutes of calm bedtime songs and stories!",
     "about": "A whole bedtime routine: bath time, brushing teeth, Polo's bedtime story, the Goodnight Sleepy Stars lullaby, Pippa's lost star and the little rain cloud.",
     "tags": [
       "bedtime songs for kids",
@@ -52,9 +52,9 @@
       "Animal Songs",
       "for Kids!"
     ],
-    "longTitle": "Animal Songs for Kids 🐄🐒🐠 19 Minutes | Farm, Jungle, Pets, Bugs, Ocean & Dinosaurs | Sunny Sprouts",
+    "longTitle": "Animal Songs for Kids 🐄🐒🐠 {MIN} Minutes | Farm, Jungle, Pets, Bugs, Ocean & Dinosaurs | Sunny Sprouts",
     "shortTitle": "Animal Songs for Kids 🐄🐒 Moo, Ooh-Ooh, Roar!",
-    "hook": "🐄🐒🐶🐞🐠🦖 Moo, ooh-ooh-ah-ah and ROAR! 19 minutes of animal songs and an ocean story!",
+    "hook": "🐄🐒🐶🐞🐠🦖 Moo, ooh-ooh-ah-ah and ROAR! {MIN} minutes of animal songs and an ocean story!",
     "about": "Farm animals, jungle friends, pets, busy bugs, ocean friends and dinosaurs, plus the Secret Sea Treasure story. Sing the animal sounds and dance along.",
     "tags": [
       "animal songs for kids",
@@ -92,6 +92,198 @@
       "farm-animals",
       "jungle-jamboree",
       "dino-stomp"
+    ]
+  },
+  "bedtime-stories-compilation": {
+    "title": "Bedtime Stories for Kids",
+    "artTitle": [
+      "Bedtime Stories",
+      "for Kids"
+    ],
+    "longTitle": "Bedtime Stories for Kids 🌙📖 {MIN} Minutes | 4 Calm Cartoon Stories for Toddlers | Sunny Sprouts",
+    "shortTitle": "Bedtime Stories for Kids 🌙📖 Sleepy Cartoon Stories",
+    "hook": "🌙📖 Four calm cartoon bedtime stories in a row: {MIN} minutes of cozy stories for little ones!",
+    "about": "Polo can't sleep, Pippa finds a lost star, a little rain cloud learns why rain matters, and friends find a secret sea treasure.",
+    "tags": [
+      "bedtime stories for kids",
+      "bedtime stories",
+      "stories for toddlers",
+      "cartoon stories for kids",
+      "kids stories",
+      "sleep stories for kids",
+      "short stories for kids",
+      "calm stories for kids",
+      "story time"
+    ],
+    "hashtags": [
+      "#bedtimestories",
+      "#storytime"
+    ],
+    "playlist": "Bedtime Stories",
+    "bg": "#1d2160",
+    "parts": [
+      "polo-cant-sleep",
+      "lost-star",
+      "little-rain-cloud",
+      "sea-treasure"
+    ],
+    "artFrom": [
+      "polo-cant-sleep",
+      "lost-star",
+      "little-rain-cloud",
+      "sea-treasure"
+    ],
+    "shortFrom": [
+      "polo-cant-sleep",
+      "lost-star",
+      "sea-treasure"
+    ]
+  },
+  "learning-songs-compilation": {
+    "title": "Learning Songs for Kids",
+    "artTitle": [
+      "Learning Songs",
+      "for Kids!"
+    ],
+    "longTitle": "Learning Songs for Toddlers 🔤🔢 ABC, Numbers, Shapes, Days & More | {MIN} Minutes | Sunny Sprouts",
+    "shortTitle": "Learning Songs for Kids 🔤🔢 ABC, 123, Shapes!",
+    "hook": "🔤🔢🔺 ABC, 1 to 10, shapes, days of the week and more: a big learning sing-along!",
+    "about": "Eight preschool learning songs in a row: the alphabet, counting, shapes, colors, opposites, body parts, days of the week and space.",
+    "tags": [
+      "learning songs for toddlers",
+      "preschool learning songs",
+      "abc song",
+      "counting song",
+      "shapes song",
+      "days of the week song",
+      "educational songs for kids",
+      "kids songs compilation",
+      "toddler learning video"
+    ],
+    "hashtags": [
+      "#learningsongs",
+      "#preschool"
+    ],
+    "playlist": "Learning Songs",
+    "bg": "#2f6fd6",
+    "parts": [
+      "abc-parade",
+      "count-to-ten",
+      "shapes",
+      "ice-cream-colors",
+      "opposites",
+      "head-tummy",
+      "days-of-week",
+      "blast-off"
+    ],
+    "artFrom": [
+      "abc-parade",
+      "count-to-ten",
+      "shapes",
+      "blast-off"
+    ],
+    "shortFrom": [
+      "abc-parade",
+      "count-to-ten",
+      "shapes"
+    ]
+  },
+  "healthy-habits-compilation": {
+    "title": "Healthy Habits & Good Manners Songs",
+    "artTitle": [
+      "Healthy Habits",
+      "& Manners"
+    ],
+    "longTitle": "Healthy Habits Songs for Kids 🧼🪥 Wash Hands, Brush Teeth, Magic Words & More | {MIN} Minutes | Sunny Sprouts",
+    "shortTitle": "Healthy Habits Songs 🧼🪥 Wash, Brush, Say Please!",
+    "hook": "🧼🪥🥞 Wash your hands, eat your fruit, clean up, brush your teeth and say please: good habits all day long!",
+    "about": "A whole day of good habits in songs: washing hands, breakfast, fruit, tidying up, magic words, sharing, feelings, bath time and brushing teeth.",
+    "tags": [
+      "healthy habits songs",
+      "wash your hands song",
+      "brush your teeth song",
+      "good manners song",
+      "clean up song",
+      "kids routine songs",
+      "toddler songs",
+      "preschool songs",
+      "kids songs compilation"
+    ],
+    "hashtags": [
+      "#healthyhabits",
+      "#goodmanners"
+    ],
+    "playlist": "Healthy Habits Songs",
+    "bg": "#14a3a8",
+    "parts": [
+      "wash-hands",
+      "pancake-breakfast",
+      "fruit-squad",
+      "clean-up",
+      "magic-words",
+      "sharing-is-caring",
+      "feelings",
+      "bath-time",
+      "brush-teeth"
+    ],
+    "artFrom": [
+      "wash-hands",
+      "brush-teeth",
+      "magic-words",
+      "fruit-squad"
+    ],
+    "shortFrom": [
+      "wash-hands",
+      "brush-teeth",
+      "magic-words"
+    ]
+  },
+  "vehicles-dance-compilation": {
+    "title": "Vehicles & Dance Party Songs",
+    "artTitle": [
+      "Vehicles &",
+      "Dance Party!"
+    ],
+    "longTitle": "Vehicle Songs & Dance Party for Kids 🚗🚀💃 Cars, Diggers, Freeze Dance & More | {MIN} Minutes | Sunny Sprouts",
+    "shortTitle": "Vehicles & Dance Party 🚗💃 Beep Beep, Freeze!",
+    "hook": "🚗🚜🎈💃 Beep beep, dig dig, freeze! Cars, diggers, balloons and dance songs to get the wiggles out!",
+    "about": "Cars and buses, diggers, hot-air balloons, road safety, freeze dance, monster dance and a party: songs for moving and dancing.",
+    "tags": [
+      "vehicle songs for kids",
+      "car song for kids",
+      "digger song",
+      "freeze dance song",
+      "dance songs for kids",
+      "action songs for toddlers",
+      "kids party songs",
+      "brain break songs",
+      "kids songs compilation"
+    ],
+    "hashtags": [
+      "#vehiclesongs",
+      "#dancesongs"
+    ],
+    "playlist": "Dance & Movement Songs",
+    "bg": "#e0442e",
+    "parts": [
+      "beep-beep",
+      "dig-dig-diggers",
+      "up-up-away",
+      "stop-look-listen",
+      "freeze-dance",
+      "monster-dance",
+      "party-time"
+    ],
+    "artFrom": [
+      "beep-beep",
+      "dig-dig-diggers",
+      "freeze-dance",
+      "monster-dance"
+    ],
+    "shortFrom": [
+      "beep-beep",
+      "dig-dig-diggers",
+      "freeze-dance"
     ]
   }
 }
