@@ -1,0 +1,48 @@
+1
+00:00:00,400 --> 00:00:04,400
+♪ A B C, sing with me, ♪
+
+2
+00:00:04,400 --> 00:00:08,400
+♪ march in the alphabet parade! ♪
+
+3
+00:00:08,400 --> 00:00:12,400
+♪ Letters, letters, one by one, ♪
+
+4
+00:00:12,400 --> 00:00:16,000
+♪ learning letters is so much fun! ♪
+
+5
+00:00:16,400 --> 00:00:20,400
+♪ Count with me from one to ten, ♪
+
+6
+00:00:20,400 --> 00:00:24,400
+♪ jump and count it once again! ♪
+
+7
+00:00:24,400 --> 00:00:28,400
+♪ One, two, three, four, five, ♪
+
+8
+00:00:28,400 --> 00:00:32,000
+♪ six, seven, eight, nine, TEN! ♪
+
+9
+00:00:32,400 --> 00:00:36,400
+♪ Shapes, shapes, all around, ♪
+
+10
+00:00:36,400 --> 00:00:40,400
+♪ look up high and look down low! ♪
+
+11
+00:00:40,400 --> 00:00:44,400
+♪ Shapes, shapes, can be found ♪
+
+12
+00:00:44,400 --> 00:00:48,000
+♪ everywhere that you go! ♪
+
